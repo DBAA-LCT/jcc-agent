@@ -1,0 +1,1066 @@
+[
+ {
+  "id": 1,
+  "members": [
+   {
+    "en": "Taric",
+    "cost": 1
+   },
+   {
+    "en": "Camille",
+    "cost": 2
+   },
+   {
+    "en": "Ezreal",
+    "cost": 2
+   },
+   {
+    "en": "Senna",
+    "cost": 3
+   },
+   {
+    "en": "Tibbers",
+    "cost": 3
+   },
+   {
+    "en": "Dr. Mundo",
+    "cost": 5
+   }
+  ]
+ },
+ {
+  "id": 2,
+  "members": [
+   {
+    "en": "Gnar",
+    "cost": 1
+   },
+   {
+    "en": "Camille",
+    "cost": 2
+   },
+   {
+    "en": "Nasus",
+    "cost": 2
+   },
+   {
+    "en": "Shyvana",
+    "cost": 4
+   },
+   {
+    "en": "Yuumi",
+    "cost": 4
+   }
+  ]
+ },
+ {
+  "id": 3,
+  "members": [
+   {
+    "en": "Kennen",
+    "cost": 1
+   },
+   {
+    "en": "Sett",
+    "cost": 1
+   },
+   {
+    "en": "Karthus",
+    "cost": 2
+   },
+   {
+    "en": "Bard",
+    "cost": 3
+   },
+   {
+    "en": "Evelynn",
+    "cost": 3
+   },
+   {
+    "en": "Twisted Fate",
+    "cost": 5
+   }
+  ]
+ },
+ {
+  "id": 4,
+  "members": [
+   {
+    "en": "Lillia",
+    "cost": 1
+   },
+   {
+    "en": "Camille",
+    "cost": 2
+   },
+   {
+    "en": "Karthus",
+    "cost": 2
+   },
+   {
+    "en": "Braum",
+    "cost": 3
+   },
+   {
+    "en": "Aurora",
+    "cost": 4
+   }
+  ]
+ },
+ {
+  "id": 5,
+  "members": [
+   {
+    "en": "Kayn",
+    "cost": 1
+   },
+   {
+    "en": "Taric",
+    "cost": 1
+   },
+   {
+    "en": "Renata Glasc",
+    "cost": 2
+   },
+   {
+    "en": "Bard",
+    "cost": 3
+   },
+   {
+    "en": "Shyvana",
+    "cost": 4
+   }
+  ]
+ },
+ {
+  "id": 6,
+  "members": [
+   {
+    "en": "Gnar",
+    "cost": 1
+   },
+   {
+    "en": "Kennen",
+    "cost": 1
+   },
+   {
+    "en": "Gragas",
+    "cost": 2
+   },
+   {
+    "en": "Amumu",
+    "cost": 3
+   },
+   {
+    "en": "Aurora",
+    "cost": 4
+   }
+  ]
+ },
+ {
+  "id": 7,
+  "members": [
+   {
+    "en": "Kayn",
+    "cost": 1
+   },
+   {
+    "en": "Varus",
+    "cost": 1
+   },
+   {
+    "en": "Illaoi",
+    "cost": 2
+   },
+   {
+    "en": "Karthus",
+    "cost": 2
+   },
+   {
+    "en": "Tibbers",
+    "cost": 3
+   },
+   {
+    "en": "Graves",
+    "cost": 4
+   }
+  ]
+ },
+ {
+  "id": 8,
+  "members": [
+   {
+    "en": "Elise",
+    "cost": 1
+   },
+   {
+    "en": "Kayn",
+    "cost": 1
+   },
+   {
+    "en": "Karthus",
+    "cost": 2
+   },
+   {
+    "en": "Malzahar",
+    "cost": 3
+   },
+   {
+    "en": "Jhin",
+    "cost": 4
+   }
+  ]
+ },
+ {
+  "id": 9,
+  "members": [
+   {
+    "en": "Sett",
+    "cost": 1
+   },
+   {
+    "en": "Yunara",
+    "cost": 1
+   },
+   {
+    "en": "Qiyana",
+    "cost": 2
+   },
+   {
+    "en": "Braum",
+    "cost": 3
+   },
+   {
+    "en": "Xayah",
+    "cost": 4
+   }
+  ]
+ },
+ {
+  "id": 10,
+  "members": [
+   {
+    "en": "Gnar",
+    "cost": 1
+   },
+   {
+    "en": "Kennen",
+    "cost": 1
+   },
+   {
+    "en": "Ezreal",
+    "cost": 2
+   },
+   {
+    "en": "Renata Glasc",
+    "cost": 2
+   },
+   {
+    "en": "Evelynn",
+    "cost": 3
+   },
+   {
+    "en": "Locke",
+    "cost": 4
+   }
+  ]
+ },
+ {
+  "id": 11,
+  "members": [
+   {
+    "en": "Kayn",
+    "cost": 1
+   },
+   {
+    "en": "Yunara",
+    "cost": 1
+   },
+   {
+    "en": "Nasus",
+    "cost": 2
+   },
+   {
+    "en": "Evelynn",
+    "cost": 3
+   },
+   {
+    "en": "Senna",
+    "cost": 3
+   },
+   {
+    "en": "Nunu &amp; Willump",
+    "cost": 5
+   }
+  ]
+ },
+ {
+  "id": 12,
+  "members": [
+   {
+    "en": "Gnar",
+    "cost": 1
+   },
+   {
+    "en": "Yunara",
+    "cost": 1
+   },
+   {
+    "en": "Gragas",
+    "cost": 2
+   },
+   {
+    "en": "Qiyana",
+    "cost": 2
+   },
+   {
+    "en": "Syndra",
+    "cost": 3
+   },
+   {
+    "en": "Vladimir",
+    "cost": 5
+   }
+  ]
+ },
+ {
+  "id": 13,
+  "members": [
+   {
+    "en": "Varus",
+    "cost": 1
+   },
+   {
+    "en": "Zoe",
+    "cost": 1
+   },
+   {
+    "en": "Nasus",
+    "cost": 2
+   },
+   {
+    "en": "Bard",
+    "cost": 3
+   },
+   {
+    "en": "Draven",
+    "cost": 3
+   }
+  ]
+ },
+ {
+  "id": 14,
+  "members": [
+   {
+    "en": "Elise",
+    "cost": 1
+   },
+   {
+    "en": "Gnar",
+    "cost": 1
+   },
+   {
+    "en": "Ezreal",
+    "cost": 2
+   },
+   {
+    "en": "Gragas",
+    "cost": 2
+   },
+   {
+    "en": "Qiyana",
+    "cost": 2
+   },
+   {
+    "en": "Jinx",
+    "cost": 4
+   }
+  ]
+ },
+ {
+  "id": 15,
+  "members": [
+   {
+    "en": "Katarina",
+    "cost": 1
+   },
+   {
+    "en": "Lux",
+    "cost": 2
+   },
+   {
+    "en": "Renekton",
+    "cost": 2
+   },
+   {
+    "en": "Evelynn",
+    "cost": 3
+   },
+   {
+    "en": "K'Sante",
+    "cost": 3
+   },
+   {
+    "en": "Rell",
+    "cost": 5
+   }
+  ]
+ },
+ {
+  "id": 16,
+  "members": [
+   {
+    "en": "Lillia",
+    "cost": 1
+   },
+   {
+    "en": "Illaoi",
+    "cost": 2
+   },
+   {
+    "en": "Renata Glasc",
+    "cost": 2
+   },
+   {
+    "en": "Briar",
+    "cost": 3
+   },
+   {
+    "en": "Mel",
+    "cost": 4
+   }
+  ]
+ },
+ {
+  "id": 17,
+  "members": [
+   {
+    "en": "Katarina",
+    "cost": 1
+   },
+   {
+    "en": "Zoe",
+    "cost": 1
+   },
+   {
+    "en": "Gragas",
+    "cost": 2
+   },
+   {
+    "en": "Malzahar",
+    "cost": 3
+   },
+   {
+    "en": "Garen",
+    "cost": 4
+   }
+  ]
+ },
+ {
+  "id": 18,
+  "members": [
+   {
+    "en": "Lillia",
+    "cost": 1
+   },
+   {
+    "en": "Sett",
+    "cost": 1
+   },
+   {
+    "en": "Renata Glasc",
+    "cost": 2
+   },
+   {
+    "en": "Draven",
+    "cost": 3
+   },
+   {
+    "en": "Jinx",
+    "cost": 4
+   },
+   {
+    "en": "Vi",
+    "cost": 5
+   }
+  ]
+ },
+ {
+  "id": 19,
+  "members": [
+   {
+    "en": "Lillia",
+    "cost": 1
+   },
+   {
+    "en": "Ezreal",
+    "cost": 2
+   },
+   {
+    "en": "Renekton",
+    "cost": 2
+   },
+   {
+    "en": "Malzahar",
+    "cost": 3
+   },
+   {
+    "en": "Jinx",
+    "cost": 4
+   },
+   {
+    "en": "Zeri",
+    "cost": 5
+   }
+  ]
+ },
+ {
+  "id": 20,
+  "members": [
+   {
+    "en": "Katarina",
+    "cost": 1
+   },
+   {
+    "en": "Yunara",
+    "cost": 1
+   },
+   {
+    "en": "Renekton",
+    "cost": 2
+   },
+   {
+    "en": "Draven",
+    "cost": 3
+   },
+   {
+    "en": "Ahri",
+    "cost": 4
+   }
+  ]
+ },
+ {
+  "id": 21,
+  "members": [
+   {
+    "en": "Katarina",
+    "cost": 1
+   },
+   {
+    "en": "Taric",
+    "cost": 1
+   },
+   {
+    "en": "Karthus",
+    "cost": 2
+   },
+   {
+    "en": "Galio",
+    "cost": 3
+   },
+   {
+    "en": "Xayah",
+    "cost": 4
+   }
+  ]
+ },
+ {
+  "id": 22,
+  "members": [
+   {
+    "en": "Sett",
+    "cost": 1
+   },
+   {
+    "en": "Zoe",
+    "cost": 1
+   },
+   {
+    "en": "Renata Glasc",
+    "cost": 2
+   },
+   {
+    "en": "Senna",
+    "cost": 3
+   },
+   {
+    "en": "Tibbers",
+    "cost": 3
+   },
+   {
+    "en": "Rell",
+    "cost": 5
+   }
+  ]
+ },
+ {
+  "id": 23,
+  "members": [
+   {
+    "en": "Yunara",
+    "cost": 1
+   },
+   {
+    "en": "Zoe",
+    "cost": 1
+   },
+   {
+    "en": "Illaoi",
+    "cost": 2
+   },
+   {
+    "en": "K'Sante",
+    "cost": 3
+   },
+   {
+    "en": "Jhin",
+    "cost": 4
+   }
+  ]
+ },
+ {
+  "id": 24,
+  "members": [
+   {
+    "en": "Varus",
+    "cost": 1
+   },
+   {
+    "en": "Lux",
+    "cost": 2
+   },
+   {
+    "en": "Renekton",
+    "cost": 2
+   },
+   {
+    "en": "Braum",
+    "cost": 3
+   },
+   {
+    "en": "Garen",
+    "cost": 4
+   }
+  ]
+ },
+ {
+  "id": 25,
+  "members": [
+   {
+    "en": "Sett",
+    "cost": 1
+   },
+   {
+    "en": "Gragas",
+    "cost": 2
+   },
+   {
+    "en": "Karthus",
+    "cost": 2
+   },
+   {
+    "en": "Briar",
+    "cost": 3
+   },
+   {
+    "en": "Yuumi",
+    "cost": 4
+   }
+  ]
+ },
+ {
+  "id": 26,
+  "members": [
+   {
+    "en": "Lillia",
+    "cost": 1
+   },
+   {
+    "en": "Lux",
+    "cost": 2
+   },
+   {
+    "en": "Qiyana",
+    "cost": 2
+   },
+   {
+    "en": "Bard",
+    "cost": 3
+   },
+   {
+    "en": "Yorick",
+    "cost": 4
+   }
+  ]
+ },
+ {
+  "id": 27,
+  "members": [
+   {
+    "en": "Elise",
+    "cost": 1
+   },
+   {
+    "en": "Gragas",
+    "cost": 2
+   },
+   {
+    "en": "Renata Glasc",
+    "cost": 2
+   },
+   {
+    "en": "Draven",
+    "cost": 3
+   },
+   {
+    "en": "Graves",
+    "cost": 4
+   }
+  ]
+ },
+ {
+  "id": 28,
+  "members": [
+   {
+    "en": "Gnar",
+    "cost": 1
+   },
+   {
+    "en": "Taric",
+    "cost": 1
+   },
+   {
+    "en": "Illaoi",
+    "cost": 2
+   },
+   {
+    "en": "Malzahar",
+    "cost": 3
+   },
+   {
+    "en": "Ahri",
+    "cost": 4
+   }
+  ]
+ },
+ {
+  "id": 29,
+  "members": [
+   {
+    "en": "Katarina",
+    "cost": 1
+   },
+   {
+    "en": "Varus",
+    "cost": 1
+   },
+   {
+    "en": "Illaoi",
+    "cost": 2
+   },
+   {
+    "en": "Senna",
+    "cost": 3
+   },
+   {
+    "en": "Tibbers",
+    "cost": 3
+   },
+   {
+    "en": "Twisted Fate",
+    "cost": 5
+   }
+  ]
+ },
+ {
+  "id": 30,
+  "members": [
+   {
+    "en": "Elise",
+    "cost": 1
+   },
+   {
+    "en": "Zoe",
+    "cost": 1
+   },
+   {
+    "en": "Nasus",
+    "cost": 2
+   },
+   {
+    "en": "Braum",
+    "cost": 3
+   },
+   {
+    "en": "Yone",
+    "cost": 4
+   }
+  ]
+ },
+ {
+  "id": 31,
+  "members": [
+   {
+    "en": "Taric",
+    "cost": 1
+   },
+   {
+    "en": "Varus",
+    "cost": 1
+   },
+   {
+    "en": "Qiyana",
+    "cost": 2
+   },
+   {
+    "en": "Briar",
+    "cost": 3
+   },
+   {
+    "en": "Vayne",
+    "cost": 4
+   },
+   {
+    "en": "Miss Fortune",
+    "cost": 5
+   }
+  ]
+ },
+ {
+  "id": 32,
+  "members": [
+   {
+    "en": "Lillia",
+    "cost": 1
+   },
+   {
+    "en": "Yunara",
+    "cost": 1
+   },
+   {
+    "en": "Ezreal",
+    "cost": 2
+   },
+   {
+    "en": "Galio",
+    "cost": 3
+   },
+   {
+    "en": "Garen",
+    "cost": 4
+   }
+  ]
+ },
+ {
+  "id": 33,
+  "members": [
+   {
+    "en": "Gnar",
+    "cost": 1
+   },
+   {
+    "en": "Gragas",
+    "cost": 2
+   },
+   {
+    "en": "Renekton",
+    "cost": 2
+   },
+   {
+    "en": "K'Sante",
+    "cost": 3
+   },
+   {
+    "en": "Mel",
+    "cost": 4
+   }
+  ]
+ },
+ {
+  "id": 34,
+  "members": [
+   {
+    "en": "Kennen",
+    "cost": 1
+   },
+   {
+    "en": "Karthus",
+    "cost": 2
+   },
+   {
+    "en": "Renekton",
+    "cost": 2
+   },
+   {
+    "en": "Draven",
+    "cost": 3
+   },
+   {
+    "en": "Yone",
+    "cost": 4
+   }
+  ]
+ },
+ {
+  "id": 35,
+  "members": [
+   {
+    "en": "Sett",
+    "cost": 1
+   },
+   {
+    "en": "Varus",
+    "cost": 1
+   },
+   {
+    "en": "Nasus",
+    "cost": 2
+   },
+   {
+    "en": "Malzahar",
+    "cost": 3
+   },
+   {
+    "en": "Aurora",
+    "cost": 4
+   }
+  ]
+ },
+ {
+  "id": 36,
+  "members": [
+   {
+    "en": "Kennen",
+    "cost": 1
+   },
+   {
+    "en": "Zoe",
+    "cost": 1
+   },
+   {
+    "en": "Lux",
+    "cost": 2
+   },
+   {
+    "en": "Evelynn",
+    "cost": 3
+   },
+   {
+    "en": "Galio",
+    "cost": 3
+   },
+   {
+    "en": "Dr. Mundo",
+    "cost": 5
+   }
+  ]
+ },
+ {
+  "id": 37,
+  "members": [
+   {
+    "en": "Katarina",
+    "cost": 1
+   },
+   {
+    "en": "Lillia",
+    "cost": 1
+   },
+   {
+    "en": "Karthus",
+    "cost": 2
+   },
+   {
+    "en": "Syndra",
+    "cost": 3
+   },
+   {
+    "en": "Jinx",
+    "cost": 4
+   },
+   {
+    "en": "Nunu &amp; Willump",
+    "cost": 5
+   }
+  ]
+ },
+ {
+  "id": 38,
+  "members": [
+   {
+    "en": "Kayn",
+    "cost": 1
+   },
+   {
+    "en": "Renata Glasc",
+    "cost": 2
+   },
+   {
+    "en": "Renekton",
+    "cost": 2
+   },
+   {
+    "en": "Braum",
+    "cost": 3
+   },
+   {
+    "en": "Evelynn",
+    "cost": 3
+   },
+   {
+    "en": "Dr. Mundo",
+    "cost": 5
+   }
+  ]
+ },
+ {
+  "id": 39,
+  "members": [
+   {
+    "en": "Zoe",
+    "cost": 1
+   },
+   {
+    "en": "Camille",
+    "cost": 2
+   },
+   {
+    "en": "Illaoi",
+    "cost": 2
+   },
+   {
+    "en": "Bard",
+    "cost": 3
+   },
+   {
+    "en": "Xayah",
+    "cost": 4
+   }
+  ]
+ },
+ {
+  "id": 40,
+  "members": [
+   {
+    "en": "Elise",
+    "cost": 1
+   },
+   {
+    "en": "Karthus",
+    "cost": 2
+   },
+   {
+    "en": "Qiyana",
+    "cost": 2
+   },
+   {
+    "en": "K'Sante",
+    "cost": 3
+   },
+   {
+    "en": "Ahri",
+    "cost": 4
+   }
+  ]
+ }
+]

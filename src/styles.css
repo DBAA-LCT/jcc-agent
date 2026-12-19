@@ -1,0 +1,1311 @@
+/* 合奏十七 · 本局合奏组推荐 —— 深蓝黑底 + 金色点缀的 TFT 风格 */
+
+:root {
+  --bg: #0a0f1e;
+  --bg-2: #0f1630;
+  --panel: #131b33;
+  --panel-2: #182240;
+  --line: #263252;
+  --line-2: #33436b;
+  --text: #e9edf6;
+  --muted: #97a4c2;
+  --gold: #e3b95c;
+  --gold-2: #f5d98a;
+  --green: #4ad07f;
+  --hezou: #c45cf6;
+  --radius: 12px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(1100px 520px at 85% -10%, #1a2450 0%, transparent 62%),
+    radial-gradient(800px 400px at -10% 110%, #1c1536 0%, transparent 60%),
+    var(--bg);
+  background-attachment: fixed;
+  color: var(--text);
+  font-family: 'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', system-ui, -apple-system, sans-serif;
+  font-size: 14px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 2px;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-thumb {
+  background: #2b3860;
+  border-radius: 8px;
+}
+
+/* ---- 通用 ---- */
+.muted {
+  color: var(--muted);
+}
+.small {
+  font-size: 12px;
+}
+.gold {
+  color: var(--gold-2);
+}
+.empty {
+  color: var(--muted);
+  font-size: 12px;
+  margin: 6px 0;
+}
+.link {
+  background: none;
+  border: 0;
+  padding: 0;
+  color: var(--gold-2);
+  cursor: pointer;
+  font-size: 12px;
+  text-decoration: underline dotted;
+}
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 5px 10px;
+  border-radius: 8px;
+  border: 1px solid var(--line-2);
+  background: var(--panel-2);
+  color: var(--text);
+  font-size: 12px;
+  cursor: pointer;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.btn:hover {
+  border-color: var(--gold);
+  color: var(--gold-2);
+}
+.btn.small {
+  padding: 3px 8px;
+  font-size: 11px;
+}
+
+/* 费用配色：统一挂在 --cost 上 */
+.cost-1 {
+  --cost: #9aa5b8;
+}
+.cost-2 {
+  --cost: #4fcf7a;
+}
+.cost-3 {
+  --cost: #5aa9ff;
+}
+.cost-4 {
+  --cost: #c07cf0;
+}
+.cost-5 {
+  --cost: #ffb84d;
+}
+.cost-7 {
+  --cost: #ff6ec7;
+}
+
+/* 羁绊档位配色：1 铜 2 银 3 金 4 棱彩 */
+.tp-0 {
+  --tp: #55607a;
+}
+.tp-1 {
+  --tp: #c08552;
+}
+.tp-2 {
+  --tp: #b9c4d4;
+}
+.tp-3 {
+  --tp: #e6b84c;
+}
+.tp-4 {
+  --tp: #7ad7ff;
+}
+
+/* 阵容梯度 */
+.badge {
+  display: inline-grid;
+  place-items: center;
+  width: 22px;
+  height: 22px;
+  border-radius: 6px;
+  font-weight: 800;
+  font-size: 13px;
+  flex: none;
+}
+.tier-s {
+  background: #ff7a59;
+  color: #1b0a04;
+}
+.tier-a {
+  background: #ffb84d;
+  color: #1b1203;
+}
+.tier-b {
+  background: #5aa9ff;
+  color: #04121f;
+}
+.tier-c {
+  background: #9aa5b8;
+  color: #111;
+}
+.tier-d {
+  background: #55607a;
+  color: #e9edf6;
+}
+
+/* ---- 布局 ---- */
+.app {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 14px 16px 8px;
+}
+.layout {
+  display: grid;
+  grid-template-columns: 400px minmax(0, 1fr);
+  gap: 16px;
+  align-items: start;
+}
+.results {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-width: 0;
+  transition: opacity 0.15s;
+}
+.results.pending {
+  opacity: 0.55;
+}
+
+.app-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 12px;
+  flex-wrap: wrap;
+  padding: 4px 4px 12px;
+}
+.brand {
+  margin: 0;
+  font-size: 26px;
+  letter-spacing: 0.08em;
+  background: linear-gradient(90deg, #f5d98a, #e3b95c 55%, #b98a2e);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.sub {
+  margin: 2px 0 0;
+  color: var(--muted);
+  font-size: 13px;
+}
+.versions {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.versions span {
+  font-size: 11px;
+  padding: 3px 8px;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  color: var(--muted);
+  white-space: nowrap;
+}
+.app-foot {
+  padding: 16px 4px 8px;
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 1.7;
+}
+.app-foot a {
+  color: var(--muted);
+}
+
+.panel {
+  background: linear-gradient(180deg, var(--panel), var(--bg-2));
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 14px 16px;
+}
+.panel-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 8px;
+}
+.panel-head h2 {
+  margin: 0;
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.panel-actions {
+  display: flex;
+  gap: 6px;
+}
+
+/* ---- 头像 / 标签 ---- */
+.avatar {
+  display: inline-grid;
+  place-items: center;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 2px solid var(--cost, #666);
+  background: #0c1226;
+  box-shadow:
+    0 0 0 1px rgba(0, 0, 0, 0.5),
+    0 0 8px color-mix(in srgb, var(--cost, #666) 45%, transparent);
+  flex: none;
+}
+.avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.avatar-fallback {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--cost, #ccc);
+}
+.avatar.hit {
+  box-shadow:
+    0 0 0 2px var(--gold),
+    0 0 10px var(--gold);
+}
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 8px 2px 2px;
+  border-radius: 999px;
+  background: var(--panel-2);
+  border: 1px solid color-mix(in srgb, var(--cost, #666) 55%, transparent);
+  font-size: 12px;
+  white-space: nowrap;
+}
+.chip.lg {
+  font-size: 13px;
+  padding: 3px 10px 3px 3px;
+}
+.chip .lock {
+  position: static;
+  margin-left: 2px;
+}
+.lock {
+  position: absolute;
+  top: 2px;
+  left: 3px;
+  font-size: 9px;
+  font-style: normal;
+  font-weight: 400;
+  background: #333d5c;
+  color: #cfd8ea;
+  padding: 0 3px;
+  border-radius: 3px;
+  line-height: 1.5;
+}
+
+/* ---- 左侧：识别本局组合 ---- */
+.finder {
+  position: sticky;
+  top: 12px;
+  max-height: calc(100vh - 24px);
+  overflow: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  background: linear-gradient(180deg, var(--panel), var(--bg-2));
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 12px;
+}
+.mode-switch {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4px;
+  background: var(--bg-2);
+  padding: 3px;
+  border-radius: 10px;
+}
+.mode-switch button {
+  padding: 7px;
+  border-radius: 8px;
+  border: 0;
+  background: none;
+  color: var(--muted);
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 600;
+}
+.mode-switch button.on {
+  background: var(--panel-2);
+  color: var(--gold-2);
+}
+.lead {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--muted);
+}
+.unit-grid-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.toolbar {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.search {
+  width: 100%;
+  padding: 8px 10px;
+  border-radius: 9px;
+  border: 1px solid var(--line-2);
+  background: var(--bg-2);
+  color: var(--text);
+  font-size: 13px;
+}
+.search::placeholder {
+  color: #5f6d8e;
+}
+.cost-tabs {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 3px;
+}
+.cost-tabs button {
+  padding: 4px 0;
+  border-radius: 6px;
+  border: 0;
+  background: var(--bg-2);
+  color: var(--muted);
+  cursor: pointer;
+  font-size: 11px;
+}
+.cost-tabs button.on {
+  background: var(--panel-2);
+  color: var(--gold-2);
+}
+.unit-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(56px, 1fr));
+  gap: 6px;
+}
+.tile {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  padding: 6px 2px 4px;
+  border-radius: 9px;
+  background: var(--panel-2);
+  border: 1px solid transparent;
+  color: var(--text);
+  cursor: pointer;
+}
+.tile:hover {
+  border-color: var(--cost);
+}
+.tile.on {
+  border-color: var(--cost);
+  background: color-mix(in srgb, var(--cost) 22%, var(--panel-2));
+  box-shadow: 0 0 10px color-mix(in srgb, var(--cost) 50%, transparent);
+}
+.tile-name {
+  font-size: 11px;
+  line-height: 1.1;
+  white-space: nowrap;
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.hezou-mark {
+  position: absolute;
+  top: 2px;
+  right: 3px;
+  font-size: 9px;
+  font-weight: 700;
+  padding: 0 3px;
+  border-radius: 3px;
+  background: linear-gradient(90deg, #8a5cf6, var(--hezou));
+  line-height: 1.5;
+}
+/* 已点的棋子：点一下取消 */
+.spotted-bar {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.chip.spotted {
+  cursor: pointer;
+  color: var(--text);
+}
+.chip .x {
+  font-style: normal;
+  font-size: 14px;
+  line-height: 1;
+  color: var(--muted);
+  margin-left: 2px;
+}
+.chip.spotted:hover .x {
+  color: #ffb4b4;
+}
+.filter-toggle {
+  display: block;
+  margin: 2px auto 0;
+}
+.count {
+  margin: 0;
+  font-size: 13px;
+  color: #ffb4b4;
+}
+.count.ok {
+  color: var(--green);
+}
+
+/* ---- 右侧：结果 ---- */
+.hero h1 {
+  margin: 0 0 8px;
+  font-size: 22px;
+}
+.hero > p {
+  margin: 0;
+  line-height: 1.7;
+}
+.hero-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.eyebrow {
+  font-size: 12px;
+  color: var(--muted);
+  letter-spacing: 0.04em;
+}
+.eyebrow .sep {
+  margin: 0 6px;
+}
+.pool-units {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 8px 0;
+}
+.notice {
+  border: 1px solid #6a3a3a;
+  background: rgba(255, 107, 107, 0.08);
+  border-radius: 9px;
+  padding: 8px 12px;
+  margin-top: 8px;
+}
+.notice p {
+  margin: 2px 0;
+}
+.warn {
+  color: #ffb4b4;
+  margin: 6px 0 0;
+}
+
+/* 还不能确定是哪一组时的候选组 */
+.cands-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 6px;
+}
+.cand {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 4px 9px 4px 7px;
+  border-radius: 999px;
+  border: 1px solid var(--line-2);
+  background: var(--panel-2);
+  color: var(--text);
+  cursor: pointer;
+}
+.cand:hover {
+  border-color: var(--gold);
+}
+.cand.on {
+  border-color: var(--gold);
+  background: color-mix(in srgb, var(--gold) 14%, var(--panel-2));
+}
+.cand b {
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+.cand.on b {
+  color: var(--gold-2);
+}
+.group-units {
+  display: flex;
+  gap: 3px;
+  flex-wrap: wrap;
+}
+.cand .group-units {
+  gap: 2px;
+  flex: none;
+}
+
+/* 解锁条件：两枚小卡 */
+.conds {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.cond {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 4px 12px 4px 4px;
+  border-radius: 999px;
+  background: var(--panel-2);
+  border: 1px solid color-mix(in srgb, var(--cost) 50%, transparent);
+  font-size: 13px;
+  white-space: nowrap;
+}
+.cond-name {
+  font-weight: 700;
+  margin-right: 6px;
+}
+
+/* 开局提示：宽屏两列 */
+.hints {
+  list-style: none;
+  margin: 10px 0 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 4px 18px;
+  font-size: 13px;
+}
+.hints li {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+}
+.hints li::before {
+  content: '';
+  flex: none;
+  width: 5px;
+  height: 5px;
+  margin-top: 8px;
+  border-radius: 50%;
+  background: var(--gold);
+}
+
+/* 欢迎页：直接点选的那 40 组 */
+.group-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(196px, 1fr));
+  gap: 6px;
+}
+.group-card {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 5px 8px;
+  border-radius: 9px;
+  background: var(--panel-2);
+  border: 1px solid transparent;
+  color: var(--text);
+  text-align: left;
+  cursor: pointer;
+}
+.group-card:hover {
+  border-color: var(--gold);
+}
+.group-no {
+  font-variant-numeric: tabular-nums;
+  font-weight: 700;
+  color: var(--muted);
+  min-width: 30px;
+}
+.group-card:hover .group-no {
+  color: var(--gold-2);
+}
+
+/* 手机上结果在选棋子下方很远处：留一个随时回去改选的按钮 */
+.fab {
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  z-index: 60;
+  padding: 10px 16px;
+  border-radius: 999px;
+  border: 1px solid var(--gold);
+  background: var(--panel);
+  color: var(--gold-2);
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+}
+@media (min-width: 981px) {
+  .fab {
+    display: none;
+  }
+}
+
+/* ---- 阶段 ---- */
+.stage-tabs {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 6px;
+}
+.stage-tabs button {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  text-align: left;
+  padding: 8px 10px;
+  border-radius: 9px;
+  background: var(--panel-2);
+  border: 1px solid transparent;
+  color: var(--text);
+  cursor: pointer;
+}
+.stage-tabs button span {
+  font-size: 11px;
+  color: var(--muted);
+}
+.stage-tabs button b {
+  font-size: 15px;
+}
+.stage-tabs button.on {
+  border-color: var(--gold);
+  background: color-mix(in srgb, var(--gold) 12%, var(--panel-2));
+}
+.stage-tabs button.on b {
+  color: var(--gold-2);
+}
+.stage-body {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 12px;
+}
+.stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 22px;
+  font-size: 12px;
+  color: var(--muted);
+}
+.stats span {
+  display: flex;
+  align-items: baseline;
+  gap: 4px;
+  white-space: nowrap;
+}
+.stats b {
+  color: var(--text);
+  font-size: 20px;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+}
+.stats .gold b {
+  color: var(--gold-2);
+}
+.stats .lack b {
+  color: #ff9f9f;
+}
+.stage-note {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 6px 10px;
+  border-left: 3px solid var(--gold);
+  border-radius: 0 8px 8px 0;
+  background: color-mix(in srgb, var(--gold) 7%, var(--panel-2));
+  font-size: 13px;
+  line-height: 1.65;
+}
+.sec {
+  margin: 6px 0 0;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  color: var(--muted);
+}
+
+/* 阵容：一行棋子卡，不画站位 */
+.lineup {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px 8px 8px;
+}
+.lu {
+  position: relative;
+  width: 84px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  padding: 12px 4px 7px;
+  border-radius: 10px;
+  background: var(--panel-2);
+  border: 1px solid color-mix(in srgb, var(--cost) 45%, transparent);
+}
+.lu.role-c {
+  border-color: var(--gold);
+  box-shadow: 0 0 12px rgba(227, 185, 92, 0.35);
+}
+.lu.is-hezou {
+  background: linear-gradient(180deg, color-mix(in srgb, var(--hezou) 20%, var(--panel-2)), var(--panel-2));
+}
+.lu-tag {
+  position: absolute;
+  top: -1px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 2;
+  font-size: 10px;
+  line-height: 16px;
+  padding: 0 7px;
+  border-radius: 0 0 6px 6px;
+  background: #2a3658;
+  color: #cfd8ea;
+  white-space: nowrap;
+  font-weight: 600;
+}
+.lu-tag.ghost {
+  background: transparent;
+  color: var(--muted);
+  font-weight: 400;
+}
+.lu.role-c .lu-tag {
+  background: var(--gold);
+  color: #1a1408;
+}
+.lu.role-t .lu-tag {
+  background: #3d7bd6;
+  color: #fff;
+}
+.lu.role-s .lu-tag {
+  background: #2f9e6e;
+  color: #fff;
+}
+.lu-hezou {
+  position: absolute;
+  top: 20px;
+  right: 4px;
+  z-index: 2;
+  font-size: 9px;
+  font-weight: 700;
+  line-height: 15px;
+  padding: 0 4px;
+  border-radius: 4px;
+  background: linear-gradient(90deg, #8a5cf6, var(--hezou));
+  color: #fff;
+}
+/* 来源标记：固定（攻略阵容的核心）/ 攻略（攻略阵容里的主力） */
+.lu-origin {
+  position: absolute;
+  top: 20px;
+  left: 4px;
+  z-index: 2;
+  font-size: 9px;
+  font-weight: 700;
+  line-height: 15px;
+  padding: 0 4px;
+  border-radius: 4px;
+  background: rgba(20, 27, 48, 0.82);
+  color: #cfd8ea;
+  white-space: nowrap;
+}
+.lu-origin.fixed {
+  background: var(--gold);
+  color: #1a1408;
+}
+.lu-name {
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.2;
+  white-space: nowrap;
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+/* 名字超过 6 个字（烈娜塔·戈拉斯克）的缩小一号并折成两行，免得被截断 */
+.lu-name.long {
+  font-size: 10px;
+  line-height: 1.15;
+  white-space: normal;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+.tag-free {
+  font-size: 10px;
+  line-height: 1.3;
+  padding: 0 5px;
+  border-radius: 8px;
+  background: var(--gold);
+  color: #1a1408;
+  font-weight: 700;
+  white-space: nowrap;
+}
+.lu-items {
+  display: flex;
+  gap: 2px;
+  min-height: 20px;
+}
+.item {
+  width: 18px;
+  height: 18px;
+  border-radius: 4px;
+  overflow: hidden;
+  background: #222b45;
+  display: grid;
+  place-items: center;
+  font-size: 10px;
+  color: var(--muted);
+  flex: none;
+}
+.item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* 装备：主 C、副 C、主坦各一行，图标 + 装备名 */
+.gear {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.gear-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  padding: 4px 10px;
+  border-radius: 9px;
+  background: var(--panel-2);
+  font-size: 13px;
+}
+.gear-row .lu-tag {
+  position: static;
+  transform: none;
+  border-radius: 6px;
+}
+.gear-unit {
+  min-width: 62px;
+}
+.gear-items {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 14px;
+}
+.gear-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+/* 乐队：一句推荐 + 相对收益 */
+.bandline {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 12px;
+  font-size: 13px;
+}
+.bandline b {
+  font-size: 15px;
+}
+.band-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+  font-size: 12px;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+.band-chips .on {
+  color: var(--gold-2);
+}
+.import-line {
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  font-size: 12px;
+  color: var(--muted);
+}
+
+/* 羁绊 */
+.traits {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 6px;
+}
+.trait {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 7px;
+  border-radius: 8px;
+  background: var(--panel-2);
+  border-left: 3px solid var(--tp);
+  min-width: 0;
+}
+.trait.inactive {
+  opacity: 0.6;
+}
+.trait.hezou {
+  border-left-color: var(--hezou);
+  background: color-mix(in srgb, var(--hezou) 16%, var(--panel-2));
+  opacity: 1;
+}
+.trait-icon {
+  width: 22px;
+  height: 22px;
+  border-radius: 5px;
+  object-fit: cover;
+  flex: none;
+}
+.trait-icon.fallback {
+  display: grid;
+  place-items: center;
+  background: #273252;
+  font-size: 11px;
+}
+.trait-body {
+  min-width: 0;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+.trait-name {
+  font-size: 12px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.uniq {
+  font-style: normal;
+  font-size: 10px;
+  color: #c9a0ff;
+  margin-left: 4px;
+}
+.pips {
+  display: flex;
+  gap: 3px;
+}
+.pips i {
+  font-style: normal;
+  font-size: 10px;
+  line-height: 14px;
+  min-width: 16px;
+  text-align: center;
+  border-radius: 3px;
+  background: #222c4a;
+  color: var(--muted);
+}
+.pips i.on {
+  background: var(--tp);
+  color: #0b1020;
+  font-weight: 700;
+}
+
+/* 默认收起的部分（运营节奏原文） */
+details.panel > summary {
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 700;
+  list-style: none;
+}
+details.panel > summary::-webkit-details-marker {
+  display: none;
+}
+details.panel > summary::before {
+  content: '▸ ';
+  color: var(--muted);
+}
+details.panel[open] > summary::before {
+  content: '▾ ';
+}
+details.panel[open] > summary {
+  margin-bottom: 10px;
+}
+
+/* 运营节奏 */
+.timeline {
+  display: flex;
+  flex-direction: column;
+}
+.step {
+  display: flex;
+  gap: 10px;
+}
+.step-rail {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.step-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #3a4870;
+  margin-top: 5px;
+  flex: none;
+}
+.step.on .step-dot {
+  background: var(--gold);
+  box-shadow: 0 0 8px var(--gold);
+}
+.step:not(:last-child) .step-rail::after {
+  content: '';
+  flex: 1;
+  width: 2px;
+  background: var(--line);
+  margin: 3px 0;
+}
+.step-body {
+  padding-bottom: 14px;
+  min-width: 0;
+}
+.step.folded .step-body {
+  padding-bottom: 8px;
+}
+.step-head {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  align-items: center;
+}
+/* 点标题行展开/收起；默认只展开当前阶段 */
+.step-toggle {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex: 1;
+  min-width: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+.step-toggle .chev {
+  flex: none;
+  color: var(--muted);
+  transition: transform 0.15s;
+}
+.step.folded .step-toggle .chev {
+  transform: rotate(-90deg);
+}
+.step-when {
+  font-weight: 700;
+  color: var(--gold-2);
+  font-size: 13px;
+  white-space: nowrap;
+}
+.step-title {
+  font-size: 14px;
+  font-weight: 600;
+}
+.step-text {
+  margin: 6px 0 0;
+  color: #c5cfe4;
+  font-size: 13px;
+  line-height: 1.7;
+}
+.source {
+  margin: 2px 0 0 20px;
+}
+
+/* 攻略原型 / 备选阵容 */
+.comp-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px 10px;
+  font-size: 11px;
+  color: var(--muted);
+}
+.anchor-units {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin-top: 8px;
+}
+.alts {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.alt {
+  padding: 8px 10px;
+  border-radius: 9px;
+  background: var(--panel-2);
+}
+.alt-main {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.alt-title {
+  flex: 1;
+  min-width: 160px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  font-weight: 600;
+}
+.alt-title a {
+  color: var(--text);
+  text-decoration: none;
+}
+.alt-title a:hover {
+  color: var(--gold-2);
+}
+.alt-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.fit {
+  font-size: 11px;
+  color: var(--muted);
+  white-space: nowrap;
+}
+/* 备选阵容的棋子：共用的合奏子用紫色描边 + 角标 */
+.alt-units {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px 6px;
+  margin-top: 10px;
+}
+.alt-unit {
+  position: relative;
+  display: inline-flex;
+}
+.alt-unit .avatar {
+  border-radius: 6px;
+}
+.alt-unit.is-hit .avatar {
+  box-shadow:
+    0 0 0 2px var(--hezou),
+    0 0 8px rgba(196, 92, 246, 0.6);
+}
+.alt-hit {
+  position: absolute;
+  top: -7px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-style: normal;
+  font-size: 9px;
+  line-height: 1.5;
+  padding: 0 3px;
+  border-radius: 3px;
+  background: linear-gradient(90deg, #8a5cf6, var(--hezou));
+  color: #fff;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+/* ---- 响应式 ---- */
+@media (max-width: 980px) {
+  .layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .finder {
+    position: static;
+    max-height: none;
+  }
+  /* 三个阶段并排：窄屏去掉副标题，标题缩小 */
+  .stage-tabs button {
+    padding: 8px 8px;
+  }
+  .stage-tabs button b {
+    font-size: 14px;
+  }
+  .brand {
+    font-size: 22px;
+  }
+  /* 窄屏：标题占满一行，「查看板面」另起一行，免得标题被挤成竖排 */
+  .step-head {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+  }
+  .step-toggle {
+    flex: none;
+    width: 100%;
+  }
+  .step-title {
+    flex: 1;
+  }
+  /* 候选组在窄屏上横向滑动一行，不把阵容往下挤 */
+  .cands-list {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    padding-bottom: 4px;
+    scroll-snap-type: x proximity;
+  }
+  .cand {
+    flex: none;
+    scroll-snap-align: start;
+  }
+}
+
+/* 宽屏：羁绊压成一行一格，三列铺开 */
+@media (min-width: 1200px) {
+  .traits {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .trait-body {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+  }
+  .pips {
+    flex: none;
+  }
+}
+
+/* 手机：阶段页签只留标题 */
+@media (max-width: 480px) {
+  .stage-tabs button span {
+    display: none;
+  }
+}
