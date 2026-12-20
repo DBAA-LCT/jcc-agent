@@ -23,12 +23,15 @@ jobs:
         with:
           node-version: 22
           cache: npm
+          cache-dependency-path: jcc-hezou/package-lock.json
       - run: npm ci
+        working-directory: jcc-hezou
       - run: npm run build
+        working-directory: jcc-hezou
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: dist
+          path: jcc-hezou/dist
 
   deploy:
     environment:

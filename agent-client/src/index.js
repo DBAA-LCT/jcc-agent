@@ -1,0 +1,1 @@
+console.log("jcc cli ok")
