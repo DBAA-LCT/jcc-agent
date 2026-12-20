@@ -29,6 +29,16 @@ export const W = {
   sonaLevel: 10,
   lingguang: 20,
 
+  // ---- 解锁板面 ----
+  /**
+   * 解锁板面打分权重：一张一费卡比多带一张攻略主力更拖前期节奏（1.1M > 1M），
+   * 所以先按「少一费卡、多攻略主力」权衡，再用攻略主力之间的强度打破平局。
+   * 实测 40 组：一费卡 41 张降到 24 张，攻略棋子只少 13 个，解锁约束全过。
+   */
+  unlockScore: { guideUnit: 1_000_000, oneCost: 1_100_000, guideRank: 1_000 },
+  /** 解锁板面按棋子费用扣分（在「攻略主力一样多、一费卡一样少」的前提下生效）：二费卡也比高费卡拖节奏 */
+  unlockCostPenalty: { 1: 0.8, 2: 0.3 } as Record<number, number>,
+
   // ---- 前后排 ----
   frontMin: { 9: 3, 10: 4 } as Record<number, number>,
   frontMax: { 9: 5, 10: 6 } as Record<number, number>,

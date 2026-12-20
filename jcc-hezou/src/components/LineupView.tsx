@@ -42,7 +42,6 @@ export function LineupView({ board }: { board: Board }) {
             {bu.hezou ? <span className="lu-hezou">合奏</span> : null}
             <UnitAvatar unit={u} size={60} />
             <span className={`lu-name${u.name.length > 6 ? ' long' : ''}`}>{u.name}</span>
-            {bu.free ? <span className="tag-free">不占人口</span> : null}
             <span className="lu-items">
               {itemsOf(bu).map((it) => (
                 <ItemIcon key={it.id} item={it} />

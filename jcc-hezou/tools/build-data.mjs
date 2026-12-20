@@ -58,13 +58,15 @@ const bands = (sona?.hero_augments ?? []).map((a) => {
 })
 
 // ---- traits -------------------------------------------------------------------------
+// 官方接口里残留的旧文案与当前版本不符：S19 娑娜占一个人口，不是"不占用队伍栏位"
+const fixSonaSlot = (s) => (s ?? '').replace(/娑娜不占用队伍栏位。/g, '娑娜占一个人口。')
 const traits = traitsDoc.traits.map((t) => ({
   key: t.key,
   name: t.name,
   type: t.type,
   unique: Boolean(t.unique),
-  intro: t.intro ?? '',
-  levels: (t.levels ?? []).map((l) => ({ count: l.count, desc: l.desc ?? l.desc_datatft ?? '' })),
+  intro: fixSonaSlot(t.intro),
+  levels: (t.levels ?? []).map((l) => ({ count: l.count, desc: fixSonaSlot(l.desc ?? l.desc_datatft ?? '') })),
   colors: t.level_colors ?? {},
   image: t.image ?? '',
 }))

@@ -4,6 +4,7 @@ import { MODEL } from '../model.ts'
 import { BoardState } from '../board.ts'
 import { fixedLineup, findGroups, rankGroups, recommend } from '../recommend.ts'
 import { countActive, findUnlockBoard, searchUnlockBoard } from '../unlock.ts'
+import { buildPhaseBoards } from '../phases.ts'
 import { ANCHOR_TITLE, W } from '../weights.ts'
 import type { Board, Recommendation, StageKey } from '../../types.ts'
 
@@ -48,9 +49,8 @@ function activeWithoutKda(ids: number[]): number {
 /** 每套阵容都要满足的通用约束：人口、不重复、定位唯一、装备是常规成装 */
 function expectBoardShape(rec: Recommendation, stage: StageKey): Board {
   const b = boardOf(rec, stage)
-  // 人口：只有 10 级的娑娜不占栏位
-  expect(b.units.filter((u) => u.free).map((u) => u.id)).toEqual(stage === 'lv10' ? [SONA] : [])
-  expect(b.units.filter((u) => !u.free)).toHaveLength(b.level)
+  // 人口：棋子和等级一样多（娑娜也占一格）
+  expect(b.units).toHaveLength(b.level)
   expect(new Set(boardIds(b)).size).toBe(b.units.length)
   expect(b.level).toBe(stage === 'lv10' ? 10 : 9)
   // 定位：主 C 唯一，史密奇站前排，娑娜站后排
@@ -172,7 +172,8 @@ describe('解锁史密奇的口径', () => {
 })
 
 describe('解锁板面搜索', () => {
-  it('全部 40 组：9 个棋子、激活 ≥9、不靠 K/DA 升星、尽量带 3 个本局合奏子、不含没解锁和 7 费', () => {
+  it('全部 40 组：9 个棋子、激活 ≥9、不靠 K/DA 升星、尽量带 3 个本局合奏子、不含没解锁和 7 费；一费卡已降权', () => {
+    let oneCostTotal = 0
     for (const g of GROUPS.groups) {
       const pool = g.units.map((id) => MODEL.idxOf.get(id)!)
       const r = searchUnlockBoard(MODEL, pool, GUIDE)
@@ -181,6 +182,7 @@ describe('解锁板面搜索', () => {
       expect(r.active, `group ${g.id}`).toBeGreaterThanOrEqual(W.unlockTraits)
       expect(r.starFree, `group ${g.id}`).toBe(true)
       expect(r.fallback, `group ${g.id}`).toBe(false)
+      oneCostTotal += r.units.filter((i) => MODEL.units[i].cost === 1).length
       const ids = r.units.map((i) => MODEL.units[i].id)
       // 不靠 K/DA 升星：棋子全 1 星也够 9 个
       expect(activeWithoutKda(ids), `group ${g.id}`).toBeGreaterThanOrEqual(W.unlockTraits)
@@ -190,7 +192,9 @@ describe('解锁板面搜索', () => {
         expect(MODEL.units[i].cost, `${MODEL.units[i].name} cost`).toBeLessThanOrEqual(5)
       }
     }
-  })
+    // 一费卡惩罚高于「多带一张攻略主力」：40 组总计不超过 30 张（改权重前是 41 张）
+    expect(oneCostTotal).toBeLessThanOrEqual(30)
+  }, 60_000)
 
   it('结果是确定的：同样的输入得到同样的板面，与合奏子的书写顺序无关', () => {
     const pool = groupPool(12).map((id) => MODEL.idxOf.get(id)!)
@@ -299,7 +303,7 @@ describe('推荐引擎', () => {
       expectHezou(lv9, pool)
       for (const u of lv9.units) expect(ANCHOR_IDS.includes(u.id) || pool.includes(u.id), `unit ${u.id}`).toBe(true)
 
-      // 10 级·大成：10 个常规格 + 娑娜，必要棋子全在，合奏 ≥3
+      // 10 级·大成：10 个棋子（含娑娜），必要棋子全在，合奏 ≥3
       const lv10 = expectBoardShape(rec, 'lv10')
       for (const coreId of ANCHOR_CORE) expect(boardIds(lv10), `core ${coreId}`).toContain(coreId)
       const sona = lv10.units.find((u) => u.id === SONA)!
@@ -342,6 +346,15 @@ describe('推荐引擎', () => {
     expect(rec.unlock).toBeNull()
   })
 
+  it('开局提示按质量选合奏子，并提醒别硬留一费卡', () => {
+    const rec = recommend(groupPool(6))
+    expect(rec.hints.some((h) => h.includes('凑 3 合奏'))).toBe(true)
+    expect(rec.hints.some((h) => h.includes('一费卡别硬留'))).toBe(true)
+    // 排序按 8 级强度，不再按费用从低到高
+    const trio = rec.hints.find((h) => h.includes('凑 3 合奏'))!
+    expect(trio).not.toContain('前期用')
+  })
+
   it('fixedLineup：核心必在场、合奏够数、其余格子来自攻略阵容', () => {
     for (const g of GROUPS.groups) {
       const pool = g.units.map((id) => MODEL.idxOf.get(id)!)
@@ -361,13 +374,16 @@ describe('推荐引擎', () => {
     }
   })
 
-  it('锚点：固定棋子始终在场，攻略阵容的 10 个棋子至少上来 9 个（10 级）', () => {
+  it('锚点：固定棋子始终在场，攻略阵容的 10 个棋子至少上来 8 个（10 级）', () => {
     for (const g of GROUPS.groups) {
       const lv10 = boardOf(recommend(g.units), 'lv10')
+      // 娑娜占一个人口：10 级正好 10 个棋子，她在其中
+      expect(boardIds(lv10)).toContain(SONA)
       const onBoard = lv10.units.filter((u) => ANCHOR_IDS.includes(u.id)).length
-      expect(onBoard, `group ${g.id}`).toBeGreaterThanOrEqual(9)
+      // 娑娜占一格后，10 级只剩 9 格：史密奇、蒙多 + 2 个本局合奏子 + 5 个攻略骨架
+      expect(onBoard, `group ${g.id}`).toBeGreaterThanOrEqual(8)
     }
-  })
+  }, 60_000)
 
   it('附带最接近的现成阵容：第 40 组指向攻略阵容本身；不可玩的池子没有', () => {
     const rec = recommend(groupPool(40))
@@ -410,7 +426,7 @@ describe('推荐引擎', () => {
     }
   }, 60_000)
 
-  it('备选阵容：排除攻略阵容本身，共用棋子多的在前、同共用数按契合度降序，重合棋子都来自本局合奏组', () => {
+  it('备选阵容：强势优先、样本少的沉底，排除攻略阵容本身，重合棋子都来自本局合奏组', () => {
     const anchorId = COMPS.find((c) => c.title.includes(ANCHOR_TITLE))!.id
     for (const pool of [groupPool(25), groupPool(6), groupPool(31)]) {
       const rec = recommend(pool)
@@ -419,8 +435,8 @@ describe('推荐引擎', () => {
       for (let i = 1; i < rec.alternatives.length; i++) {
         const prev = rec.alternatives[i - 1]
         const cur = rec.alternatives[i]
-        expect(prev.overlap.length).toBeGreaterThanOrEqual(cur.overlap.length)
-        if (prev.overlap.length === cur.overlap.length) expect(prev.fit).toBeGreaterThanOrEqual(cur.fit)
+        expect(Number(prev.lowSample)).toBeLessThanOrEqual(Number(cur.lowSample))
+        if (prev.lowSample === cur.lowSample) expect(prev.power).toBeGreaterThanOrEqual(cur.power)
       }
       for (const a of rec.alternatives) {
         expect(a.compId).not.toBe(anchorId)
@@ -428,5 +444,106 @@ describe('推荐引擎', () => {
         for (const id of a.overlap) expect(rec.pool.ids).toContain(id)
       }
     }
+  })
+
+  it('备选阵容：战力评级按实战数据重算，和 DataTFT 自带的分档可以不同', () => {
+    const byTitle = new Map(COMPS.map((c) => [c.title, c]))
+    const rec = recommend(groupPool(25))
+    // 「海之歌艾希」前四 58%、登顶 15%、登场率最高，应重算到 S；DataTFT 原评级是 A
+    const high = rec.alternatives.find((a) => byTitle.get(COMPS.find((c) => c.id === a.compId)!.title)?.title.includes('海之歌'))
+    const comp = high ? COMPS.find((c) => c.id === high.compId)! : null
+    if (comp && high) {
+      expect(comp.tier).toBe('A')
+      expect(high.tier).toBe('S')
+      expect(high.power).toBeGreaterThan(40)
+    }
+    // 登场率极低（几场对局）的阵容被打上样本少标记
+    const kat = COMPS.find((c) => c.title.includes('赌卡特琳娜'))
+    if (kat) {
+      const alt = rec.alternatives.find((a) => a.compId === kat.id)
+      if (alt) expect(alt.lowSample).toBe(true)
+    }
+  })
+})
+
+describe('前中后期站位图', () => {
+  it('三个时期：前期 3 合奏、中期 7 人、后期取大成板面，棋子站位互不重叠', () => {
+    for (const g of [1, 6, 12, 25, 40]) {
+      const pool = groupPool(g)
+      const rec = recommend(pool)
+      const boards = buildPhaseBoards(pool, rec.boards.lv10)
+      expect(boards.map((b) => b.key), `group ${g}`).toEqual(['early', 'mid', 'late'])
+      for (const b of boards) {
+        expect(b.units.length, `group ${g} ${b.key}`).toBeGreaterThan(0)
+        // 棋盘画己方完整 4 排：前排第 0/1 行、后排第 2/3 行，同一格不能有两人
+        const cells = b.units.map((u) => `${u.row}-${u.col}`)
+        expect(new Set(cells).size, `group ${g} ${b.key}`).toBe(cells.length)
+        for (const u of b.units) {
+          expect([0, 1, 2, 3], `group ${g} ${b.key}`).toContain(u.row)
+          expect(u.col).toBeGreaterThanOrEqual(0)
+          expect(u.col).toBeLessThan(7)
+        }
+      }
+      // 前中期只带本局合奏子与攻略低价骨架，不含双 7 费
+      for (const b of boards.slice(0, 2)) {
+        expect(b.units.filter((u) => u.hezou).length, `group ${g} ${b.key}`).toBe(W.minHezou)
+        for (const u of b.units) {
+          expect(u.id, `group ${g} ${b.key}`).not.toBe(SONA)
+          expect(u.id, `group ${g} ${b.key}`).not.toBe(SMEECH)
+        }
+      }
+      // 人口数 = 棋子数，2 阶段只出 1-2 费、3-4 阶段只出 1-3 费（高费卡买不到，不许硬塞）
+      expect(boards[0].units.length, `group ${g} early`).toBe(4)
+      expect(boards[1].units.length, `group ${g} mid`).toBe(7)
+      const byId = (id: number) => UNIT_BY_ID.get(id)!
+      for (const u of boards[0].units) expect(byId(u.id).cost, `group ${g} early ${byId(u.id).name}`).toBeLessThanOrEqual(2)
+      for (const u of boards[1].units) expect(byId(u.id).cost, `group ${g} mid ${byId(u.id).name}`).toBeLessThanOrEqual(3)
+      // 后期沿用推荐板面：10 人、娑娜主 C、角色和合奏标记不丢
+      expect(boards[2].units.length, `group ${g} late`).toBe(10)
+      const sona = boards[2].units.find((u) => u.id === SONA)!
+      expect(sona.role).toBe('主C')
+      expect(sona.hezou).toBe(true)
+    }
+  })
+})
+
+describe('灵光已满开关', () => {
+  it('灵光满后解锁后板面不再硬留 3 合奏，解锁前板面不受影响', () => {
+    for (const g of [1, 6, 12, 25, 40]) {
+      const pool = groupPool(g)
+      const full = recommend(pool, true)
+      const partial = recommend(pool, false)
+
+      // 解锁前：9 羁绊与灵光无关，两种状态一致
+      expect(boardIds(full.boards.lv9pre!), `group ${g} pre`).toEqual(boardIds(partial.boards.lv9pre!))
+      expect(full.boards.lv9pre!.hezouCount).toBeGreaterThanOrEqual(W.minHezou)
+
+      // 解锁后不再为了攒灵光凑 3 合奏：合奏数降到只来自娑娜/自然来牌
+      expect(full.boards.lv9!.hezouCount, `group ${g} lv9`).toBeLessThanOrEqual(partial.boards.lv9!.hezouCount)
+      expect(full.boards.lv10!.hezouCount, `group ${g} lv10`).toBeLessThanOrEqual(partial.boards.lv10!.hezouCount)
+      // 关键棋子仍在，娑娜还是主 C（她自己带合奏）
+      expect(boardIds(full.boards.lv10!)).toContain(SONA)
+      expect(boardIds(full.boards.lv10!)).toContain(SMEECH)
+      expect(full.boards.lv10!.units.find((u) => u.id === SONA)!.role).toBe('主C')
+      for (const u of full.boards.lv9!.units) expect(ANCHOR_IDS.includes(u.id) || pool.includes(u.id), `group ${g} ${u.id}`).toBe(true)
+    }
+  })
+
+  it('灵光满后开局提示不再催凑 3 合奏，前中期站位图也跟着变', () => {
+    const pool = groupPool(6)
+    const partial = recommend(pool, false)
+    const full = recommend(pool, true)
+    expect(partial.hints.some((h) => h.includes('凑 3 合奏'))).toBe(true)
+    expect(full.hints.some((h) => h.includes('灵光已满'))).toBe(true)
+    expect(full.hints.some((h) => h.includes('凑 3 合奏'))).toBe(false)
+
+    const partialBoards = buildPhaseBoards(pool, partial.boards.lv10, false)
+    const fullBoards = buildPhaseBoards(pool, full.boards.lv10, true)
+    expect(fullBoards[0].desc).toContain('灵光已满')
+    expect(fullBoards[1].desc).toContain('灵光已满')
+    // 灵光满只影响合奏子数量，人口照样填满：4 人口 4 人、7 人口 7 人
+    expect(fullBoards[0].units.length).toBe(4)
+    expect(fullBoards[1].units.length).toBe(7)
+    expect(fullBoards[0].units.filter((u) => u.hezou).length).toBeLessThan(partialBoards[0].units.filter((u) => u.hezou).length)
   })
 })

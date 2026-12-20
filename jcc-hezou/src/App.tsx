@@ -45,6 +45,10 @@ export default function App() {
   const [stage, setStage] = usePersistedState<StageKey>('jcc-hezou:stage:v1', 'lv10', (v) =>
     typeof v === 'string' && stageKeys.has(v) ? (v as StageKey) : null,
   )
+  // 灵光已满 20 次：解锁后不再硬留 3 合奏，按纯战力推荐
+  const [lingguangFull, setLingguangFull] = usePersistedState<boolean>('jcc-hezou:lingguang:v1', false, (v) =>
+    typeof v === 'boolean' ? v : null,
+  )
 
   const stacked = useStacked()
   const pickerRef = useRef<HTMLElement>(null)
@@ -65,7 +69,7 @@ export default function App() {
   // 解锁板面要搜索几毫秒到几十毫秒，推迟到下一次渲染之后，保证点击立刻有反馈
   const deferredPool = useDeferredValue(pool)
   const pending = deferredPool !== pool
-  const rec = useMemo(() => recommend(deferredPool), [deferredPool])
+  const rec = useMemo(() => recommend(deferredPool, lingguangFull), [deferredPool, lingguangFull])
 
   const toggleSpotted = useCallback(
     (id: number) => {
@@ -161,6 +165,8 @@ export default function App() {
           onReset={newGame}
           stage={stage}
           onStage={setStage}
+          lingguangFull={lingguangFull}
+          onLingguangFull={setLingguangFull}
           pending={pending}
         />
       </main>
