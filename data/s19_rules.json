@@ -1,7 +1,7 @@
 {
   "season": "S19",
   "season_name": "棱彩音乐盛典",
-  "built_at": "2026-12-19 17:56:46 +0800",
+  "built_at": "2026-12-20 22:53:43 +0800",
   "sources": [
     {
       "name": "腾讯官方数据 game.gtimg.cn",
@@ -13,7 +13,7 @@
     {
       "name": "金铲铲大数据 DataTFT",
       "url": "https://jcc.datatft.com",
-      "data_time": "2026-12-16 23:59:20 +0800"
+      "data_time": "2026-12-20 11:22:20 +0800"
     }
   ],
   "notes": [

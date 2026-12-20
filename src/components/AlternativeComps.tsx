@@ -39,6 +39,7 @@ function CompMeta({ comp }: { comp: Comp }) {
     <div className="comp-meta">
       <span>平均名次 {stat.avg_place.toFixed(2)}</span>
       <span>前四率 {pct(stat.top4_rate_pct)}</span>
+      <span>登顶率 {pct(stat.win_rate_pct)}</span>
       <span>登场率 {pct(stat.play_rate_pct, 2)}</span>
     </div>
   )
@@ -86,9 +87,9 @@ export function AlternativeComps({ alts }: { alts: Alternative[] }) {
   return (
     <section className="panel">
       <div className="panel-head">
-        <h2>备选阵容</h2>
+        <h2>备选阵容 · 强势优先</h2>
         <span className="muted small">
-          紫色角标 = 本局合奏子 · 大师段位近 {DAYS} 天
+          评级按前四率/登顶率重算 · 紫色角标 = 本局合奏子 · 大师段位近 {DAYS} 天
         </span>
       </div>
       <div className="alts">
@@ -99,7 +100,9 @@ export function AlternativeComps({ alts }: { alts: Alternative[] }) {
           return (
             <div key={a.compId} className="alt">
               <div className="alt-main">
-                <span className={`badge ${tierClass(comp.tier)}`}>{comp.tier}</span>
+                <span className={`badge ${tierClass(a.tier)}`} title={`DataTFT 原评级 ${comp.tier} · 按实战战力重算为 ${a.tier}`}>
+                  {a.tier}
+                </span>
                 <div className="alt-title">
                   {comp.links.datatft_page ? (
                     <a href={comp.links.datatft_page} target="_blank" rel="noreferrer">
@@ -110,6 +113,7 @@ export function AlternativeComps({ alts }: { alts: Alternative[] }) {
                   )}
                   <CompMeta comp={comp} />
                 </div>
+                {a.lowSample ? <span className="muted small">样本少</span> : null}
                 {W.heroAugment.test(comp.title) ? <span className="muted small">需对应专属强化</span> : null}
                 <div className="alt-actions">
                   <span className="fit">{a.overlap.length ? `共用 ${a.overlap.length} 个合奏子` : '没有共用棋子'}</span>

@@ -1,7 +1,7 @@
 {
   "season": "S19",
   "season_name": "棱彩音乐盛典",
-  "built_at": "2026-12-19 17:56:46 +0800",
+  "built_at": "2026-12-20 22:53:43 +0800",
   "sources": [
     {
       "name": "腾讯官方数据 game.gtimg.cn",
@@ -13,16 +13,16 @@
     {
       "name": "金铲铲大数据 DataTFT",
       "url": "https://jcc.datatft.com",
-      "data_time": "2026-12-16 23:59:20 +0800"
+      "data_time": "2026-12-20 11:22:20 +0800"
     }
   ],
   "counts": {
-    "total": 156,
+    "total": 155,
     "official_only": 22,
     "by_type": {
       "基础装备": 10,
       "普通成装": 39,
-      "神器": 33,
+      "神器": 32,
       "光明装备": 36,
       "消耗品": 3,
       "纹章": 8,
@@ -2107,34 +2107,6 @@
       "official_name": "密银黎明",
       "official_effect": "为携带者提供免疫晕眩，并且携带者的攻击可以使目标晕眩0.8秒。\n携带者的攻击速度被锁定在0.5。",
       "official_type": "6",
-      "recipe_names": []
-    },
-    {
-      "id": 30013,
-      "key": "TFT_Item_Artifact_ProwlersClaw",
-      "name": "暗行者之爪",
-      "name_tft": "暗行者之爪",
-      "nickname": null,
-      "aliases": [
-        "暗爪",
-        "暗行者之爪",
-        "跳刀"
-      ],
-      "type": "aoen",
-      "type_label": "神器",
-      "effect": "在击杀一个目标后，摆脱负面效果并冲刺到4格内相距最远的那个目标处。下两次暴击攻击造成50%额外暴击伤害。\n该装备云顶已移除，金铲铲正常。",
-      "stats": [
-        "【AD】+35%",
-        "【CRIT】+45%",
-        "【HP】+300"
-      ],
-      "recipe": [],
-      "trait": null,
-      "desc": null,
-      "image": null,
-      "official_name": null,
-      "official_effect": null,
-      "official_type": null,
       "recipe_names": []
     },
     {

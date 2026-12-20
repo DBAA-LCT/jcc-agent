@@ -109,6 +109,11 @@ def cell(text):
     return str(text).replace("|", "\\|").replace("\n", "<br>")
 
 
+def f2(value):
+    """Format a nullable number to 2 decimals; new lineups may have no stats yet."""
+    return f"{value:.2f}" if isinstance(value, (int, float)) else "—"
+
+
 def to_int(value):
     try:
         return int(float(value))
@@ -766,7 +771,7 @@ def md_lineups(out, lineups_doc):
         st = l["stats"].get("grandmaster", {})
         score = f"{l['score']:g}" if l["score"] is not None else ""
         L.append(f"| {l['tier']} | {score} | {cell(l['title'])} | {cell(l['carry'])} | {st.get('play_rate_pct')}% | "
-                 f"{st.get('top4_rate_pct')}% | {st.get('win_rate_pct')}% | {st.get('avg_place'):.2f} | "
+                 f"{st.get('top4_rate_pct')}% | {st.get('win_rate_pct')}% | {f2(st.get('avg_place'))} | "
                  f"{cell(l['difficulty_label'])} | {cell(l['tags'])} |")
     L += ["", "## 阵容详情", ""]
     current = None
@@ -777,7 +782,7 @@ def md_lineups(out, lineups_doc):
         gm, ch = l["stats"].get("grandmaster", {}), l["stats"].get("challenger", {})
         L += [f"#### {l['title']}", "",
               f"- 主C：**{l['carry']}**　难度：{l['difficulty_label']}　标签：{'、'.join(l['tags']) or '—'}",
-              f"- 宗师分段：出场 {gm.get('play_rate_pct')}%／前四 {gm.get('top4_rate_pct')}%／登顶 {gm.get('win_rate_pct')}%／平均名次 {gm.get('avg_place'):.2f}"
+              f"- 宗师分段：出场 {gm.get('play_rate_pct')}%／前四 {gm.get('top4_rate_pct')}%／登顶 {gm.get('win_rate_pct')}%／平均名次 {f2(gm.get('avg_place'))}"
               + (f"　｜　最强王者分段：前四 {ch.get('top4_rate_pct')}%／登顶 {ch.get('win_rate_pct')}%／平均名次 {ch.get('avg_place'):.2f}"
                  if ch.get("avg_place") is not None else ""),
               "- 阵容：" + "、".join(f"{m['name'] or m['key']}({m['cost']}费" + ("，追3星" if m["star"] == 3 else "") + ")" for m in l["champions"]),

@@ -1,7 +1,7 @@
 {
   "season": "S19",
   "season_name": "棱彩音乐盛典",
-  "built_at": "2026-12-19 17:56:46 +0800",
+  "built_at": "2026-12-20 22:53:43 +0800",
   "sources": [
     {
       "name": "金铲铲大数据 DataTFT 阵容榜",
@@ -11,12 +11,12 @@
   "stats_scope": {
     "tier_lists": {
       "grandmaster": {
-        "games": 248152,
-        "lineups": 31
+        "games": 401192,
+        "lineups": 32
       },
       "challenger": {
-        "games": 89328,
-        "lineups": 31
+        "games": 134344,
+        "lineups": 32
       }
     },
     "time_window_days": 5,
@@ -24,7 +24,7 @@
   },
   "counts": {
     "S": 3,
-    "A": 6,
+    "A": 7,
     "B": 6,
     "C": 4,
     "D": 12
@@ -46,17 +46,17 @@
           "tier": "S",
           "score": 500.0,
           "play_rate_pct": 0.99,
-          "top4_rate_pct": 53.2,
-          "win_rate_pct": 12.9,
-          "avg_place": 4.3816
+          "top4_rate_pct": 53.5,
+          "win_rate_pct": 13.1,
+          "avg_place": 4.3638
         },
         "challenger": {
           "tier": "S",
           "score": 500.0,
-          "play_rate_pct": 1.03,
-          "top4_rate_pct": 53.7,
-          "win_rate_pct": 14.0,
-          "avg_place": 4.3506
+          "play_rate_pct": 1.04,
+          "top4_rate_pct": 53.9,
+          "win_rate_pct": 13.9,
+          "avg_place": 4.3416
         }
       },
       "champions": [
@@ -113,20 +113,7 @@
             "真实伤害",
             "护卫"
           ],
-          "items": [
-            {
-              "id": 615,
-              "name": "夜之锋刃"
-            },
-            {
-              "id": 577,
-              "name": "正义之手"
-            },
-            {
-              "id": 565,
-              "name": "珠光护手"
-            }
-          ]
+          "items": []
         },
         {
           "id": 919024,
@@ -512,18 +499,18 @@
         "grandmaster": {
           "tier": "S",
           "score": 499.0,
-          "play_rate_pct": 1.16,
-          "top4_rate_pct": 51.1,
-          "win_rate_pct": 10.7,
-          "avg_place": 4.4431
+          "play_rate_pct": 1.13,
+          "top4_rate_pct": 51.5,
+          "win_rate_pct": 11.0,
+          "avg_place": 4.4181
         },
         "challenger": {
           "tier": "S",
           "score": 499.0,
-          "play_rate_pct": 1.22,
-          "top4_rate_pct": 50.5,
+          "play_rate_pct": 1.2,
+          "top4_rate_pct": 50.7,
           "win_rate_pct": 11.6,
-          "avg_place": 4.4523
+          "avg_place": 4.4411
         }
       },
       "champions": [
@@ -949,18 +936,18 @@
         "grandmaster": {
           "tier": "S",
           "score": 498.0,
-          "play_rate_pct": 0.25,
-          "top4_rate_pct": 60.7,
+          "play_rate_pct": 0.34,
+          "top4_rate_pct": 60.4,
           "win_rate_pct": 10.5,
-          "avg_place": 4.0549
+          "avg_place": 4.0704
         },
         "challenger": {
           "tier": "S",
           "score": 498.0,
-          "play_rate_pct": 0.35,
-          "top4_rate_pct": 60.5,
-          "win_rate_pct": 10.9,
-          "avg_place": 4.0545
+          "play_rate_pct": 0.44,
+          "top4_rate_pct": 59.7,
+          "win_rate_pct": 10.5,
+          "avg_place": 4.0847
         }
       },
       "champions": [
@@ -1421,18 +1408,18 @@
         "grandmaster": {
           "tier": "A",
           "score": 396.0,
-          "play_rate_pct": 1.14,
-          "top4_rate_pct": 57.9,
-          "win_rate_pct": 15.4,
-          "avg_place": 4.0961
+          "play_rate_pct": 1.15,
+          "top4_rate_pct": 57.3,
+          "win_rate_pct": 15.2,
+          "avg_place": 4.1216
         },
         "challenger": {
           "tier": "A",
           "score": 396.0,
           "play_rate_pct": 1.15,
-          "top4_rate_pct": 57.0,
+          "top4_rate_pct": 56.8,
           "win_rate_pct": 14.7,
-          "avg_place": 4.145
+          "avg_place": 4.1518
         }
       },
       "champions": [
@@ -1503,12 +1490,7 @@
             "海之歌",
             "主宰"
           ],
-          "items": [
-            {
-              "id": 623,
-              "name": "薄暮法袍"
-            }
-          ]
+          "items": []
         },
         {
           "id": 919022,
@@ -1524,16 +1506,16 @@
           ],
           "items": [
             {
-              "id": 519,
-              "name": "锐利之刃"
-            },
-            {
               "id": 539,
               "name": "鬼索的狂暴之刃"
             },
             {
               "id": 535,
               "name": "无尽之刃"
+            },
+            {
+              "id": 31010,
+              "name": "海妖之怒"
             }
           ]
         },
@@ -1835,18 +1817,18 @@
         "grandmaster": {
           "tier": "A",
           "score": 395.0,
-          "play_rate_pct": 0.34,
-          "top4_rate_pct": 48.3,
-          "win_rate_pct": 15.1,
-          "avg_place": 4.5336
+          "play_rate_pct": 0.33,
+          "top4_rate_pct": 47.7,
+          "win_rate_pct": 14.6,
+          "avg_place": 4.5683
         },
         "challenger": {
           "tier": "A",
           "score": 395.0,
-          "play_rate_pct": 0.32,
-          "top4_rate_pct": 45.2,
-          "win_rate_pct": 14.1,
-          "avg_place": 4.6736
+          "play_rate_pct": 0.31,
+          "top4_rate_pct": 45.0,
+          "win_rate_pct": 13.8,
+          "avg_place": 4.7022
         }
       },
       "champions": [
@@ -2274,18 +2256,18 @@
         "grandmaster": {
           "tier": "A",
           "score": 394.0,
-          "play_rate_pct": 0.58,
-          "top4_rate_pct": 55.7,
-          "win_rate_pct": 15.3,
-          "avg_place": 4.1801
+          "play_rate_pct": 0.56,
+          "top4_rate_pct": 55.4,
+          "win_rate_pct": 15.4,
+          "avg_place": 4.1842
         },
         "challenger": {
           "tier": "A",
           "score": 394.0,
-          "play_rate_pct": 0.55,
-          "top4_rate_pct": 53.9,
-          "win_rate_pct": 15.2,
-          "avg_place": 4.2521
+          "play_rate_pct": 0.53,
+          "top4_rate_pct": 53.3,
+          "win_rate_pct": 14.9,
+          "avg_place": 4.2796
         }
       },
       "champions": [
@@ -2342,12 +2324,7 @@
             "五杀乐队",
             "主宰"
           ],
-          "items": [
-            {
-              "id": 583,
-              "name": "日炎斗篷"
-            }
-          ]
+          "items": []
         },
         {
           "id": 919234,
@@ -2725,17 +2702,17 @@
           "tier": "A",
           "score": 393.0,
           "play_rate_pct": 0.07,
-          "top4_rate_pct": 72.8,
-          "win_rate_pct": 56.1,
-          "avg_place": 2.8506
+          "top4_rate_pct": 72.2,
+          "win_rate_pct": 54.7,
+          "avg_place": 2.898
         },
         "challenger": {
           "tier": "A",
           "score": 393.0,
           "play_rate_pct": 0.08,
-          "top4_rate_pct": 71.8,
-          "win_rate_pct": 56.0,
-          "avg_place": 2.9192
+          "top4_rate_pct": 72.7,
+          "win_rate_pct": 54.7,
+          "avg_place": 2.9015
         }
       },
       "champions": [
@@ -3218,18 +3195,18 @@
         "grandmaster": {
           "tier": "A",
           "score": 392.0,
-          "play_rate_pct": 0.17,
-          "top4_rate_pct": 62.8,
-          "win_rate_pct": 12.1,
-          "avg_place": 3.9256
+          "play_rate_pct": 0.16,
+          "top4_rate_pct": 62.7,
+          "win_rate_pct": 12.4,
+          "avg_place": 3.9209
         },
         "challenger": {
           "tier": "A",
           "score": 392.0,
           "play_rate_pct": 0.17,
-          "top4_rate_pct": 62.6,
-          "win_rate_pct": 12.4,
-          "avg_place": 3.9222
+          "top4_rate_pct": 62.0,
+          "win_rate_pct": 11.8,
+          "avg_place": 3.9597
         }
       },
       "champions": [
@@ -3626,7 +3603,7 @@
         "exclusionDuplicateUnits": false
       },
       "tips": [],
-      "update_time": "2026-12-17T21:08:04"
+      "update_time": "2026-12-20T17:48:28"
     },
     {
       "id": 16409,
@@ -3643,18 +3620,18 @@
         "grandmaster": {
           "tier": "A",
           "score": 391.0,
-          "play_rate_pct": 0.39,
-          "top4_rate_pct": 45.6,
-          "win_rate_pct": 7.9,
-          "avg_place": 4.7011
+          "play_rate_pct": 0.38,
+          "top4_rate_pct": 45.4,
+          "win_rate_pct": 8.0,
+          "avg_place": 4.7004
         },
         "challenger": {
           "tier": "A",
           "score": 391.0,
-          "play_rate_pct": 0.4,
-          "top4_rate_pct": 44.6,
-          "win_rate_pct": 7.9,
-          "avg_place": 4.7358
+          "play_rate_pct": 0.39,
+          "top4_rate_pct": 44.4,
+          "win_rate_pct": 8.3,
+          "avg_place": 4.7346
         }
       },
       "champions": [
@@ -4063,6 +4040,413 @@
       "update_time": "2026-12-19T12:53:37"
     },
     {
+      "id": 16435,
+      "title": "护卫 芸阿娜",
+      "tier": "A",
+      "score": null,
+      "difficulty": 1,
+      "difficulty_label": "简单",
+      "tags": [
+        "4/5级追三星"
+      ],
+      "carry": "芸阿娜",
+      "stats": {
+        "grandmaster": {
+          "tier": "A",
+          "score": null,
+          "play_rate_pct": null,
+          "top4_rate_pct": null,
+          "win_rate_pct": null,
+          "avg_place": null
+        },
+        "challenger": {
+          "tier": "A",
+          "score": null,
+          "play_rate_pct": null,
+          "top4_rate_pct": null,
+          "win_rate_pct": null,
+          "avg_place": null
+        }
+      },
+      "champions": [
+        {
+          "id": 919876,
+          "key": "DA_Lillia19",
+          "name": "莉莉娅",
+          "short_name": "莉莉娅",
+          "cost": 1,
+          "star": null,
+          "is_carry": false,
+          "traits": [
+            "K/DA",
+            "护卫"
+          ],
+          "items": []
+        },
+        {
+          "id": 919075,
+          "key": "DA_Nasus19",
+          "name": "内瑟斯",
+          "short_name": "内瑟斯",
+          "cost": 2,
+          "star": null,
+          "is_carry": false,
+          "traits": [
+            "古典乐",
+            "护卫"
+          ],
+          "items": []
+        },
+        {
+          "id": 919897,
+          "key": "DA_KSante19",
+          "name": "奎桑提",
+          "short_name": "奎桑提",
+          "cost": 3,
+          "star": null,
+          "is_carry": false,
+          "traits": [
+            "心之钢",
+            "护卫"
+          ],
+          "items": []
+        },
+        {
+          "id": 919089,
+          "key": "DA_Leona19",
+          "name": "蕾欧娜",
+          "short_name": "蕾欧娜",
+          "cost": 4,
+          "star": null,
+          "is_carry": false,
+          "traits": [
+            "K/DA",
+            "护卫",
+            "经纪人"
+          ],
+          "items": []
+        },
+        {
+          "id": 919085,
+          "key": "DA_Kennen19",
+          "name": "凯南",
+          "short_name": "凯南",
+          "cost": 1,
+          "star": null,
+          "is_carry": false,
+          "traits": [
+            "真实伤害",
+            "护卫"
+          ],
+          "items": []
+        },
+        {
+          "id": 919024,
+          "key": "DA_Jax19",
+          "name": "贾克斯",
+          "short_name": "贾克斯",
+          "cost": 2,
+          "star": null,
+          "is_carry": false,
+          "traits": [
+            "电子舞曲",
+            "护卫",
+            "迅击鼓手"
+          ],
+          "items": []
+        },
+        {
+          "id": 919804,
+          "key": "DA_Yunara19",
+          "name": "芸阿娜",
+          "short_name": "芸阿娜",
+          "cost": 1,
+          "star": null,
+          "is_carry": true,
+          "traits": [
+            "离子火花",
+            "迅击鼓手"
+          ],
+          "items": []
+        },
+        {
+          "id": 919147,
+          "key": "DA_SeraphineIndie19",
+          "name": "萨勒芬妮",
+          "short_name": "萨勒芬妮",
+          "cost": 2,
+          "star": null,
+          "is_carry": false,
+          "traits": [
+            "独立音乐人"
+          ],
+          "items": []
+        }
+      ],
+      "trait_counts": [
+        {
+          "name": "护卫",
+          "count": 6,
+          "type": "job"
+        },
+        {
+          "name": "K/DA",
+          "count": 2,
+          "type": "race"
+        },
+        {
+          "name": "迅击鼓手",
+          "count": 2,
+          "type": "job"
+        },
+        {
+          "name": "古典乐",
+          "count": 1,
+          "type": "race"
+        },
+        {
+          "name": "心之钢",
+          "count": 1,
+          "type": "race"
+        },
+        {
+          "name": "经纪人",
+          "count": 1,
+          "type": "job"
+        },
+        {
+          "name": "真实伤害",
+          "count": 1,
+          "type": "race"
+        },
+        {
+          "name": "电子舞曲",
+          "count": 1,
+          "type": "race"
+        },
+        {
+          "name": "离子火花",
+          "count": 1,
+          "type": "race"
+        },
+        {
+          "name": "独立音乐人",
+          "count": 1,
+          "type": "race"
+        }
+      ],
+      "item_builds": [
+        {
+          "hero_id": 919804,
+          "hero_name": "芸阿娜",
+          "builds": [
+            [
+              {
+                "id": 539,
+                "name": "鬼索的狂暴之刃"
+              },
+              {
+                "id": 535,
+                "name": "无尽之刃"
+              },
+              {
+                "id": 551,
+                "name": "最后的轻语"
+              }
+            ],
+            [
+              {
+                "id": 20101,
+                "name": "投机者之刃"
+              },
+              {
+                "id": 20009,
+                "name": "金币收集者"
+              },
+              {
+                "id": 31004,
+                "name": "烁刃"
+              }
+            ],
+            [
+              {
+                "id": 519,
+                "name": "锐利之刃"
+              },
+              {
+                "id": 610,
+                "name": "海克斯科技枪刃"
+              },
+              {
+                "id": 31010,
+                "name": "海妖之怒"
+              }
+            ]
+          ]
+        },
+        {
+          "hero_id": 919075,
+          "hero_name": "内瑟斯",
+          "builds": [
+            [
+              {
+                "id": 555,
+                "name": "大天使之杖"
+              },
+              {
+                "id": 529,
+                "name": "汲取剑"
+              },
+              {
+                "id": 613,
+                "name": "泰坦的坚决"
+              }
+            ],
+            [
+              {
+                "id": 20002,
+                "name": "死亡之蔑"
+              },
+              {
+                "id": 30002,
+                "name": "飞升护符"
+              },
+              {
+                "id": 30021,
+                "name": "探索者的护臂"
+              }
+            ],
+            [
+              {
+                "id": 620,
+                "name": "冕卫"
+              },
+              {
+                "id": 31012,
+                "name": "振奋盔甲"
+              },
+              {
+                "id": 616,
+                "name": "圣盾使的誓约"
+              }
+            ]
+          ]
+        },
+        {
+          "hero_id": 919147,
+          "hero_name": "萨勒芬妮",
+          "builds": [
+            [
+              {
+                "id": 561,
+                "name": "莫雷洛秘典"
+              },
+              {
+                "id": 31008,
+                "name": "虚空之杖"
+              },
+              {
+                "id": 567,
+                "name": "蓝霸符"
+              }
+            ],
+            [
+              {
+                "id": 20003,
+                "name": "魔蕴"
+              },
+              {
+                "id": 30002,
+                "name": "飞升护符"
+              },
+              {
+                "id": 30016,
+                "name": "枯萎珠宝"
+              }
+            ]
+          ]
+        }
+      ],
+      "strategy": {
+        "core": "依靠高护卫坦度，后排双c安全输出的常规低费赌狗阵容，有护卫转最佳",
+        "open": "野怪环节爆出羊刀，护卫弈子胡牌即可选择玩这套阵容",
+        "earlyDesc": "出野不拉人口，先上双护卫加芸阿娜，装备能和直接和换怪，2-3之前D四下解锁萨勒芬妮，选秀优先拿攻速和大棒。",
+        "midDesc": "3-1出野可以小d，体系牌全2停手回存，5级正常上体系牌，装备尽量全消化掉，打出强势期，3-5选完秀体系牌多可以抽出芸阿娜三星拉6保连胜，出野把其他3个三星D出来就可以上人口继续补充羁绊。",
+        "finalDesc": "8人口补出6护卫羁绊阵容基本成型，后续还可拉9继续补泽丽提高阵容上限，泽丽不二可挂：蔚 卡牌 芮尔等优质五费。"
+      },
+      "codes": {
+        "jcc": "【阵容码】##MjIwMDIzMzU0MTU0ODE0MTIxNzk3NzYwMzQzODc5",
+        "jcc_en": null,
+        "tft": "0241344a41141240f407440427000000TFTSet19"
+      },
+      "links": {
+        "team_builder": "https://jcc.datatft.com/team-builder/Bks*3CVX3BaBgBl*3DlNEVlFVhOUYVjY3BeBcBj*3-1WWr3BqBoBf*3-1%7CoXoxrgEmqbshqsprsrs19",
+        "early_team_builder": "https://jcc.datatft.com/team-builder/BVhCksOUYVjY%7CoXoxrgEmqbshqsprsrs19",
+        "datatft_page": "https://jcc.datatft.com/comps/tier/16435"
+      },
+      "conditions": {
+        "filterOptionResults": [
+          {
+            "switchVal": true,
+            "name": "芸阿娜",
+            "id": "919804",
+            "type": "hero",
+            "levelValue": "3",
+            "key": "DA_Yunara19",
+            "equipValue": "3"
+          },
+          {
+            "switchVal": true,
+            "traitLevelText": "4+",
+            "traitLevelIdx": "1,2",
+            "name": "护卫",
+            "id": "DA_Bodyguard19",
+            "type": "trait",
+            "levelValue": "任意",
+            "key": "DA_Bodyguard19",
+            "equipValue": "任意"
+          },
+          {
+            "switchVal": true,
+            "name": "内瑟斯",
+            "id": "919075",
+            "type": "hero",
+            "levelValue": "任意",
+            "key": "DA_Nasus19",
+            "equipValue": "任意"
+          },
+          {
+            "switchVal": true,
+            "name": "萨勒芬妮",
+            "id": "919147",
+            "type": "hero",
+            "levelValue": "任意",
+            "key": "DA_Seraphine19_Indie",
+            "equipValue": "任意"
+          }
+        ],
+        "advancedMode": false,
+        "exclusionRewards": false,
+        "exclusionThreeStarFourFive": false,
+        "exclusionDuplicateUnits": false
+      },
+      "tips": [
+        {
+          "desc": "云铲差异：\n云顶萨勒芬妮玩家对战回合结束后发弈子，一个阶段发5次\n铲铲萨勒芬妮在野怪前一回合不计数，一个阶段发4次\n\n萨勒芬妮羁绊独立音乐人：战斗结束后，【萨勒芬妮】会吸引新粉丝，从而为你提供1个随机弈子",
+          "time": "2026-12-04T14:55:21"
+        },
+        {
+          "desc": "云铲差异：\n云顶萨勒芬妮每个阶段发卡的费用有限制\n铲铲萨勒芬妮发弈子没有限制，每次发放的均值比云顶高\n\n萨勒芬妮羁绊独立音乐人：战斗结束后，【萨勒芬妮】会吸引新粉丝，从而为你提供1个随机弈子",
+          "time": "2026-12-04T14:55:07"
+        },
+        {
+          "desc": "云铲差异：\n云顶萨勒芬妮第四个三星弈子发放一个散件锻造器和5金币\n铲铲萨勒芬妮第四个三星弈子发放一个窃贼手套\n\n萨勒芬妮羁绊独立音乐人：当你将1个弈子升至3星时，她会成为“明日新星”，从而升级她的技能并为你带来专属订阅者奖励。\n在将4个弈子升到3星后，她会成为“超级巨星”！",
+          "time": "2026-12-04T14:54:20"
+        }
+      ],
+      "update_time": "2026-12-20T17:52:56"
+    },
+    {
       "id": 16396,
       "title": "7离子火花金克丝",
       "tier": "B",
@@ -4077,18 +4461,18 @@
         "grandmaster": {
           "tier": "B",
           "score": 297.0,
-          "play_rate_pct": 0.49,
-          "top4_rate_pct": 49.3,
+          "play_rate_pct": 0.48,
+          "top4_rate_pct": 48.8,
           "win_rate_pct": 12.4,
-          "avg_place": 4.4772
+          "avg_place": 4.5021
         },
         "challenger": {
           "tier": "B",
           "score": 297.0,
-          "play_rate_pct": 0.49,
-          "top4_rate_pct": 50.1,
+          "play_rate_pct": 0.48,
+          "top4_rate_pct": 49.7,
           "win_rate_pct": 11.7,
-          "avg_place": 4.4619
+          "avg_place": 4.4798
         }
       },
       "champions": [
@@ -4516,18 +4900,18 @@
         "grandmaster": {
           "tier": "B",
           "score": 290.0,
-          "play_rate_pct": 0.37,
-          "top4_rate_pct": 44.3,
-          "win_rate_pct": 7.3,
-          "avg_place": 4.805
+          "play_rate_pct": 0.33,
+          "top4_rate_pct": 44.4,
+          "win_rate_pct": 7.4,
+          "avg_place": 4.7974
         },
         "challenger": {
           "tier": "B",
           "score": 290.0,
-          "play_rate_pct": 0.36,
-          "top4_rate_pct": 42.3,
-          "win_rate_pct": 6.9,
-          "avg_place": 4.8956
+          "play_rate_pct": 0.33,
+          "top4_rate_pct": 42.9,
+          "win_rate_pct": 7.1,
+          "avg_place": 4.8648
         }
       },
       "champions": [
@@ -4920,18 +5304,18 @@
         "grandmaster": {
           "tier": "B",
           "score": 289.0,
-          "play_rate_pct": 0.05,
-          "top4_rate_pct": 37.7,
-          "win_rate_pct": 5.6,
-          "avg_place": 5.0799
+          "play_rate_pct": 0.04,
+          "top4_rate_pct": 37.6,
+          "win_rate_pct": 5.7,
+          "avg_place": 5.1015
         },
         "challenger": {
           "tier": "B",
           "score": 289.0,
           "play_rate_pct": 0.04,
-          "top4_rate_pct": 38.8,
-          "win_rate_pct": 5.6,
-          "avg_place": 5.0409
+          "top4_rate_pct": 37.3,
+          "win_rate_pct": 5.4,
+          "avg_place": 5.0934
         }
       },
       "champions": [
@@ -4952,8 +5336,8 @@
               "name": "石像鬼石板甲"
             },
             {
-              "id": 597,
-              "name": "狂徒铠甲"
+              "id": 31012,
+              "name": "振奋盔甲"
             },
             {
               "id": 33077,
@@ -5310,18 +5694,18 @@
         "grandmaster": {
           "tier": "B",
           "score": 288.0,
-          "play_rate_pct": 0.26,
-          "top4_rate_pct": 51.2,
-          "win_rate_pct": 10.3,
-          "avg_place": 4.4213
+          "play_rate_pct": 0.25,
+          "top4_rate_pct": 51.0,
+          "win_rate_pct": 10.2,
+          "avg_place": 4.4367
         },
         "challenger": {
           "tier": "B",
           "score": 288.0,
-          "play_rate_pct": 0.3,
-          "top4_rate_pct": 52.7,
-          "win_rate_pct": 9.7,
-          "avg_place": 4.3787
+          "play_rate_pct": 0.29,
+          "top4_rate_pct": 51.9,
+          "win_rate_pct": 9.6,
+          "avg_place": 4.4174
         }
       },
       "champions": [
@@ -5696,17 +6080,17 @@
           "tier": "B",
           "score": 287.0,
           "play_rate_pct": 0.03,
-          "top4_rate_pct": 45.1,
-          "win_rate_pct": 21.8,
-          "avg_place": 4.6187
+          "top4_rate_pct": 45.5,
+          "win_rate_pct": 21.4,
+          "avg_place": 4.6443
         },
         "challenger": {
           "tier": "B",
           "score": 287.0,
           "play_rate_pct": 0.02,
-          "top4_rate_pct": 40.2,
-          "win_rate_pct": 21.8,
-          "avg_place": 4.8547
+          "top4_rate_pct": 42.4,
+          "win_rate_pct": 20.2,
+          "avg_place": 4.8271
         }
       },
       "champions": [
@@ -6121,18 +6505,18 @@
         "grandmaster": {
           "tier": "B",
           "score": 286.0,
-          "play_rate_pct": 0.4,
-          "top4_rate_pct": 46.6,
-          "win_rate_pct": 8.6,
-          "avg_place": 4.7457
+          "play_rate_pct": 0.47,
+          "top4_rate_pct": 46.9,
+          "win_rate_pct": 8.5,
+          "avg_place": 4.7329
         },
         "challenger": {
           "tier": "B",
           "score": 286.0,
-          "play_rate_pct": 0.43,
-          "top4_rate_pct": 47.2,
-          "win_rate_pct": 8.0,
-          "avg_place": 4.7257
+          "play_rate_pct": 0.49,
+          "top4_rate_pct": 47.4,
+          "win_rate_pct": 7.9,
+          "avg_place": 4.7036
         }
       },
       "champions": [
@@ -6604,18 +6988,18 @@
         "grandmaster": {
           "tier": "C",
           "score": 185.0,
-          "play_rate_pct": 0.39,
-          "top4_rate_pct": 47.2,
-          "win_rate_pct": 17.9,
-          "avg_place": 4.5542
+          "play_rate_pct": 0.42,
+          "top4_rate_pct": 47.5,
+          "win_rate_pct": 17.7,
+          "avg_place": 4.5487
         },
         "challenger": {
           "tier": "C",
           "score": 185.0,
-          "play_rate_pct": 0.28,
+          "play_rate_pct": 0.3,
           "top4_rate_pct": 47.1,
           "win_rate_pct": 16.0,
-          "avg_place": 4.6101
+          "avg_place": 4.6056
         }
       },
       "champions": [
@@ -7030,9 +7414,9 @@
           "tier": "C",
           "score": 184.0,
           "play_rate_pct": 0.0,
-          "top4_rate_pct": 52.4,
-          "win_rate_pct": 0.0,
-          "avg_place": 4.5714
+          "top4_rate_pct": 50.0,
+          "win_rate_pct": 1.6,
+          "avg_place": 4.6613
         },
         "challenger": {
           "tier": "C",
@@ -7040,7 +7424,7 @@
           "play_rate_pct": 0.0,
           "top4_rate_pct": 50.0,
           "win_rate_pct": 0.0,
-          "avg_place": 4.8333
+          "avg_place": 4.8636
         }
       },
       "champions": [
@@ -7058,16 +7442,16 @@
           ],
           "items": [
             {
+              "id": 623,
+              "name": "薄暮法袍"
+            },
+            {
               "id": 581,
               "name": "石像鬼石板甲"
             },
             {
-              "id": 33057,
-              "name": "心之钢纹章"
-            },
-            {
-              "id": 31012,
-              "name": "振奋盔甲"
+              "id": 583,
+              "name": "日炎斗篷"
             }
           ]
         },
@@ -7448,17 +7832,17 @@
           "tier": "C",
           "score": 183.0,
           "play_rate_pct": 0.04,
-          "top4_rate_pct": 47.8,
-          "win_rate_pct": 6.4,
-          "avg_place": 4.6862
+          "top4_rate_pct": 46.6,
+          "win_rate_pct": 6.6,
+          "avg_place": 4.7444
         },
         "challenger": {
           "tier": "C",
           "score": 183.0,
           "play_rate_pct": 0.03,
-          "top4_rate_pct": 48.3,
-          "win_rate_pct": 5.9,
-          "avg_place": 4.7404
+          "top4_rate_pct": 47.5,
+          "win_rate_pct": 6.8,
+          "avg_place": 4.7573
         }
       },
       "champions": [
@@ -7562,16 +7946,16 @@
           ],
           "items": [
             {
-              "id": 565,
-              "name": "珠光护手"
+              "id": 567,
+              "name": "蓝霸符"
             },
             {
               "id": 553,
               "name": "班克斯的魔法帽"
             },
             {
-              "id": 525,
-              "name": "朔极之矛"
+              "id": 553,
+              "name": "班克斯的魔法帽"
             }
           ]
         },
@@ -7837,17 +8221,17 @@
           "tier": "C",
           "score": 182.0,
           "play_rate_pct": 0.0,
-          "top4_rate_pct": 20.0,
-          "win_rate_pct": 4.3,
-          "avg_place": 6.1478
+          "top4_rate_pct": 19.7,
+          "win_rate_pct": 3.5,
+          "avg_place": 6.1387
         },
         "challenger": {
           "tier": "C",
           "score": 182.0,
           "play_rate_pct": 0.0,
-          "top4_rate_pct": 17.6,
-          "win_rate_pct": 2.9,
-          "avg_place": 6.2353
+          "top4_rate_pct": 14.6,
+          "win_rate_pct": 2.1,
+          "avg_place": 6.4792
         }
       },
       "champions": [
@@ -8142,7 +8526,7 @@
       ],
       "strategy": {
         "core": "优先做阿萝拉装备，派克能处决敌人最好有夜刃存活久一些，梅尔带功能装",
-        "open": "开局法系装备居多，拿到经济海克斯即可玩这套阵容。",
+        "open": "拿到冰甲专属和经济海克斯即可玩这套阵容。有冰甲专属尽量做出三冰甲阵容质变。",
         "earlyDesc": "野怪环节多留法系对子，天才或者法师谁2了用谁，前排用主唱主宰护卫都可以，能连胜尽量连胜，选秀优先拿大棒。",
         "midDesc": "中期不能急着拉7解牛头，因为要凑够85金币解锁派克。最好的节奏是3-7拉7正好有85金币，牛头派克一起解锁。4-1开始大D，阿萝拉牛头双二即可攒钱上人口。牛头左二右二站位眩晕对手C位，洛克左三右三掏对手底角C位。",
         "finalDesc": "牛头阿萝拉二星以后拉9，可以补芮尔开两RNB,没钱可以补卢锡安开三爵士。把五费卡全D到二星阵容即可大成。"
@@ -8193,7 +8577,7 @@
         "exclusionDuplicateUnits": false
       },
       "tips": [],
-      "update_time": "2026-12-17T21:08:04"
+      "update_time": "2026-12-20T15:27:24"
     },
     {
       "id": 16412,
@@ -8211,17 +8595,17 @@
           "tier": "D",
           "score": 81.0,
           "play_rate_pct": 0.02,
-          "top4_rate_pct": 30.9,
-          "win_rate_pct": 4.9,
-          "avg_place": 5.5882
+          "top4_rate_pct": 28.8,
+          "win_rate_pct": 5.8,
+          "avg_place": 5.6588
         },
         "challenger": {
           "tier": "D",
           "score": 81.0,
-          "play_rate_pct": 0.02,
-          "top4_rate_pct": 35.8,
-          "win_rate_pct": 7.0,
-          "avg_place": 5.3422
+          "play_rate_pct": 0.01,
+          "top4_rate_pct": 33.1,
+          "win_rate_pct": 8.6,
+          "avg_place": 5.4122
         }
       },
       "champions": [
@@ -8655,17 +9039,17 @@
           "tier": "D",
           "score": 79.0,
           "play_rate_pct": 0.0,
-          "top4_rate_pct": 40.6,
-          "win_rate_pct": 15.6,
-          "avg_place": 4.5625
+          "top4_rate_pct": 43.9,
+          "win_rate_pct": 12.2,
+          "avg_place": 4.4878
         },
         "challenger": {
           "tier": "D",
           "score": 79.0,
           "play_rate_pct": 0.0,
-          "top4_rate_pct": 50.0,
-          "win_rate_pct": 16.7,
-          "avg_place": 4.1667
+          "top4_rate_pct": 52.6,
+          "win_rate_pct": 15.8,
+          "avg_place": 4.1053
         }
       },
       "champions": [
@@ -8723,7 +9107,20 @@
             "法师",
             "主唱"
           ],
-          "items": []
+          "items": [
+            {
+              "id": 581,
+              "name": "石像鬼石板甲"
+            },
+            {
+              "id": 31012,
+              "name": "振奋盔甲"
+            },
+            {
+              "id": 597,
+              "name": "狂徒铠甲"
+            }
+          ]
         },
         {
           "id": 919555,
@@ -8739,16 +9136,8 @@
           ],
           "items": [
             {
-              "id": 529,
-              "name": "汲取剑"
-            },
-            {
-              "id": 33070,
-              "name": "编舞师纹章"
-            },
-            {
-              "id": 33073,
-              "name": "舞者纹章"
+              "id": 33057,
+              "name": "心之钢纹章"
             }
           ]
         },
@@ -8806,7 +9195,12 @@
             "非主流",
             "花式射手"
           ],
-          "items": []
+          "items": [
+            {
+              "id": 33062,
+              "name": "摇滚恶魔纹章"
+            }
+          ]
         },
         {
           "id": 919164,
@@ -9102,17 +9496,17 @@
           "tier": "D",
           "score": 78.0,
           "play_rate_pct": 0.0,
-          "top4_rate_pct": 54.1,
-          "win_rate_pct": 6.1,
-          "avg_place": 4.3986
+          "top4_rate_pct": 56.8,
+          "win_rate_pct": 7.2,
+          "avg_place": 4.288
         },
         "challenger": {
           "tier": "D",
           "score": 78.0,
           "play_rate_pct": 0.0,
-          "top4_rate_pct": 61.5,
-          "win_rate_pct": 10.3,
-          "avg_place": 4.3333
+          "top4_rate_pct": 56.1,
+          "win_rate_pct": 12.1,
+          "avg_place": 4.4242
         }
       },
       "champions": [
@@ -9232,12 +9626,12 @@
               "name": "珠光护手"
             },
             {
-              "id": 525,
-              "name": "朔极之矛"
+              "id": 619,
+              "name": "纳什之牙"
             },
             {
-              "id": 617,
-              "name": "强袭者的链枷"
+              "id": 525,
+              "name": "朔极之矛"
             }
           ]
         },
@@ -9549,17 +9943,17 @@
           "tier": "D",
           "score": 77.0,
           "play_rate_pct": 0.01,
-          "top4_rate_pct": 27.7,
-          "win_rate_pct": 5.2,
-          "avg_place": 5.6659
+          "top4_rate_pct": 27.0,
+          "win_rate_pct": 5.4,
+          "avg_place": 5.6856
         },
         "challenger": {
           "tier": "D",
           "score": 77.0,
           "play_rate_pct": 0.01,
-          "top4_rate_pct": 26.8,
-          "win_rate_pct": 2.9,
-          "avg_place": 5.7899
+          "top4_rate_pct": 29.0,
+          "win_rate_pct": 3.6,
+          "avg_place": 5.6218
         }
       },
       "champions": [
@@ -9616,7 +10010,7 @@
           "name": "伊芙琳",
           "short_name": "伊芙琳",
           "cost": 3,
-          "star": null,
+          "star": 3,
           "is_carry": false,
           "traits": [
             "K/DA",
@@ -9949,17 +10343,17 @@
           "tier": "D",
           "score": 76.0,
           "play_rate_pct": 0.0,
-          "top4_rate_pct": 17.1,
-          "win_rate_pct": 2.9,
-          "avg_place": 6.0286
+          "top4_rate_pct": 12.0,
+          "win_rate_pct": 2.0,
+          "avg_place": 6.36
         },
         "challenger": {
           "tier": "D",
           "score": 76.0,
           "play_rate_pct": 0.0,
-          "top4_rate_pct": 28.6,
-          "win_rate_pct": 14.3,
-          "avg_place": 5.7143
+          "top4_rate_pct": 16.7,
+          "win_rate_pct": 8.3,
+          "avg_place": 6.0833
         }
       },
       "champions": [
@@ -10096,12 +10490,12 @@
               "name": "无尽之刃"
             },
             {
-              "id": 525,
-              "name": "朔极之矛"
+              "id": 551,
+              "name": "最后的轻语"
             },
             {
-              "id": 617,
-              "name": "强袭者的链枷"
+              "id": 525,
+              "name": "朔极之矛"
             }
           ]
         },
@@ -10402,17 +10796,17 @@
           "tier": "D",
           "score": 75.0,
           "play_rate_pct": 0.0,
-          "top4_rate_pct": 40.6,
+          "top4_rate_pct": 39.2,
           "win_rate_pct": 0.0,
-          "avg_place": 5.25
+          "avg_place": 5.2745
         },
         "challenger": {
           "tier": "D",
           "score": 75.0,
           "play_rate_pct": 0.0,
-          "top4_rate_pct": 50.0,
+          "top4_rate_pct": 52.9,
           "win_rate_pct": 0.0,
-          "avg_place": 4.8333
+          "avg_place": 4.6471
         }
       },
       "champions": [
@@ -10431,16 +10825,16 @@
           ],
           "items": [
             {
+              "id": 623,
+              "name": "薄暮法袍"
+            },
+            {
               "id": 581,
               "name": "石像鬼石板甲"
             },
             {
               "id": 31012,
               "name": "振奋盔甲"
-            },
-            {
-              "id": 597,
-              "name": "狂徒铠甲"
             }
           ]
         },
@@ -10470,7 +10864,20 @@
             "海之歌",
             "主宰"
           ],
-          "items": []
+          "items": [
+            {
+              "id": 581,
+              "name": "石像鬼石板甲"
+            },
+            {
+              "id": 31012,
+              "name": "振奋盔甲"
+            },
+            {
+              "id": 597,
+              "name": "狂徒铠甲"
+            }
+          ]
         },
         {
           "id": 919245,
@@ -10824,17 +11231,17 @@
           "tier": "D",
           "score": 74.0,
           "play_rate_pct": 0.0,
-          "top4_rate_pct": 37.9,
+          "top4_rate_pct": 42.9,
           "win_rate_pct": 0.0,
-          "avg_place": 5.3103
+          "avg_place": 5.1667
         },
         "challenger": {
           "tier": "D",
           "score": 74.0,
           "play_rate_pct": 0.0,
-          "top4_rate_pct": 20.0,
+          "top4_rate_pct": 25.0,
           "win_rate_pct": 0.0,
-          "avg_place": 5.2
+          "avg_place": 5.25
         }
       },
       "champions": [
@@ -11687,18 +12094,18 @@
         "grandmaster": {
           "tier": "D",
           "score": 72.0,
-          "play_rate_pct": 0.06,
-          "top4_rate_pct": 13.2,
-          "win_rate_pct": 1.1,
-          "avg_place": 6.2786
+          "play_rate_pct": 0.05,
+          "top4_rate_pct": 13.8,
+          "win_rate_pct": 1.4,
+          "avg_place": 6.2621
         },
         "challenger": {
           "tier": "D",
           "score": 72.0,
           "play_rate_pct": 0.05,
-          "top4_rate_pct": 12.6,
-          "win_rate_pct": 0.2,
-          "avg_place": 6.3669
+          "top4_rate_pct": 11.9,
+          "win_rate_pct": 0.8,
+          "avg_place": 6.3703
         }
       },
       "champions": [
@@ -12069,17 +12476,17 @@
           "tier": "D",
           "score": 71.0,
           "play_rate_pct": 0.0,
-          "top4_rate_pct": 34.8,
-          "win_rate_pct": 2.9,
-          "avg_place": 5.2464
+          "top4_rate_pct": 45.1,
+          "win_rate_pct": 6.9,
+          "avg_place": 4.7257
         },
         "challenger": {
           "tier": "D",
           "score": 71.0,
           "play_rate_pct": 0.0,
-          "top4_rate_pct": 30.8,
-          "win_rate_pct": 3.8,
-          "avg_place": 5.5769
+          "top4_rate_pct": 40.8,
+          "win_rate_pct": 2.0,
+          "avg_place": 5.0
         }
       },
       "champions": [
@@ -12110,7 +12517,20 @@
             "大触打击乐",
             "主唱"
           ],
-          "items": []
+          "items": [
+            {
+              "id": 620,
+              "name": "冕卫"
+            },
+            {
+              "id": 581,
+              "name": "石像鬼石板甲"
+            },
+            {
+              "id": 616,
+              "name": "圣盾使的誓约"
+            }
+          ]
         },
         {
           "id": 919060,
@@ -12126,16 +12546,16 @@
           ],
           "items": [
             {
-              "id": 620,
-              "name": "冕卫"
-            },
-            {
               "id": 581,
               "name": "石像鬼石板甲"
             },
             {
               "id": 616,
               "name": "圣盾使的誓约"
+            },
+            {
+              "id": 597,
+              "name": "狂徒铠甲"
             }
           ]
         },
@@ -12461,17 +12881,17 @@
           "tier": "D",
           "score": 70.0,
           "play_rate_pct": 0.02,
-          "top4_rate_pct": 32.7,
-          "win_rate_pct": 9.0,
-          "avg_place": 5.2548
+          "top4_rate_pct": 34.0,
+          "win_rate_pct": 9.5,
+          "avg_place": 5.2016
         },
         "challenger": {
           "tier": "D",
           "score": 70.0,
           "play_rate_pct": 0.01,
-          "top4_rate_pct": 29.3,
-          "win_rate_pct": 7.0,
-          "avg_place": 5.4904
+          "top4_rate_pct": 29.9,
+          "win_rate_pct": 8.2,
+          "avg_place": 5.4467
         }
       },
       "champions": [
@@ -12874,17 +13294,17 @@
           "tier": "D",
           "score": 69.0,
           "play_rate_pct": 0.0,
-          "top4_rate_pct": 22.5,
-          "win_rate_pct": 1.3,
-          "avg_place": 5.9875
+          "top4_rate_pct": 22.6,
+          "win_rate_pct": 0.8,
+          "avg_place": 5.9113
         },
         "challenger": {
           "tier": "D",
           "score": 69.0,
           "play_rate_pct": 0.0,
-          "top4_rate_pct": 19.2,
-          "win_rate_pct": 3.8,
-          "avg_place": 6.0
+          "top4_rate_pct": 26.3,
+          "win_rate_pct": 2.6,
+          "avg_place": 5.8421
         }
       },
       "champions": [
@@ -12955,7 +13375,12 @@
             "主宰",
             "天才"
           ],
-          "items": []
+          "items": [
+            {
+              "id": 33056,
+              "name": "K/DA纹章"
+            }
+          ]
         },
         {
           "id": 919089,
@@ -12970,12 +13395,7 @@
             "护卫",
             "经纪人"
           ],
-          "items": [
-            {
-              "id": 621,
-              "name": "适应性头盔"
-            }
-          ]
+          "items": []
         },
         {
           "id": 919028,
@@ -13023,12 +13443,12 @@
               "name": "珠光护手"
             },
             {
-              "id": 525,
-              "name": "朔极之矛"
+              "id": 619,
+              "name": "纳什之牙"
             },
             {
-              "id": 617,
-              "name": "强袭者的链枷"
+              "id": 525,
+              "name": "朔极之矛"
             }
           ]
         },

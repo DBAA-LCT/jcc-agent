@@ -29,14 +29,17 @@ export interface UnlockBoard {
 }
 
 const SIZE = 9
+/** guideRank 里表示「不是攻略主力」的哨兵值 */
+const NO_GUIDE = 1 << 20
 /** 凑够 9 个激活羁绊至少要占的羁绊格：7 个两两配对 + 2 个单人即激活的 */
 const MIN_SLOTS = 16
 const MAX_SOLUTIONS = 2000
 /**
  * 搜索按节点数计费而不是按时间：同样的数据在任何机器上都得到同样的板面。
- * 每一轮给各个组合同样的节点额度，都没找到就加码再来一轮。
+ * 每一轮给各个组合同样的节点额度，没搜完的组合下一轮加码再来一轮。
+ * 第三轮 20 万节点和 40 万节点找到的板面一样好，再多只是白等。
  */
-const ROUND_NODES = [4000, 30_000, 400_000]
+const ROUND_NODES = [4000, 30_000, 200_000]
 const TOTAL_NODES = 6_000_000
 /** 自选棋子时池子可能很大：合奏子只取强度最高的这些去组合 */
 const MAX_HEZOU = 10
@@ -108,8 +111,8 @@ class Search {
   constructor(p: Prepared, hezou: number[], guide: number[]) {
     this.p = p
     this.m = p.m
-    this.rank = new Int32Array(this.m.n).fill(1 << 20)
-    this.guideRank = new Int32Array(this.m.n).fill(1 << 20)
+    this.rank = new Int32Array(this.m.n).fill(NO_GUIDE)
+    this.guideRank = new Int32Array(this.m.n).fill(NO_GUIDE)
     // 优先级：本局合奏子 > 攻略主力 > 其余，都按 9 级强度
     const byStrength = (a: number, b: number) => this.m.strength[9][b] - this.m.strength[9][a] || this.m.units[a].id - this.m.units[b].id
     const rest = p.candidates.filter((i) => !hezou.includes(i) && !guide.includes(i))
@@ -172,11 +175,20 @@ class Search {
     }
   }
 
-  /** 越多攻略主力越好，其次棋子强度 */
+  /**
+   * 板面打分：少带一费卡优先于多带一张攻略主力（一费卡要提前留格子，最拖节奏），
+   * 再比攻略主力带了多少、主力之间按强度，最后比其余棋子强度。
+   */
   private score(): number {
     let s = 0
-    for (const i of this.list) s += (SIZE - this.guideRank[i]) * 1000 + this.m.strength[9][i]
-    return s
+    let oneCost = 0
+    for (const i of this.list) {
+      const rank = this.guideRank[i]
+      if (rank < NO_GUIDE) s += W.unlockScore.guideUnit - rank * W.unlockScore.guideRank
+      if (this.m.units[i].cost === 1) oneCost++
+      s += this.m.strength[9][i] - (W.unlockCostPenalty[this.m.units[i].cost] ?? 0)
+    }
+    return s - oneCost * W.unlockScore.oneCost
   }
 
   /** 返回 false 表示额度用完或解已经够多，上层不必再搜 */
@@ -288,28 +300,29 @@ const standardBoard = (m: Model): number[] =>
 
 /**
  * 在某一种口径下（算不算 K/DA）找板面：优先多带本局合奏子（最多 3 个）。
- * 同样带 3 个合奏子有好几种选法时，取这一轮里攻略主力带得最多的那套。
+ * 同样带 3 个合奏子有好几种选法时，取一费卡最少、攻略主力带得最多的那套。
+ * 每一轮给各个组合同样的节点额度，没搜完的组合下一轮加码重试，
+ * 已经出过解的组合也要等搜完才停——提前返回会漏掉后面更省的板面。
  */
 function searchRounds(m: Model, ordered: number[], guide: number[], ignoreStar: boolean): { units: number[]; nodes: number } | null {
   let spent = 0
   for (const k of [3, 2, 1]) {
     if (k > ordered.length) continue
     const subsets = [...combinations(ordered, k)]
-    // 还没搜完（也没搜到）的组合，下一轮加码重试
     let todo = subsets.map((_, i) => i)
+    let best: UnlockSearch | null = null
     for (const limit of ROUND_NODES) {
-      let best: UnlockSearch | null = null
       const next: number[] = []
       for (const i of todo) {
         const r = findUnlockBoard(m, subsets[i], guide, limit, ignoreStar)
         spent += r.nodes
-        if (r.units.length) best = !best || r.score > best.score ? r : best
-        else if (!r.exhausted) next.push(i)
+        if (r.units.length && (!best || r.score > best.score)) best = r
+        if (!r.exhausted) next.push(i)
       }
-      if (best) return { units: best.units, nodes: spent }
       todo = next
       if (todo.length === 0 || spent >= TOTAL_NODES) break
     }
+    if (best) return { units: best.units, nodes: spent }
   }
   return null
 }

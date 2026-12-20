@@ -1,8 +1,10 @@
-import type { Ref } from 'react'
+import { useMemo, useState, type Ref } from 'react'
 import { ANCHOR_COMP, BANDS, COMPS, GROUPS, HEZOU_TRAIT, SONA, UNIT_BY_ID } from '../engine/dataset.ts'
+import { buildPhaseBoards, type PhaseKey } from '../engine/phases.ts'
 import { STAGES, W } from '../engine/weights.ts'
 import type { BandChoice, Board, HezouGroup, Recommendation, StageKey, Unit } from '../types.ts'
 import { costClass } from '../lib/ui.ts'
+import { BoardGrid } from './BoardGrid.tsx'
 import { GearList, LineupView } from './LineupView.tsx'
 import { TraitPanel } from './TraitPanel.tsx'
 import { UnlockChecklist } from './UnlockChecklist.tsx'
@@ -29,6 +31,9 @@ interface Props {
   onReset: () => void
   stage: StageKey
   onStage: (stage: StageKey) => void
+  /** 灵光已满 20 次：解锁后不用再硬留 3 合奏 */
+  lingguangFull: boolean
+  onLingguangFull: (v: boolean) => void
   pending: boolean
 }
 
@@ -61,20 +66,24 @@ function Stats({ board }: { board: Board }) {
 }
 
 /** 这个阶段怎么打：一两句话 */
-function StageNote({ rec, stage }: { rec: Recommendation; stage: StageKey }) {
+function StageNote({ rec, stage, lingguangFull }: { rec: Recommendation; stage: StageKey; lingguangFull: boolean }) {
   const board = rec.boards[stage]
   if (!board) return null
   const lines: string[] = []
   if (stage === 'lv9pre') {
-    lines.push('临时板面：野怪回合换上这 9 个，9 个羁绊同时激活后下一个商店必出史密奇，拿到就换回主力。')
+    lines.push('临时板面：9 级野怪回合换上这 9 个，一费卡不用前期留；9 个羁绊同时激活后下一个商店必出史密奇，拿到就换回主力。')
     if (rec.unlock && !rec.unlock.starFree) lines.push('K/DA 按星级计算：场上的 K/DA 棋子要有一个升到 2 星。')
   } else {
     const on = new Set(board.units.map((u) => u.id))
     const out = ANCHOR_COMP.champions.map((c) => c.id).filter((id) => id !== SONA?.id && !on.has(id)).map((id) => UNIT_BY_ID.get(id)?.name ?? '')
     lines.push(
       stage === 'lv9'
-        ? '史密奇到手后的 9 人：史密奇、蒙多固定，保留 3 合奏，其余用攻略阵容的主力。'
-        : '攻略阵容打底，娑娜不占人口、和本局合奏子凑成 3 合奏；金色「固定」的不换，带「合奏」的随本局合奏组。'
+        ? lingguangFull
+          ? '史密奇到手后的 9 人：史密奇、蒙多固定，灵光已满不再硬留合奏，其余按羁绊和强度挑主力。'
+          : '史密奇到手后的 9 人：史密奇、蒙多固定，保留 3 合奏，其余用攻略阵容的主力。'
+        : lingguangFull
+          ? '攻略阵容打底，娑娜占一格；金色「固定」的不换，灵光已满不用再凑合奏，按羁绊和强度挑人。'
+          : '攻略阵容打底，娑娜占一格、和本局合奏子凑成 3 合奏；金色「固定」的不换，带「合奏」的随本局合奏组。'
     )
     if (out.length) lines.push(`攻略阵容里的${out.map((n) => `「${n}」`).join('')}这局先不上场。`)
   }
@@ -166,10 +175,18 @@ export function ResultPanel({
   onReset,
   stage,
   onStage,
+  lingguangFull,
+  onLingguangFull,
   pending,
 }: Props) {
   const cls = `results ${pending ? 'pending' : ''}`
   const poolUnits = rec.pool.ids.length
+  const [phase, setPhase] = useState<PhaseKey>('early')
+  const phaseBoards = useMemo(
+    () => buildPhaseBoards(rec.pool.ids, rec.boards.lv10, lingguangFull),
+    [rec.pool.ids, rec.boards.lv10, lingguangFull],
+  )
+  const phaseBoard = phaseBoards.find((b) => b.key === phase) ?? phaseBoards[0]
 
   // 还没选：欢迎页 + 直接可点的 40 组
   if (empty && !conflict) {
@@ -279,6 +296,11 @@ export function ResultPanel({
                 ))}
               </ul>
             ) : null}
+            <label className="toggle-row">
+              <input type="checkbox" checked={lingguangFull} onChange={(e) => onLingguangFull(e.target.checked)} />
+              <span>灵光已满 20 次</span>
+              <small className="muted">勾上后解锁后不再硬留 3 合奏，按羁绊和强度挑人</small>
+            </label>
           </>
         )}
       </section>
@@ -295,7 +317,7 @@ export function ResultPanel({
           </div>
           <div className="stage-body">
             <Stats board={board} />
-            <StageNote rec={rec} stage={stage} />
+            <StageNote rec={rec} stage={stage} lingguangFull={lingguangFull} />
             <h3 className="sec">阵容</h3>
             <LineupView board={board} />
             <h3 className="sec">装备</h3>
@@ -305,6 +327,31 @@ export function ResultPanel({
             <h3 className="sec">羁绊</h3>
             <TraitPanel board={board} />
           </div>
+        </section>
+      ) : null}
+
+      {rec.playable && phaseBoard ? (
+        <section className="panel">
+          <div className="panel-head">
+            <h2>前中后期站位</h2>
+            <span className="muted small">参考游戏阵容编辑器 · 前中期按本局合奏组推导</span>
+          </div>
+          <div className="phase-tabs" role="tablist" aria-label="时期">
+            {phaseBoards.map((b) => (
+              <button
+                key={b.key}
+                type="button"
+                role="tab"
+                aria-selected={phase === b.key}
+                className={phase === b.key ? 'on' : ''}
+                onClick={() => setPhase(b.key)}
+              >
+                <b>{b.title.split(' · ')[0]}</b>
+                <span>{b.level} 人口</span>
+              </button>
+            ))}
+          </div>
+          <BoardGrid board={phaseBoard} />
         </section>
       ) : null}
 

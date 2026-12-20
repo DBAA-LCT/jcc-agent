@@ -1,6 +1,7 @@
 node_modules/
 dist/
 .zcode/
+.workbuddy/
 *.log
 .DS_Store
 .env

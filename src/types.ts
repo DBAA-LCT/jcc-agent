@@ -124,8 +124,6 @@ export interface BoardUnit {
   items: number[]
   /** 本局带「合奏」羁绊 */
   hezou: boolean
-  /** 不占人口栏位（娑娜） */
-  free: boolean
 }
 
 export interface BoardTraitState {
@@ -167,6 +165,10 @@ export interface Alternative {
   compId: number
   fit: number
   overlap: number[]
+  /** 按实战数据重算的战力分与评级（DataTFT 自带的分档和实战对不上） */
+  power: number
+  tier: string
+  lowSample: boolean
 }
 
 /** 9 级解锁板面的搜索结果摘要 */

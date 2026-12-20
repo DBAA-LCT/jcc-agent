@@ -2,12 +2,13 @@
  * 推荐入口：给定本局合奏组，给出三套阵容——
  *   9 级·解锁前：9 个棋子同时激活 9 个非专属羁绊，用来解锁史密奇（尽量带上本局合奏子）
  *   9 级·解锁后：史密奇、蒙多医生 + 3 个本局合奏子 + 攻略阵容的骨架
- *   10 级·大成：史密奇、蒙多医生 + 2 个本局合奏子 + 攻略骨架 + 娑娜（不占人口，算第 3 个合奏）
+ *   10 级·大成：史密奇、蒙多医生 + 2 个本局合奏子 + 攻略骨架 + 娑娜（娑娜占一个人口，算第 3 个合奏）
  * 另外给出娑娜的乐队、开局提示和匹配的现成阵容。
  */
 import { ANCHOR_COMP, BANDS, COMPS, GROUPS, ITEM_BY_ID, SONA, TRAIT_BY_KEY, UNIT_BY_ID } from './dataset.ts'
 import { BoardState } from './board.ts'
 import { MODEL } from './model.ts'
+import { compPower } from './power.ts'
 import { combinations, countActive, searchUnlockBoard } from './unlock.ts'
 import { ANCHOR_TITLE, W } from './weights.ts'
 import type {
@@ -18,14 +19,10 @@ import type {
   BoardRole,
   BoardTraitState,
   BoardUnit,
-  Comp,
   HezouGroup,
   Recommendation,
   StageKey,
 } from '../types.ts'
-
-/** 娑娜不占人口栏位：10 级板面 = 10 个常规格 + 娑娜 */
-const SONA_FREE_SLOT = true
 
 const STAGE_LEVEL: Record<StageKey, number> = { lv9pre: 9, lv9: 9, lv10: 10 }
 
@@ -91,7 +88,7 @@ function cleanItems(ids: number[]): number[] {
   return ids.filter((id) => !isSpecialItem(id)).slice(0, 3)
 }
 
-function itemsFor(unitId: number): number[] {
+export function itemsFor(unitId: number): number[] {
   // 优先取去掉纹章后至少还剩两件的那套出装
   const clean = (ITEM_BUILDS.get(unitId) ?? []).map(cleanItems).find((b) => b.length >= 2)
   return clean ?? cleanItems(UNIT_BY_ID.get(unitId)?.recItems ?? [])
@@ -173,7 +170,6 @@ function decorate(state: BoardState, stage: StageKey): Board {
     origin: originOf(i),
     items: itemsFor(m.units[i].id),
     hezou: state.hezouFlag[i] === 1,
-    free: i === sona && SONA_FREE_SLOT,
   }))
 
   const traits: BoardTraitState[] = []
@@ -213,7 +209,7 @@ function decorate(state: BoardState, stage: StageKey): Board {
 // ---- 解锁后的阵容 ----
 /**
  * 固定棋子 + 本局合奏子，剩下的格子从攻略骨架里挑。
- * 先保证合奏数量（10 级有娑娜，所以比 9 级少带一个；能上场的合奏子不够就降级），
+ * 先保证合奏数量（10 级要留一个格子给娑娜，所以合奏子比 9 级少带一个；能上场的合奏子不够就降级），
  * 再比激活的非专属羁绊数，最后比棋子强度。解的空间很小，直接枚举。
  */
 export function fixedLineup(pool: number[], level: number, hezouTarget: number): number[] {
@@ -237,15 +233,18 @@ export function fixedLineup(pool: number[], level: number, hezouTarget: number):
 }
 
 // ---- 开局提示 ----
-function buildHints(pool: number[]): { hints: string[]; summary: Recommendation['pool'] } {
+function buildHints(pool: number[], lingguangFull: boolean): { hints: string[]; summary: Recommendation['pool'] } {
   const m = MODEL
   const hints: string[] = []
-  // 前期凑 3 合奏攒灵光：优先便宜的，容易摸到
+  // 前期凑 3 合奏攒灵光：优先质量高的；一费卡要提前留格子、拖节奏，来牌不顺就先强势卡过渡
   const trio = [...pool]
     .filter((i) => !m.units[i].unlock)
-    .sort((a, b) => m.units[a].cost - m.units[b].cost || m.strength[8][b] - m.strength[8][a] || m.units[a].id - m.units[b].id)
+    .sort((a, b) => m.strength[8][b] - m.strength[8][a] || m.units[a].cost - m.units[b].cost || m.units[a].id - m.units[b].id)
     .slice(0, 3)
-  if (trio.length === W.minHezou) hints.push(`前期用 ${trio.map((i) => m.units[i].name).join('、')} 凑 3 合奏攒灵光`)
+  if (trio.length === W.minHezou) {
+    if (lingguangFull) hints.push(`灵光已满，合奏子不用刻意凑 3 个，${trio[0] ? m.units[trio[0]].name : ''}强的再用`)
+    else hints.push(`顺手挂 ${trio.map((i) => m.units[i].name).join('、')} 凑 3 合奏攒灵光；一费卡别硬留，先用强势卡过渡`)
+  }
 
   // 攻略口径：合奏子是物理就把物理装合给合奏子；法术同理
   const ad = pool.filter((i) => m.units[i].roleKey.startsWith('AD')).length
@@ -282,12 +281,13 @@ function buildHints(pool: number[]): { hints: string[]; summary: Recommendation[
 }
 
 // ---- 备选阵容 ----
-const TIER_FIT: Record<string, number> = { S: 1.25, A: 1.1, B: 1, C: 0.8, D: 0.6 }
+/** 想转阵，先看这套阵容本身强不强；同强度下再看本局合奏子能复用几个 */
+const MAX_ALTS = 6
 
 /**
- * 备选阵容：合奏子是本局的自然来牌，共用棋子越多越适合当转阵落点，所以按共用数优先；
- * 同共用数内按契合度排：契合度 = (共用棋子 + 0.25 × 羁绊有交集的棋子) × 阵容强度，
- * 阵容强度 = 梯度 × 前四率 × 平均名次（名次因子限制在 0.75~1.25，避免小样本极端值）。
+ * 备选阵容：按实战战力优先，让玩家看到强势阵容；同档内再看本局合奏子能复用几个、羁绊有无交集。
+ * 战力分用 compPower 算（前四率 + 登顶率 + 平均名次，按登场率打折），不再信 DataTFT 自带的 S/A/B/C/D。
+ * 登场率极低的（几场对局的偶然高分）沉到最后，需要专属强化的阵容降权。
  */
 function rankAlternatives(pool: number[]): Alternative[] {
   const m = MODEL
@@ -306,16 +306,23 @@ function rankAlternatives(pool: number[]): Alternative[] {
       if (overlap.includes(m.units[i].id)) continue
       if (m.unitTraits[i].some((t) => compTraits.has(t))) traitOverlap++
     }
-    const stat = comp.stats.grandmaster ?? comp.stats.challenger
-    const top4 = 0.5 + (stat?.top4_rate_pct ?? 40) / 100
-    const place = Math.min(1.25, Math.max(0.75, (7 - (stat?.avg_place ?? 4.5)) / 2.5))
-    const strength = (TIER_FIT[comp.tier] ?? 0.8) * top4 * place
-    let fit = (overlap.length + 0.25 * traitOverlap) * strength
-    if (W.heroAugment.test(comp.title) && overlap.length < 2) fit *= 0.5
-    out.push({ compId: comp.id, fit, overlap })
+    const power = compPower(comp)
+    // 契合度只用来在同档战力里排序：共用棋子 + 羁绊交集
+    const fit = overlap.length + 0.25 * traitOverlap
+    out.push({ compId: comp.id, fit, overlap, power: power.score, tier: power.tier, lowSample: power.lowSample })
   }
-  out.sort((a, b) => b.overlap.length - a.overlap.length || b.fit - a.fit || a.compId - b.compId)
-  return out.slice(0, 6)
+  // 样本充足的强势优先；低样本沉底；再看合奏复用数和羁绊交集
+  out.sort(
+    (a, b) =>
+      Number(a.lowSample) - Number(b.lowSample) ||
+      b.power - a.power ||
+      b.overlap.length - a.overlap.length ||
+      b.fit - a.fit ||
+      a.compId - b.compId,
+  )
+  // 样本充足的凑不够 6 套时，才用低样本的补位
+  const solid = out.filter((a) => !a.lowSample)
+  return (solid.length >= MAX_ALTS ? solid : out).slice(0, MAX_ALTS)
 }
 
 /**
@@ -325,15 +332,13 @@ function rankAlternatives(pool: number[]): Alternative[] {
 function nearestComp(board: Board | undefined): Recommendation['nearest'] {
   if (!board) return null
   const ids = new Set(board.units.map((u) => u.id))
-  const top4 = (comp: Comp) => (comp.stats.grandmaster ?? comp.stats.challenger)?.top4_rate_pct ?? 0
   const ranked = COMPS.filter((comp) => comp.codes.jcc)
     .map((comp) => ({ comp, shared: comp.champions.filter((c) => ids.has(c.id)).length }))
     .filter((x) => x.shared > 0)
     .sort(
       (a, b) =>
         b.shared - a.shared ||
-        (TIER_FIT[b.comp.tier] ?? 0.8) - (TIER_FIT[a.comp.tier] ?? 0.8) ||
-        top4(b.comp) - top4(a.comp) ||
+        compPower(b.comp).score - compPower(a.comp).score ||
         a.comp.id - b.comp.id,
     )
   const top = ranked[0]
@@ -341,14 +346,14 @@ function nearestComp(board: Board | undefined): Recommendation['nearest'] {
 }
 
 // ---- 入口 ----
-export function recommend(poolIds: number[]): Recommendation {
+export function recommend(poolIds: number[], lingguangFull = false): Recommendation {
   const m = MODEL
   const pool = [...new Set(poolIds)]
     .map((id) => m.idxOf.get(id))
     .filter((i): i is number => i !== undefined)
     .sort((a, b) => m.units[a].id - m.units[b].id)
 
-  const { hints, summary } = buildHints(pool)
+  const { hints, summary } = buildHints(pool, lingguangFull)
   const result: Recommendation = {
     playable: pool.length >= W.minHezou,
     warnings: [],
@@ -374,14 +379,17 @@ export function recommend(poolIds: number[]): Recommendation {
   result.boards.lv9pre = decorate(pre, 'lv9pre')
   if (unlock.active < W.unlockTraits) result.warnings.push(`这套只能激活 ${unlock.active} 个非专属羁绊，还差 ${W.unlockTraits - unlock.active} 个，需要纹章补足`)
 
-  // 9 级·解锁后：史密奇到手，保留 3 合奏
+  // 灵光满 20 次后合奏只图 12% 加成，不再为了攒灵光硬留 3 个；目标降到 0，纯按羁绊和强度挑人。
+  // 解锁前不看开关：解锁史密奇的 9 羁绊与灵光无关，那套板面只上一轮。
+  const hezouGoal = lingguangFull ? 0 : W.minHezou
+  // 9 级·解锁后：史密奇到手，灵光没满时保留 3 合奏
   const post = new BoardState(m, 9, hezouFlags)
-  for (const i of fixedLineup(pool, 9, W.minHezou)) post.add(i)
+  for (const i of fixedLineup(pool, 9, hezouGoal)) post.add(i)
   result.boards.lv9 = decorate(post, 'lv9')
 
-  // 10 级·大成：娑娜自己就是第 3 个合奏
+  // 10 级·大成：娑娜占一格，自己带合奏；灵光没满时再留 2 个合奏子凑 3
   const full = new BoardState(m, 10, hezouFlags)
-  for (const i of fixedLineup(pool, 10, W.minHezou - 1)) full.add(i)
+  for (const i of fixedLineup(pool, 9, lingguangFull ? 0 : W.minHezou - 1)) full.add(i)
   full.add(m.sonaIdx)
   const band = chooseBand(full)
   result.band = band?.choice ?? null
