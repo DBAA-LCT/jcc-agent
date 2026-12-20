@@ -1,11 +1,13 @@
 # 项目目录说明（PROJECT_STRUCTURE）
 
-本仓库是金铲铲之战策略推荐项目，包含**两条并行开发线**，由两位开发者分别负责：
+本仓库是金铲铲之战策略推荐项目，包含**两条并行开发线**：
 
-| 开发线 | 目录 | 负责人 | 技术栈 |
+| 开发线 | 目录 | 技术栈 | 说明 |
 | --- | --- | --- | --- |
-| 网页端 | `jcc-hezou/` | 协作者（前端/推荐引擎） | Vite + React + TypeScript |
-| AI Agent | `agent-server/` + `agent-client/` | 仓库主人 | Python + FastAPI / Node.js CLI |
+| 网页端（默认线） | `jcc-hezou/` | Vite + React + TypeScript | 接手网页端开发，直接在 `jcc-hezou/` 里提交 |
+| AI Agent | `agent-server/` + `agent-client/` | Python + FastAPI / Node.js CLI | 后端与命令行客户端 |
+
+> 约定：两条线目录互相独立，谁开发哪条线，改动就只落在对应目录里，互不干扰。
 
 > 历史：网页端原本平铺在仓库根目录（早期叫 `demo/`）。为了让两条线互不干扰，
 > 已整体迁入 `jcc-hezou/`，根目录只留公共配置和文档。
@@ -14,7 +16,7 @@
 
 ```
 jcc-agent/
-├─ jcc-hezou/               网页端（另一位开发者在这里提交）
+├─ jcc-hezou/               网页端（默认开发线，改动都在这个目录里）
 │  ├─ src/                  React 应用
 │  │  ├─ components/        UI 组件（GroupFinder / LineupView / BoardGrid ...）
 │  │  ├─ engine/            推荐引擎（recommend / power / phases / weights ...）
@@ -45,12 +47,13 @@ jcc-agent/
 
 各包内的具体职责写在对应 `__init__.py` 的文档字符串里（后端）和各目录的代码注释里。
 
-## 分工与协作约定
+## 开发约定
 
-- **网页端开发者**：改动集中在 `jcc-hezou/` 内。push 到 main 会触发
+- **网页端**：改动集中在 `jcc-hezou/` 内。push 到 main 会触发
   `.github/workflows/deploy.yml`（`working-directory: jcc-hezou`），自动构建发布到
-  https://dbaa-lct.github.io/jcc-agent/ 。
-- **Agent 开发者**：改动集中在 `agent-server/` 与 `agent-client/`，以及根目录
+  https://dbaa-lct.github.io/jcc-agent/ 。本地开发：`cd jcc-hezou && npm install && npm run dev`，
+  构建数据：`jcc-hezou/scripts/`，跑测试：`npm run test`（vitest）。
+- **AI Agent**：改动集中在 `agent-server/` 与 `agent-client/`，以及根目录
   文档/`.gitignore`。`jcc-hezou/raw/`、`dist/`、`node_modules/` 均不会进仓库。
 - **共享数据**：`jcc-hezou/data/s19_*.json` 是唯一数据源，
   网页端直接 import 构建后的 `src/data/`，agent-server 的工具层也读这份数据。
