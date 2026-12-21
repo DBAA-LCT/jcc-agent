@@ -2,7 +2,8 @@
  * 推荐入口：给定本局合奏组，给出三套阵容——
  *   9 级·解锁前：9 个棋子同时激活 9 个非专属羁绊，用来解锁史密奇（尽量带上本局合奏子）
  *   9 级·解锁后：史密奇、蒙多医生 + 3 个本局合奏子 + 攻略阵容的骨架
- *   10 级·大成：史密奇、蒙多医生 + 2 个本局合奏子 + 攻略骨架 + 娑娜（娑娜占一个人口，算第 3 个合奏）
+ *   10 级·大成：史密奇、蒙多医生 + 攻略骨架 + 娑娜（娑娜占一个人口，自带合奏）。
+ *     娑娜上场的前提就是灵光满 20 次，所以这阶段无条件视为灵光已满，不再为攒灵光硬凑合奏，与开关无关。
  * 另外给出娑娜的乐队、开局提示和匹配的现成阵容。
  */
 import { ANCHOR_COMP, BANDS, COMPS, GROUPS, ITEM_BY_ID, SONA, TRAIT_BY_KEY, UNIT_BY_ID } from './dataset.ts'
@@ -387,9 +388,11 @@ export function recommend(poolIds: number[], lingguangFull = false): Recommendat
   for (const i of fixedLineup(pool, 9, hezouGoal)) post.add(i)
   result.boards.lv9 = decorate(post, 'lv9')
 
-  // 10 级·大成：娑娜占一格，自己带合奏；灵光没满时再留 2 个合奏子凑 3
+  // 10 级·大成：娑娜占一格，自己带合奏。
+  // 她要灵光满 20 次 + 10 级才会进商店，所以只要她已经上场，灵光必然已满，
+  // 不管开关有没有勾，都不该再为攒灵光硬留合奏子——否则就成了「琴女已开还凑 3 合奏」的自相矛盾。
   const full = new BoardState(m, 10, hezouFlags)
-  for (const i of fixedLineup(pool, 9, lingguangFull ? 0 : W.minHezou - 1)) full.add(i)
+  for (const i of fixedLineup(pool, 9, 0)) full.add(i)
   full.add(m.sonaIdx)
   const band = chooseBand(full)
   result.band = band?.choice ?? null

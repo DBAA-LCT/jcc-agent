@@ -18,10 +18,10 @@ function UnitTile({ pu }: { pu: PhaseUnit }) {
       className={`bt ${costClass(unit.cost)} role-${ROLE_CLASS[pu.role] ?? 'f'} ${pu.hezou ? 'is-hezou' : ''}`}
       title={`${unit.name} · ${unit.cost}费 · ${pu.role}${pu.hezou ? ' · 本局合奏' : ''}`}
     >
+      <UnitAvatar unit={unit} size={56} className="bt-avatar" />
       <span className={`bt-role role-${ROLE_CLASS[pu.role] ?? 'f'}`}>{pu.role}</span>
       {pu.hezou ? <span className="bt-hezou">合奏</span> : null}
-      <UnitAvatar unit={unit} size={46} className="bt-avatar" />
-      <span className="bt-name">{unit.name}</span>
+      {/* 装备小圆点挂在头像下缘，不挡脸；名字放到悬浮提示里 */}
       <span className="bt-items">
         {items.slice(0, 3).map((it) => (
           <ItemIcon key={it.id} item={it} size={14} />

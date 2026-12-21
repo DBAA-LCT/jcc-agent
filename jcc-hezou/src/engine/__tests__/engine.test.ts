@@ -303,14 +303,14 @@ describe('推荐引擎', () => {
       expectHezou(lv9, pool)
       for (const u of lv9.units) expect(ANCHOR_IDS.includes(u.id) || pool.includes(u.id), `unit ${u.id}`).toBe(true)
 
-      // 10 级·大成：10 个棋子（含娑娜），必要棋子全在，合奏 ≥3
+      // 10 级·大成：10 个棋子（含娑娜），必要棋子全在；她自带合奏，但不再为攒灵光硬凑 3 个
       const lv10 = expectBoardShape(rec, 'lv10')
       for (const coreId of ANCHOR_CORE) expect(boardIds(lv10), `core ${coreId}`).toContain(coreId)
       const sona = lv10.units.find((u) => u.id === SONA)!
       expect(sona.role).toBe('主C')
       expect(sona.hezou).toBe(true)
       expect(sona.origin).toBe('fixed')
-      expect(lv10.hezouCount).toBeGreaterThanOrEqual(W.minHezou)
+      expect(lv10.hezouCount).toBeGreaterThanOrEqual(1)
       expectHezou(lv10, pool)
       for (const u of lv10.units) expect(ANCHOR_IDS.includes(u.id) || pool.includes(u.id), `unit ${u.id}`).toBe(true)
       // 标记：核心固定，攻略阵容里的是骨架，其余是本局合奏子
@@ -380,7 +380,7 @@ describe('推荐引擎', () => {
       // 娑娜占一个人口：10 级正好 10 个棋子，她在其中
       expect(boardIds(lv10)).toContain(SONA)
       const onBoard = lv10.units.filter((u) => ANCHOR_IDS.includes(u.id)).length
-      // 娑娜占一格后，10 级只剩 9 格：史密奇、蒙多 + 2 个本局合奏子 + 5 个攻略骨架
+      // 娑娜占一格后，10 级只剩 9 格：史密奇、蒙多 + 攻略骨架（不再硬塞合奏子）
       expect(onBoard, `group ${g.id}`).toBeGreaterThanOrEqual(8)
     }
   }, 60_000)
@@ -410,13 +410,16 @@ describe('推荐引擎', () => {
       expect(rec.unlock?.starFree, `group ${g.id}`).toBe(true)
       expect(activeWithoutKda(boardIds(pre)), `group ${g.id}`).toBeGreaterThanOrEqual(W.unlockTraits)
       expect(boardIds(pre), `group ${g.id}`).not.toContain(SMEECH)
-      // 解锁后 / 大成：必要棋子（史密奇、蒙多医生）固定上场，保留 3 合奏
+      // 解锁后：史密奇固定上场，保留 3 合奏继续攒灵光
       expect(boardIds(lv9), `group ${g.id}`).toContain(SMEECH)
       for (const coreId of ANCHOR_CORE) expect(boardIds(lv10), `group ${g.id}`).toContain(coreId)
-      for (const b of [pre, lv9, lv10]) {
+      for (const b of [pre, lv9]) {
         expect(b.hezouCount, `group ${g.id} ${b.stage}`).toBeGreaterThanOrEqual(W.minHezou)
         expectHezou(b, g.units)
       }
+      // 大成：娑娜上场 = 灵光已满，只留她自带的合奏，不为攒灵光硬凑 3 个
+      expect(lv10.hezouCount, `group ${g.id} lv10`).toBeGreaterThanOrEqual(1)
+      expectHezou(lv10, g.units)
       // 组里需要解锁的棋子都会被点名提示，也不会进解锁板面
       const locked = g.units.filter((id) => UNIT_BY_ID.get(id)!.unlock)
       expect(rec.pool.locked).toHaveLength(locked.length)
@@ -518,9 +521,11 @@ describe('灵光已满开关', () => {
       expect(boardIds(full.boards.lv9pre!), `group ${g} pre`).toEqual(boardIds(partial.boards.lv9pre!))
       expect(full.boards.lv9pre!.hezouCount).toBeGreaterThanOrEqual(W.minHezou)
 
-      // 解锁后不再为了攒灵光凑 3 合奏：合奏数降到只来自娑娜/自然来牌
+      // 解锁后不再为了攒灵光凑 3 合奏：合奏数降到只来自自然来牌
       expect(full.boards.lv9!.hezouCount, `group ${g} lv9`).toBeLessThanOrEqual(partial.boards.lv9!.hezouCount)
-      expect(full.boards.lv10!.hezouCount, `group ${g} lv10`).toBeLessThanOrEqual(partial.boards.lv10!.hezouCount)
+      // 10 级大成与开关无关：娑娜上场即灵光已满，两种状态的棋子完全一样
+      expect(boardIds(full.boards.lv10!)).toEqual(boardIds(partial.boards.lv10!))
+      expect(full.boards.lv10!.hezouCount).toEqual(partial.boards.lv10!.hezouCount)
       // 关键棋子仍在，娑娜还是主 C（她自己带合奏）
       expect(boardIds(full.boards.lv10!)).toContain(SONA)
       expect(boardIds(full.boards.lv10!)).toContain(SMEECH)
@@ -545,5 +550,27 @@ describe('灵光已满开关', () => {
     expect(fullBoards[0].units.length).toBe(4)
     expect(fullBoards[1].units.length).toBe(7)
     expect(fullBoards[0].units.filter((u) => u.hezou).length).toBeLessThan(partialBoards[0].units.filter((u) => u.hezou).length)
+  })
+
+  it('后期出了娑娜就等于灵光已满：没勾开关也不再硬凑 3 合奏，站位图文案不说「再升 10 上娑娜」', () => {
+    for (const g of [1, 6, 12, 25, 40]) {
+      const pool = groupPool(g)
+      // 关键：不勾开关（默认状态），但 10 级阵容里已经有娑娜
+      const rec = recommend(pool, false)
+      const lv10 = boardOf(rec, 'lv10')
+      expect(boardIds(lv10)).toContain(SONA)
+      // 灵光已满，target=0：不强制留合奏子。棋子应等于「核心 + 纯按羁绊强度挑的骨架 + 娑娜」，
+      // 合奏只可能来自骨架里恰好带的（第 40 组恰好带 2 个，属自然来牌，不是硬凑）。
+      const expectedIds = [...fixedLineup(pool.map((id) => MODEL.idxOf.get(id)!), 9, 0), MODEL.sonaIdx]
+        .map((i) => MODEL.units[i].id)
+        .sort((a, b) => a - b)
+      expect([...boardIds(lv10)].sort((a, b) => a - b), `group ${g}`).toEqual(expectedIds)
+      // 大成板面不受开关影响
+      expect(boardIds(recommend(pool, true).boards.lv10!)).toEqual(boardIds(lv10))
+      // 后期站位图文案说清「娑娜上场 = 灵光已满」，不再自相矛盾地叫人再升 10 上娑娜
+      const late = buildPhaseBoards(pool, lv10, false).find((b) => b.key === 'late')!
+      expect(late.desc).toContain('灵光已满')
+      expect(late.desc).not.toContain('再升 10 上娑娜')
+    }
   })
 })

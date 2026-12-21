@@ -207,9 +207,8 @@ export function buildPhaseBoards(poolIds: number[], late: Board | undefined, lin
       key: 'late',
       level: late.level,
       title: '后期 · 9→10 级',
-      desc: lingguangFull
-        ? '灵光已满，9 级凑齐 9 个非专属羁绊解锁史密奇后再上娑娜；不用再为攒灵光留合奏。'
-        : '9 级凑齐 9 个非专属羁绊解锁史密奇，灵光满 20 次且经济允许再升 10 上娑娜。',
+      // 娑娜上场 = 灵光已满，这条无论开关怎么勾都成立，文案不再说「再升 10 上娑娜」
+      desc: '9 级凑齐 9 个非专属羁绊解锁史密奇；娑娜上场就说明灵光已满，不用再为攒灵光留合奏，按羁绊和强度挑人。',
       units: place(
         late.units.map((u) => MODEL.idxOf.get(u.id)).filter((i): i is number => i !== undefined),
         new Set(late.units.filter((u) => u.hezou).map((u) => MODEL.idxOf.get(u.id)!)),

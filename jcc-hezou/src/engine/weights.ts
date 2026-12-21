@@ -75,5 +75,5 @@ export const ANCHOR_TITLE = '合奏十七'
 export const STAGES: { key: StageKey; level: number; title: string; desc: string }[] = [
   { key: 'lv9pre', level: 9, title: '9 级 · 解锁前', desc: '激活 9 羁绊，解锁史密奇' },
   { key: 'lv9', level: 9, title: '9 级 · 解锁后', desc: '史密奇上场，保留 3 合奏' },
-  { key: 'lv10', level: 10, title: '10 级 · 大成', desc: '固定阵容 + 本局合奏子 + 娑娜' },
+  { key: 'lv10', level: 10, title: '10 级 · 大成', desc: '固定阵容 + 娑娜，不为攒灵光硬凑合奏' },
 ]

@@ -81,9 +81,7 @@ function StageNote({ rec, stage, lingguangFull }: { rec: Recommendation; stage: 
         ? lingguangFull
           ? '史密奇到手后的 9 人：史密奇、蒙多固定，灵光已满不再硬留合奏，其余按羁绊和强度挑主力。'
           : '史密奇到手后的 9 人：史密奇、蒙多固定，保留 3 合奏，其余用攻略阵容的主力。'
-        : lingguangFull
-          ? '攻略阵容打底，娑娜占一格；金色「固定」的不换，灵光已满不用再凑合奏，按羁绊和强度挑人。'
-          : '攻略阵容打底，娑娜占一格、和本局合奏子凑成 3 合奏；金色「固定」的不换，带「合奏」的随本局合奏组。'
+        : '攻略阵容打底，娑娜占一格；她上场就说明灵光已满，不用再为攒灵光凑 3 合奏，金色「固定」的不换，按羁绊和强度挑人。'
     )
     if (out.length) lines.push(`攻略阵容里的${out.map((n) => `「${n}」`).join('')}这局先不上场。`)
   }
@@ -299,7 +297,7 @@ export function ResultPanel({
             <label className="toggle-row">
               <input type="checkbox" checked={lingguangFull} onChange={(e) => onLingguangFull(e.target.checked)} />
               <span>灵光已满 20 次</span>
-              <small className="muted">勾上后解锁后不再硬留 3 合奏，按羁绊和强度挑人</small>
+              <small className="muted">前期和 9 级解锁后不再硬留 3 合奏；10 级娑娜上场即视为灵光已满，本来就不需要凑</small>
             </label>
           </>
         )}
