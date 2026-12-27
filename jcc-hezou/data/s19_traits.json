@@ -1,29 +1,31 @@
 {
   "season": "S19",
   "season_name": "棱彩音乐盛典",
-  "built_at": "2026-12-20 22:53:43 +0800",
+  "built_at": "2026-12-27 20:03:24 +0800",
   "sources": [
     {
       "name": "腾讯官方数据 game.gtimg.cn",
       "url": "https://game.gtimg.cn/images/lol/act/img/tft/js/chess.js",
       "game_version": "16.24",
       "season_key": "2026.S19",
-      "data_time": "2026-12-15 15:49:23"
+      "data_time": "2026-12-23 17:48:24"
     },
     {
       "name": "金铲铲大数据 DataTFT",
       "url": "https://jcc.datatft.com",
-      "data_time": "2026-12-20 11:22:20 +0800"
+      "data_time": "2026-12-23 19:21:16 +0800"
     }
   ],
   "counts": {
     "race": 35,
     "job": 14,
     "unique": 21,
-    "levels_with_conflict": 35,
+    "levels_with_conflict": 36,
     "levels_with_suspect_text": 7
   },
   "notes": [
+    "官方表已改 key：萨勒芬妮 DA_SeraphineIndie19 → DA_Seraphine19_Indie（按名称兜底匹配）",
+    "官方表已改 key：阿狸 DA_Ahri19 → DA_19_Ahri（按名称兜底匹配）",
     "levels[].desc 为官方文本；desc_datatft 为 DataTFT 文本，两者数值不一致时 desc_conflict=true",
     "官方文本存在模板变量未填充的情况(如出现 0%、缺数字)，此时 official_text_suspect=true，请以游戏内描述为准",
     "conditional_members 为 DataTFT 额外列出的可在对局中加入该羁绊的棋子(如娑娜可客串任意乐队)"
@@ -1290,8 +1292,8 @@
         {
           "count": 1,
           "desc": "获得一份唱片合约，使你能选择一位赛季之星。赛季之星获得5%伤害增幅，并且他们参与击杀会为蒙多医生永久提升25生命值。\n参与次击杀后，赛季之星晋升为白金阶，额外获得一份唱片合约。",
-          "desc_datatft": "立即获得一份唱片合约，此后每4回合再获得一份。签约弈子获得5%伤害增幅，他们每次击杀还会为蒙多医生提供25永久生命值。签约弈子出售或移到备战席时，返还唱片合约。\n累计获得生命值：【战斗中计算】。距离下一份合约：【战斗中计算】/4回合。",
-          "desc_conflict": false,
+          "desc_datatft": "现在以及每4回合获得一份【唱片合约】。签约的弈子获得5%伤害增幅，并且其在击杀时会为【蒙多医生】永久提升25生命值。\n总生命值：【战斗中计算】\n下一个合约：【战斗中计算】/4\n当【录音艺人】被出售或移至备战席时，【唱片合约】会返还。",
+          "desc_conflict": true,
           "official_text_suspect": false
         }
       ],
@@ -1740,14 +1742,14 @@
         {
           "count": 3,
           "desc": "获得12%物理加成和法术加成。",
-          "desc_datatft": "获得12%【AD】【AP】物理加成和法术加成。",
+          "desc_datatft": "12%【AD】【AP】",
           "desc_conflict": false,
           "official_text_suspect": false
         },
         {
           "count": 5,
           "desc": "获得22%物理加成和法术加成。",
-          "desc_datatft": "获得25%【AD】【AP】物理加成和法术加成。",
+          "desc_datatft": "25%【AD】【AP】",
           "desc_conflict": true,
           "official_text_suspect": false
         }
@@ -1778,7 +1780,7 @@
         {
           "count": 2,
           "desc": "1个聚光灯格，15% 【HP】",
-          "desc_datatft": "获得6%【AD】【AP】物理加成和法术加成。",
+          "desc_datatft": "6%【AD】【AP】",
           "desc_conflict": true,
           "official_text_suspect": false
         },
@@ -2401,21 +2403,21 @@
         {
           "count": 2,
           "desc": "37 【ARMOR】【MR】",
-          "desc_datatft": "【护卫】额外获得22【ARMOR】【MR】护甲和魔抗。",
+          "desc_datatft": "22【ARMOR】【MR】",
           "desc_conflict": true,
           "official_text_suspect": false
         },
         {
           "count": 4,
           "desc": "70 【ARMOR】【MR】",
-          "desc_datatft": "【护卫】额外获得55【ARMOR】【MR】护甲和魔抗。",
+          "desc_datatft": "55【ARMOR】【MR】",
           "desc_conflict": true,
           "official_text_suspect": false
         },
         {
           "count": 6,
           "desc": "120 【ARMOR】【MR】",
-          "desc_datatft": "【护卫】额外获得105【ARMOR】【MR】护甲和魔抗。",
+          "desc_datatft": "105【ARMOR】【MR】",
           "desc_conflict": true,
           "official_text_suspect": false
         }

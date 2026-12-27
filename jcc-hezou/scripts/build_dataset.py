@@ -236,6 +236,10 @@ def load_sources(raw):
 
 def build_champions(src, notes):
     official = {c["hero_EN_name"]: c for c in src["chess"]}
+    # 热补偶尔会改官方表的 hero_EN_name（如 16.24 把阿狸改成 DA_19_Ahri、
+    # 萨勒芬妮改成 DA_Seraphine19_Indie），而 DataTFT 仍用旧 key。
+    # 按显示名兜底匹配，避免这两个棋子被跳过导致合奏组缺人。
+    official_by_name = {c["displayName"]: c for c in src["chess"]}
     items = by(src["game"]("equips"), lambda e: e["equipId"])
     pinyin = {h["chessId"]: h.get("namePinyin") or "" for h in src["game"]("heros")}
 
@@ -246,10 +250,12 @@ def build_champions(src, notes):
     pool = {i + 1: n for i, n in enumerate(src["game"]("quantitys"))}
     champions, stat_mismatch, corrections = [], [], []
     for h in src["game"]("heros"):
-        c = official.get(h["key"])
+        c = official.get(h["key"]) or official_by_name.get(h["displayName"])
         if c is None:
             notes.append(f"DataTFT 英雄 {h['displayName']}({h['key']}) 未在官方数据中找到，已跳过")
             continue
+        if h["key"] not in official:
+            notes.append(f"官方表已改 key：{h['displayName']} {h['key']} → {c['hero_EN_name']}（按名称兜底匹配）")
         hp, ad = nums(c["lifeData"]), nums(c["attackData"])
         hp4, ad4 = nums(h.get("lifeData2")), nums(h.get("attackData2"))
         if (hp4 and hp4[:len(hp)] != hp) or (ad4 and ad4[:len(ad)] != ad):
@@ -554,8 +560,16 @@ def build_lineups(src, raw, champions_doc, items_doc, traits_doc, notes):
         data = load(raw / f"datatft_comps_{abbr}_t5" / "list.json")["data"]
         lists[tier] = {"games": int(data["count"]), "lineups": by(data["list"], lambda c: c["id"])}
 
+    # 攻略锚点「合奏十七 娑娜」(16415) 可能在热补后跌出榜单；成员名单存档兜底，
+    # 攻略文案/装备/阵容码仍按最新详情更新，避免 ANCHOR_COMP 退回到无关阵容。
+    base_lineups = dict(lists["grandmaster"]["lineups"])
+    anchor_path = raw.parent / "refs" / "anchor_16415.json"
+    if 16415 not in base_lineups and anchor_path.exists():
+        base_lineups[16415] = load(anchor_path)
+        notes.append("合奏十七(16415) 已跌出榜单，使用存档成员名单 + 最新攻略详情")
+
     lineups, unresolved = [], Counter()
-    for cid, base in lists["grandmaster"]["lineups"].items():
+    for cid, base in base_lineups.items():
         detail_path = raw / f"datatft_strategy_{cid}" / "s.json"
         detail = load(detail_path)["data"] if detail_path.exists() else {}
         if not detail:

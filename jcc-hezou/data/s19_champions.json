@@ -1,19 +1,19 @@
 {
   "season": "S19",
   "season_name": "棱彩音乐盛典",
-  "built_at": "2026-12-20 22:53:43 +0800",
+  "built_at": "2026-12-27 20:03:24 +0800",
   "sources": [
     {
       "name": "腾讯官方数据 game.gtimg.cn",
       "url": "https://game.gtimg.cn/images/lol/act/img/tft/js/chess.js",
       "game_version": "16.24",
       "season_key": "2026.S19",
-      "data_time": "2026-12-15 15:49:23"
+      "data_time": "2026-12-23 17:48:24"
     },
     {
       "name": "金铲铲大数据 DataTFT",
       "url": "https://jcc.datatft.com",
-      "data_time": "2026-12-20 11:22:20 +0800"
+      "data_time": "2026-12-23 19:21:16 +0800"
     }
   ],
   "counts": {
@@ -31,6 +31,8 @@
     "special_units": 8
   },
   "notes": [
+    "官方表已改 key：萨勒芬妮 DA_SeraphineIndie19 → DA_Seraphine19_Indie（按名称兜底匹配）",
+    "官方表已改 key：阿狸 DA_Ahri19 → DA_19_Ahri（按名称兜底匹配）",
     "hp_by_star/ad_by_star 为官方 1/2/3 星数值；hp_4star/ad_4star 来自 DataTFT，仅部分棋子有；与官方不一致时另存为 *_datatft",
     "skill.desc 为官方文本(1/2/3星数值)；skill.desc_with_4star 为 DataTFT 文本，含 4 星数值和【AP】/【AD】加成标注",
     "官方接口为云顶之弈/金铲铲共用，个别弈子存在云铲差异，阵容详情的 tips 中有标注",
@@ -231,16 +233,16 @@
       },
       "recommended_items": [
         {
+          "id": 615,
+          "name": "夜之锋刃"
+        },
+        {
           "id": 577,
           "name": "正义之手"
         },
         {
           "id": 565,
           "name": "珠光护手"
-        },
-        {
-          "id": 617,
-          "name": "强袭者的链枷"
         }
       ],
       "unlock": null,
@@ -581,8 +583,8 @@
           "name": "无尽之刃"
         },
         {
-          "id": 31010,
-          "name": "海妖之怒"
+          "id": 551,
+          "name": "最后的轻语"
         }
       ],
       "unlock": null,
@@ -1073,12 +1075,12 @@
           "name": "珠光护手"
         },
         {
-          "id": 619,
-          "name": "纳什之牙"
-        },
-        {
           "id": 525,
           "name": "朔极之矛"
+        },
+        {
+          "id": 617,
+          "name": "强袭者的链枷"
         }
       ],
       "unlock": null,
@@ -1175,7 +1177,7 @@
         "name": "就是我们点的火",
         "type": "主动",
         "desc": "获得持续4秒的325/375/525护盾。释放一道锥形火焰，造成80/120/180魔法伤害和持续4秒的1%灼烧和重伤。",
-        "desc_with_4star": "获得持续4秒的325/375/525/700 (【AP】)护盾。释放一道锥形火焰，造成80/120/180/305 (【AP】)魔法伤害和持续4秒的1%灼烧和重伤。\n护盾：375 (【AP】)\n[325/375/525/700]\n伤害：120 (【AP】)\n[80/120/180/305]",
+        "desc_with_4star": "获得持续4秒的300/350/475/700 (【AP】)护盾。释放一道锥形火焰，造成80/120/180/305 (【AP】)魔法伤害和持续4秒的1%灼烧和重伤。\n护盾：350 (【AP】)\n[300/350/475/700]\n伤害：120 (【AP】)\n[80/120/180/305]",
         "image": "https://game.gtimg.cn/images/lol/act/img/tft/original-image/t_annie19_spellicon.png"
       },
       "stats": {
@@ -1275,16 +1277,16 @@
       },
       "recommended_items": [
         {
-          "id": 519,
-          "name": "锐利之刃"
-        },
-        {
-          "id": 539,
-          "name": "鬼索的狂暴之刃"
-        },
-        {
           "id": 535,
           "name": "无尽之刃"
+        },
+        {
+          "id": 551,
+          "name": "最后的轻语"
+        },
+        {
+          "id": 525,
+          "name": "朔极之矛"
         }
       ],
       "unlock": "在激活【高能流行】的情况下达成5次击杀。",
@@ -1341,16 +1343,16 @@
       },
       "recommended_items": [
         {
-          "id": 620,
-          "name": "冕卫"
+          "id": 616,
+          "name": "圣盾使的誓约"
         },
         {
-          "id": 581,
-          "name": "石像鬼石板甲"
+          "id": 616,
+          "name": "圣盾使的誓约"
         },
         {
-          "id": 31012,
-          "name": "振奋盔甲"
+          "id": 616,
+          "name": "圣盾使的誓约"
         }
       ],
       "unlock": null,
@@ -1447,7 +1449,7 @@
         "name": "瞬间上头",
         "type": "主动",
         "desc": "猛击当前目标，造成200/300/480魔法伤害，并治疗相当于20%造成伤害的生命值。获得持续到战斗环节结束的15%攻击速度。\n【电子舞曲】升级：向距离最近的2个敌人发射光束，造成42/63/100魔法伤害，每穿过一个敌人则伤害降低40%。",
-        "desc_with_4star": "猛击当前目标，造成200/300/480/816 (【AP】)魔法伤害，并治疗相当于20%造成伤害的生命值。获得持续到战斗环节结束的15%/15%/15%/30%攻击速度。\n【电子舞曲】升级：向距离最近的2个敌人发射光束，造成42/63/100/170 (【AP】)魔法伤害，每穿过一个敌人则伤害降低40%。\n伤害：300 (【AP】)\n[200/300/480/816]\n激光伤害：63 (【AP】)\n[42/63/100/170]",
+        "desc_with_4star": "猛击当前目标，造成190/285/450/816 (【AP】)魔法伤害，并治疗相当于20%造成伤害的生命值。获得持续到战斗环节结束的15%/15%/15%/30%攻击速度。\n【电子舞曲】升级：向距离最近的2个敌人发射光束，造成42/63/100/170 (【AP】)魔法伤害，每穿过一个敌人则伤害降低40%。\n伤害：285 (【AP】)\n[190/285/450/816]\n激光伤害：63 (【AP】)\n[42/63/100/170]",
         "image": "https://game.gtimg.cn/images/lol/act/img/tft/original-image/t_jax19_spellicon.png"
       },
       "stats": {
@@ -1673,16 +1675,16 @@
       },
       "recommended_items": [
         {
-          "id": 621,
-          "name": "适应性头盔"
-        },
-        {
           "id": 565,
           "name": "珠光护手"
         },
         {
           "id": 553,
           "name": "班克斯的魔法帽"
+        },
+        {
+          "id": 617,
+          "name": "强袭者的链枷"
         }
       ],
       "unlock": null,
@@ -1945,12 +1947,12 @@
       },
       "recommended_items": [
         {
-          "id": 551,
-          "name": "最后的轻语"
+          "id": 535,
+          "name": "无尽之刃"
         },
         {
-          "id": 624,
-          "name": "红霸符"
+          "id": 551,
+          "name": "最后的轻语"
         },
         {
           "id": 525,
@@ -2077,12 +2079,12 @@
       },
       "recommended_items": [
         {
-          "id": 519,
-          "name": "锐利之刃"
-        },
-        {
           "id": 615,
           "name": "夜之锋刃"
+        },
+        {
+          "id": 577,
+          "name": "正义之手"
         },
         {
           "id": 577,
@@ -2112,7 +2114,7 @@
       "skill": {
         "name": "宠粉直播",
         "type": "主动",
-        "desc": "独立音乐人：向目标释放音符洪流，同时为粉丝摆出造型，在2.5秒里持续造成520/780/1150魔法伤害。\n明日新星：对附近的敌人释放额外音符。\n超级巨星：对每个敌人投掷高音音符。",
+        "desc": "独立音乐人：向目标释放音符洪流，同时为粉丝摆出造型，在2.5秒里持续造成520/780/1150魔法伤害。明日新星：对附近的敌人释放额外音符。超级巨星：对每个敌人投掷高音音符。",
         "desc_with_4star": "独立音乐人：向目标释放音符洪流，同时为粉丝摆出造型，在2.5秒里持续造成520/780/1150/1955 (【AP】)魔法伤害。\n明日新星：对附近的敌人释放额外音符。\n超级巨星：对每个敌人投掷高音音符。\n伤害：780 (【AP】)\n[520/780/1150/1955]\n额外音符伤害：30 (【AP】)\n[20/30/45/75]\n高音音符伤害：68 (【AP】)\n[45/68/100/170]",
         "image": "https://game.gtimg.cn/images/lol/act/img/tft/original-image/t_seraphine19_abilityicon.png"
       },
@@ -2467,16 +2469,16 @@
       },
       "recommended_items": [
         {
-          "id": 565,
-          "name": "珠光护手"
+          "id": 561,
+          "name": "莫雷洛秘典"
         },
         {
           "id": 525,
           "name": "朔极之矛"
         },
         {
-          "id": 617,
-          "name": "强袭者的链枷"
+          "id": 31008,
+          "name": "虚空之杖"
         }
       ],
       "unlock": null,
@@ -3117,16 +3119,16 @@
       },
       "recommended_items": [
         {
+          "id": 620,
+          "name": "冕卫"
+        },
+        {
           "id": 581,
           "name": "石像鬼石板甲"
         },
         {
           "id": 31012,
           "name": "振奋盔甲"
-        },
-        {
-          "id": 597,
-          "name": "狂徒铠甲"
         }
       ],
       "unlock": null,
@@ -3181,16 +3183,16 @@
       },
       "recommended_items": [
         {
+          "id": 620,
+          "name": "冕卫"
+        },
+        {
           "id": 581,
           "name": "石像鬼石板甲"
         },
         {
           "id": 31012,
           "name": "振奋盔甲"
-        },
-        {
-          "id": 597,
-          "name": "狂徒铠甲"
         }
       ],
       "unlock": "2星【安妮】携带着1件装备。",
@@ -3309,12 +3311,12 @@
       },
       "recommended_items": [
         {
-          "id": 565,
-          "name": "珠光护手"
+          "id": 619,
+          "name": "纳什之牙"
         },
         {
-          "id": 525,
-          "name": "朔极之矛"
+          "id": 553,
+          "name": "班克斯的魔法帽"
         },
         {
           "id": 617,
@@ -3410,7 +3412,7 @@
       "skill": {
         "name": "让星火坠落",
         "type": "主动",
-        "desc": "被动：战斗开始时拥有6团狐火，并且在施放技能后获得2/2/4团，最多至14团。然后进入心流状态，移动速度提升，并强化后续技能。\n主动：向目标发射所有狐火，每团造成27/40/400魔法伤害。如果在心流状态中，改为向目标发射一颗爱心，造成235/350/2000魔法伤害，并将狐火分摊给2格内的所有敌人。",
+        "desc": "被动：战斗开始时拥有6团狐火，并且在施放技能后获得2/2/4团，最多至14团。然后进入心流状态，移动速度提升，并强化后续技能。主动：向目标发射所有狐火，每团造成27/40/400魔法伤害。如果在心流状态中，改为向目标发射一颗爱心，造成235/350/2000魔法伤害，并将狐火分摊给2格内的所有敌人。",
         "desc_with_4star": "被动：战斗开始时拥有6团狐火，并且在施放技能后获得2/2/4团，最多至14团。然后进入心流状态，移动速度提升，并强化后续技能。\n主动：向目标发射所有狐火，每团造成27/40/400 (【AP】)魔法伤害。如果在心流状态中，改为向目标发射一颗爱心，造成235/350/2000 (【AP】)魔法伤害，并将狐火分摊给2格内的所有敌人。\n伤害：40 (【AP】)\n[27/40/400]\n次要伤害：350 (【AP】)\n[235/350/2000]",
         "image": "https://game.gtimg.cn/images/lol/act/img/tft/original-image/t_ahri19_ability.png"
       },
@@ -3511,7 +3513,7 @@
           "name": "圣盾使的誓约"
         }
       ],
-      "unlock": "达到7级后，1件【锁子甲】配备给1个术师或射手弈子。",
+      "unlock": "需求等级：7<br>1件【锁子甲】配备给1个术师或射手弈子。",
       "hero_augments": [],
       "portrait": "https://static.datatft.com/images/heros/default/919012.jpg",
       "official_id": "100575"
@@ -3831,7 +3833,7 @@
           "name": "最后的轻语"
         }
       ],
-      "unlock": "达到7级后，3件装备配备在1个【离子火花】或【音乐制作人】弈子身上。",
+      "unlock": "需求等级：7<br>3件装备配备在1个【离子火花】或【音乐制作人】弈子身上。",
       "hero_augments": [],
       "portrait": "https://static.datatft.com/images/heros/default/919222.jpg",
       "official_id": "100603"
@@ -3895,7 +3897,7 @@
           "name": "强袭者的链枷"
         }
       ],
-      "unlock": "达到7级后，4个不同的【五杀乐队】或【迅击鼓手】弈子。",
+      "unlock": "需求等级：7<br>4个不同的【五杀乐队】或【迅击鼓手】弈子。",
       "hero_augments": [],
       "portrait": "https://static.datatft.com/images/heros/default/919010.jpg",
       "official_id": "100607"
@@ -3961,7 +3963,7 @@
           "name": "虚空之杖"
         }
       ],
-      "unlock": "达到7级后，4个不同的【心之钢】或【天才】弈子。",
+      "unlock": "需求等级：7<br>4个不同的【心之钢】或【天才】弈子。",
       "hero_augments": [],
       "portrait": "https://static.datatft.com/images/heros/default/919955.jpg",
       "official_id": "100576"
@@ -4281,7 +4283,7 @@
           "name": "最后的轻语"
         }
       ],
-      "unlock": "达到7级后，不同的【摇滚恶魔】或【花式射手】弈子的星级总和达到5星。",
+      "unlock": "需求等级：7<br>5独特星级总数的【摇滚恶魔】或【花式射手】。",
       "hero_augments": [],
       "portrait": "https://static.datatft.com/images/heros/default/919067.jpg",
       "official_id": "100651"
@@ -4473,7 +4475,7 @@
           "name": "无尽之刃"
         }
       ],
-      "unlock": "达到7级后，不同的【真实伤害】或【舞者】弈子的星级总和达到6星。",
+      "unlock": "需求等级：7<br>6独特星级总数的【真实伤害】或【舞者】弈子。",
       "hero_augments": [],
       "portrait": "https://static.datatft.com/images/heros/default/919157.jpg",
       "official_id": "100657"
@@ -4593,8 +4595,8 @@
           "name": "莫雷洛秘典"
         },
         {
-          "id": 33063,
-          "name": "海之歌纹章"
+          "id": 525,
+          "name": "朔极之矛"
         },
         {
           "id": 31008,
@@ -4729,7 +4731,7 @@
           "name": "振奋盔甲"
         }
       ],
-      "unlock": "达到7级后，5个不同的【海之歌】或【主宰】弈子。",
+      "unlock": "需求等级：7<br>5个不同的【海之歌】或【主宰】弈子。",
       "hero_augments": [],
       "portrait": "https://static.datatft.com/images/heros/default/919154.jpg",
       "official_id": "100662"
@@ -4791,7 +4793,7 @@
           "name": "无尽之刃"
         }
       ],
-      "unlock": "尚未解锁阿卡丽（真实伤害）时，不同的【K/DA】弈子的总星级达到12星。",
+      "unlock": "12独特星级总数的【K/DA】，且未解锁【阿卡丽(真实伤害)】。",
       "hero_augments": [],
       "portrait": "https://static.datatft.com/images/heros/default/919952.jpg",
       "official_id": "100573"
@@ -4855,7 +4857,7 @@
           "name": "珠光护手"
         }
       ],
-      "unlock": "尚未解锁阿卡丽（K/DA）时，通过【真实伤害】获得320点【珠光贵气】。",
+      "unlock": "赚取320 来自【真实伤害】的【珠光贵气】，且未解锁【阿卡丽(K/DA)】。",
       "hero_augments": [],
       "portrait": "https://static.datatft.com/images/heros/default/919953.jpg",
       "official_id": "100574"
@@ -4981,7 +4983,7 @@
           "name": "最后的轻语"
         }
       ],
-      "unlock": "达到8级后，上阵2星【拉露恩】或【永恩】。",
+      "unlock": "需求等级：8<br>2星【拉露恩】或【永恩】。",
       "hero_augments": [],
       "portrait": "https://static.datatft.com/images/heros/default/919523.jpg",
       "official_id": "100579"
@@ -5109,7 +5111,7 @@
           "name": "莫雷洛秘典"
         }
       ],
-      "unlock": "达到8级后，仅1个弈子处在战场的前两排。",
+      "unlock": "需求等级：8<br>仅1个弈子处在战场的前两排。",
       "hero_augments": [],
       "portrait": "https://static.datatft.com/images/heros/default/919008.jpg",
       "official_id": "100654"
@@ -5161,16 +5163,16 @@
       },
       "recommended_items": [
         {
+          "id": 577,
+          "name": "正义之手"
+        },
+        {
           "id": 565,
           "name": "珠光护手"
         },
         {
           "id": 561,
           "name": "莫雷洛秘典"
-        },
-        {
-          "id": 31008,
-          "name": "虚空之杖"
         }
       ],
       "unlock": "【离子火花粉丝】热情应援250次。",
@@ -5427,7 +5429,7 @@
           "name": "鬼索的狂暴之刃"
         }
       ],
-      "unlock": "不同的【五杀乐队】弈子的星级总和达到9星。",
+      "unlock": "9独特星级总数的【五杀乐队】。",
       "hero_augments": [],
       "portrait": "https://static.datatft.com/images/heros/default/919082.jpg",
       "official_id": "100622"
@@ -5517,7 +5519,7 @@
         "name": "迪斯科时间到！",
         "type": "主动",
         "desc": "被动：获得10/10/40法力回复。在四周缓慢滚动一颗迪斯科球，对它途经的所有敌人造成（120/180/1500×（1＋30%/30%/200%×本场已施法次数））魔法伤害。\n主动：获得移动速度，并使迪斯科球的体型和伤害提升30%/30%/200%，持续到本场战斗结束。",
-        "desc_with_4star": "被动：获得10/10/40法力回复。在四周缓慢滚动一颗迪斯科球，对它途经的所有敌人造成【战斗中计算】魔法伤害。\n主动：获得移动速度，并使迪斯科球的体型和伤害提升30%/30%/200%，持续到本场战斗结束。\n法力值：10\n[10/10/40]\n伤害：30%\n[30%/30%/200%]",
+        "desc_with_4star": "被动：获得10/10/40法力回复。在四周缓慢滚动一颗迪斯科球，对它途经的所有敌人造成【战斗中计算】魔法伤害。\n主动：获得移动速度，并使迪斯科球的体型和伤害提升30%/30%/200%，持续到本场战斗结束。\n法力回复：10\n[10/10/40]\n伤害：30%\n[30%/30%/200%]",
         "image": "https://game.gtimg.cn/images/lol/act/img/tft/original-image/t_nunu19_abilityicon.png"
       },
       "stats": {
@@ -5547,12 +5549,12 @@
           "name": "适应性头盔"
         },
         {
-          "id": 611,
-          "name": "离子火花"
-        },
-        {
           "id": 561,
           "name": "莫雷洛秘典"
+        },
+        {
+          "id": 31008,
+          "name": "虚空之杖"
         }
       ],
       "unlock": null,
@@ -5619,7 +5621,7 @@
           "name": "斯特拉克的挑战护手"
         }
       ],
-      "unlock": "达到7级后，战斗结束时拥有85或更多金币。",
+      "unlock": "需求等级：7<br>战斗结束时拥有85或更多金币。",
       "hero_augments": [],
       "portrait": "https://static.datatft.com/images/heros/default/919555.jpg",
       "official_id": "100628"
@@ -5747,7 +5749,7 @@
           "name": "朔极之矛"
         }
       ],
-      "unlock": "战斗开始时，5种不同费用的弈子各有至少1名位于【海之歌】格子上。",
+      "unlock": "每个费用的1个弈子在开战时位于【海之歌】格子内。",
       "hero_augments": [],
       "portrait": "https://static.datatft.com/images/heros/default/919163.jpg",
       "official_id": "100643"
@@ -5811,7 +5813,7 @@
           "name": "强袭者的链枷"
         }
       ],
-      "unlock": "通过【高能流行】收集900点【热度】。",
+      "unlock": "收集900 来自【高能流行】的【热度】。",
       "hero_augments": [],
       "portrait": "https://static.datatft.com/images/heros/default/919017.jpg",
       "official_id": "100645"
@@ -6003,7 +6005,7 @@
           "name": "虚空之杖"
         }
       ],
-      "unlock": "达到8级后，连续获胜4场，并连续落败3场。",
+      "unlock": "在8级及以上连续赢得4场战斗，并且在8级及以上连续输掉3场战斗。",
       "hero_augments": [],
       "portrait": "https://static.datatft.com/images/heros/default/919497.jpg",
       "official_id": "100630"
@@ -6053,19 +6055,19 @@
       },
       "recommended_items": [
         {
-          "id": 529,
-          "name": "汲取剑"
+          "id": 565,
+          "name": "珠光护手"
         },
         {
-          "id": 535,
-          "name": "无尽之刃"
+          "id": 525,
+          "name": "朔极之矛"
         },
         {
-          "id": 618,
-          "name": "斯特拉克的挑战护手"
+          "id": 617,
+          "name": "强袭者的链枷"
         }
       ],
-      "unlock": "集齐男爵乐团的5名成员，并使用你最强大的那个【玛尔扎哈】造成60000伤害。",
+      "unlock": "集齐全部5个男爵乐团成员，并且使用你最强大的那个【玛尔扎哈】造成60000伤害。",
       "hero_augments": [],
       "portrait": "https://static.datatft.com/images/heros/default/919981.jpg",
       "official_id": "100583"
@@ -6129,7 +6131,7 @@
           "name": "泰坦的坚决"
         }
       ],
-      "unlock": "达到9级后，激活至少9个非专属羁绊。",
+      "unlock": "需求等级：9<br>激活9个及以上的非单人羁绊。",
       "hero_augments": [],
       "portrait": "https://static.datatft.com/images/heros/default/919958.jpg",
       "official_id": "100639"
@@ -6193,7 +6195,7 @@
           "name": "珠光护手"
         }
       ],
-      "unlock": "达到10级后，【合奏】弈子在玩家对战期间【灵光一闪】20次。",
+      "unlock": "需求等级：10<br>【合奏】弈子在玩家对战期间【灵光一闪】20次。",
       "hero_augments": [
         {
           "name": "【K/DA】",

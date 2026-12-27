@@ -3,13 +3,14 @@ import { ANCHOR_COMP, BANDS, COMPS, GROUPS, HEZOU_TRAIT, SONA, UNIT_BY_ID } from
 import { buildPhaseBoards, type PhaseKey } from '../engine/phases.ts'
 import { STAGES, W } from '../engine/weights.ts'
 import type { BandChoice, Board, HezouGroup, Recommendation, StageKey, Unit } from '../types.ts'
-import { costClass } from '../lib/ui.ts'
+import { costClass, unitSearchText } from '../lib/ui.ts'
 import { BoardGrid } from './BoardGrid.tsx'
 import { GearList, LineupView } from './LineupView.tsx'
 import { TraitPanel } from './TraitPanel.tsx'
 import { UnlockChecklist } from './UnlockChecklist.tsx'
 import { Timeline } from './Timeline.tsx'
 import { AnchorCard, AlternativeComps, CopyCodeButton } from './AlternativeComps.tsx'
+import { SectionNav, type NavItem } from './SectionNav.tsx'
 import { UnitAvatar } from './UnitAvatar.tsx'
 
 interface Props {
@@ -39,6 +40,15 @@ interface Props {
 
 /** 最多显示几条开局提示 */
 const MAX_HINTS = 4
+
+/** 结果页分区导航：顺序与下方面板一致 */
+const NAV_ITEMS: NavItem[] = [
+  { id: 'sec-stage', label: '推荐阵容' },
+  { id: 'sec-board', label: '站位图' },
+  { id: 'sec-timeline', label: '运营节奏' },
+  { id: 'sec-anchor', label: '攻略原型' },
+  { id: 'sec-alts', label: '备选阵容' },
+]
 
 /**
  * 关键数字。解锁前看「稳稳激活了几个羁绊」：不含合奏、也不把 K/DA 按 2 星折算，
@@ -180,6 +190,20 @@ export function ResultPanel({
   const cls = `results ${pending ? 'pending' : ''}`
   const poolUnits = rec.pool.ids.length
   const [phase, setPhase] = useState<PhaseKey>('early')
+  const [timelineOpen, setTimelineOpen] = useState(false)
+  const [groupQuery, setGroupQuery] = useState('')
+  const q = groupQuery.trim().toLowerCase()
+  const shownGroups = useMemo(() => {
+    if (!q) return GROUPS.groups
+    return GROUPS.groups.filter(
+      (g) =>
+        `#${g.id}`.includes(q) ||
+        g.units.some((id) => {
+          const u = UNIT_BY_ID.get(id)
+          return u ? unitSearchText(u).includes(q) : false
+        }),
+    )
+  }, [q])
   const phaseBoards = useMemo(
     () => buildPhaseBoards(rec.pool.ids, rec.boards.lv10, lingguangFull),
     [rec.pool.ids, rec.boards.lv10, lingguangFull],
@@ -202,16 +226,29 @@ export function ResultPanel({
           <section className="panel">
             <div className="panel-head">
               <h2>直接点选本局那一组</h2>
-              <span className="muted small">{GROUPS.groups.length} 组</span>
+              <span className="muted small">{q ? `找到 ${shownGroups.length} / ${GROUPS.groups.length} 组` : `${GROUPS.groups.length} 组`}</span>
             </div>
+            <div className="toolbar group-search">
+              <input
+                className="search"
+                type="search"
+                value={groupQuery}
+                onChange={(e) => setGroupQuery(e.target.value)}
+                placeholder="输入棋子名 / 外号 / 组号，快速找到那一组"
+                aria-label="按棋子名或组号筛选合奏组"
+              />
+            </div>
+            {shownGroups.length === 0 ? <p className="empty">没有包含这个棋子的组合，换个名字试试</p> : null}
             <div className="group-grid">
-              {GROUPS.groups.map((g) => (
+              {shownGroups.map((g) => (
                 <button key={g.id} type="button" className="group-card" onClick={() => onPickGroup(g.id)} aria-label={groupLabel(g)}>
                   <span className="group-no">#{g.id}</span>
                   <span className="group-units">
                     {g.units.map((id) => {
                       const u = UNIT_BY_ID.get(id)
-                      return u ? <UnitAvatar key={id} unit={u} size={32} /> : null
+                      if (!u) return null
+                      const hit = q ? unitSearchText(u).includes(q) : false
+                      return <UnitAvatar key={id} unit={u} size={32} className={hit ? 'hit' : ''} />
                     })}
                   </span>
                 </button>
@@ -303,8 +340,10 @@ export function ResultPanel({
         )}
       </section>
 
+      {rec.playable && board ? <SectionNav items={NAV_ITEMS} onBeforeJump={(id) => { if (id === 'sec-timeline') setTimelineOpen(true) }} /> : null}
+
       {rec.playable && board ? (
-        <section className="panel">
+        <section id="sec-stage" className="panel">
           <div className="stage-tabs" role="tablist" aria-label="阶段">
             {STAGES.map((s) => (
               <button key={s.key} type="button" role="tab" aria-selected={stage === s.key} className={stage === s.key ? 'on' : ''} onClick={() => onStage(s.key)}>
@@ -329,7 +368,7 @@ export function ResultPanel({
       ) : null}
 
       {rec.playable && phaseBoard ? (
-        <section className="panel">
+        <section id="sec-board" className="panel">
           <div className="panel-head">
             <h2>前中后期站位</h2>
             <span className="muted small">参考游戏阵容编辑器 · 前中期按本局合奏组推导</span>
@@ -355,12 +394,17 @@ export function ResultPanel({
 
       {rec.playable ? (
         <>
-          <details className="panel more">
+          <details
+            id="sec-timeline"
+            className="panel more"
+            open={timelineOpen}
+            onToggle={(e) => setTimelineOpen(e.currentTarget.open)}
+          >
             <summary>运营节奏（攻略原文）</summary>
             <Timeline stage={stage} onJump={onStage} />
           </details>
-          <AnchorCard />
-          <AlternativeComps alts={rec.alternatives} />
+          <AnchorCard id="sec-anchor" />
+          <AlternativeComps id="sec-alts" alts={rec.alternatives} />
         </>
       ) : (
         <AnchorCard />

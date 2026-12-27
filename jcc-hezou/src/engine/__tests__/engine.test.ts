@@ -133,7 +133,8 @@ describe('合奏组合数据', () => {
 
 describe('解锁史密奇的口径', () => {
   it('激活 = 达到首档；K/DA 按星级和计档，2 个棋子按 2 星算即激活', () => {
-    expect(UNIT_BY_ID.get(SMEECH)!.unlock).toContain('激活至少9个非专属羁绊')
+    // 热补把「非专属」改称「非单人」，两种措辞都代表同一解锁口径
+    expect(UNIT_BY_ID.get(SMEECH)!.unlock).toMatch(/激活.*9个.*(非专属|非单人)羁绊/)
     const kda = traitIdx('DA_KDA19')
     const choreographer = traitIdx('DA_Choreographer19')
     expect(MODEL.isStar[kda]).toBe(1)

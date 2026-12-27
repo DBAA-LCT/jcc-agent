@@ -1,19 +1,19 @@
 {
   "season": "S19",
   "season_name": "棱彩音乐盛典",
-  "built_at": "2026-12-20 22:53:43 +0800",
+  "built_at": "2026-12-27 20:03:24 +0800",
   "sources": [
     {
       "name": "腾讯官方数据 game.gtimg.cn",
       "url": "https://game.gtimg.cn/images/lol/act/img/tft/js/chess.js",
       "game_version": "16.24",
       "season_key": "2026.S19",
-      "data_time": "2026-12-15 15:49:23"
+      "data_time": "2026-12-23 17:48:24"
     },
     {
       "name": "金铲铲大数据 DataTFT",
       "url": "https://jcc.datatft.com",
-      "data_time": "2026-12-20 11:22:20 +0800"
+      "data_time": "2026-12-23 19:21:16 +0800"
     }
   ],
   "counts": {
@@ -32,6 +32,8 @@
     }
   },
   "notes": [
+    "官方表已改 key：萨勒芬妮 DA_SeraphineIndie19 → DA_Seraphine19_Indie（按名称兜底匹配）",
+    "官方表已改 key：阿狸 DA_Ahri19 → DA_19_Ahri（按名称兜底匹配）",
     "name 为金铲铲内的装备名(死亡之刃→锐利之刃 等)，name_tft 为云顶之弈内的名字",
     "official_only 为 DataTFT 未收录、仅官方数据有的装备(复制器/拆卸器/棱彩任务等)，id 为官方 TFTID，不会出现在阵容数据中"
   ],

@@ -1,19 +1,19 @@
 {
   "season": "S19",
   "season_name": "棱彩音乐盛典",
-  "built_at": "2026-12-20 22:53:43 +0800",
+  "built_at": "2026-12-27 20:03:24 +0800",
   "sources": [
     {
       "name": "腾讯官方数据 game.gtimg.cn",
       "url": "https://game.gtimg.cn/images/lol/act/img/tft/js/chess.js",
       "game_version": "16.24",
       "season_key": "2026.S19",
-      "data_time": "2026-12-15 15:49:23"
+      "data_time": "2026-12-23 17:48:24"
     },
     {
       "name": "金铲铲大数据 DataTFT",
       "url": "https://jcc.datatft.com",
-      "data_time": "2026-12-20 11:22:20 +0800"
+      "data_time": "2026-12-23 19:21:16 +0800"
     }
   ],
   "counts": {
@@ -2040,7 +2040,7 @@
       "tier_label": "黄金",
       "name": "千刀万剐",
       "name_tft": "千刀万剐",
-      "desc": "【迅捷攻手】的攻击次数达到250次和1000次时，各获得1个【成装锻造器】和7金币。获得1个【吉格斯】和1个【芸阿娜】。",
+      "desc": "在【迅击鼓手】攻击250次和1000次后，都会获得1个【成装锻造器】和7金币。获得1个【吉格斯】和1个【芸阿娜】。",
       "rounds": [
         "2-1"
       ],

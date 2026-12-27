@@ -57,7 +57,8 @@ for tier in grandmaster challenger; do
     ids=$(python -I -c "import json,sys; print(' '.join(str(x['id']) for x in json.load(open(sys.argv[1], encoding='utf-8'))['data']['list']))" "$list")
   fi
 done
-for id in $ids; do
+# 16415「合奏十七 娑娜」是本工具的攻略锚点，热补后可能暂时跌出榜单，仍需保持详情最新
+for id in $ids 16415; do
   detail="$raw/datatft_strategy_$id/s.json"
   if [ -f "$detail" ] && [ "$force" -eq 0 ]; then
     continue

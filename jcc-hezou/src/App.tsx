@@ -110,6 +110,12 @@ export default function App() {
 
   const official = META.sources.find((s) => s.game_version)
   const datatft = META.sources.find((s) => !s.game_version)
+  // 数据超过一周没更新时温和提醒：热补后跑一次 scripts/update_data.sh 即可
+  const dataAgeDays = useMemo(() => {
+    const ts = Date.parse((META.lineupBuiltAt ?? '').replace(' ', 'T').replace(' +0800', '+08:00'))
+    return Number.isNaN(ts) ? 0 : Math.max(0, Math.floor((Date.now() - ts) / 86_400_000))
+  }, [])
+  const scrollToTop = useCallback(() => window.scrollTo({ top: 0, behavior: 'smooth' }), [])
 
   return (
     <div className="app">
@@ -134,6 +140,11 @@ export default function App() {
           <span title={GROUPS.source.note}>
             合奏组 {GROUPS.groups.length} 组 · TFTClimb {GROUPS.source.patch}
           </span>
+          {dataAgeDays >= 7 ? (
+            <span className="stale" title="热补后运行 bash scripts/update_data.sh 可抓取最新阵容与战力">
+              数据已 {dataAgeDays} 天未更新
+            </span>
+          ) : null}
         </div>
       </header>
 
@@ -171,11 +182,18 @@ export default function App() {
         />
       </main>
 
-      {/* 手机上结果在选棋子下方很远处：留一个随时回去改选的按钮 */}
-      {stacked && !empty ? (
-        <button type="button" className="fab" onClick={jumpToPicker}>
-          改选棋子
-        </button>
+      {/* 悬浮工具条：随时回到顶部；手机上结果在下方很远处，再加一个改选棋子 */}
+      {!empty ? (
+        <div className={`fab-group ${stacked ? '' : 'desktop'}`}>
+          {stacked ? (
+            <button type="button" className="fab" onClick={jumpToPicker}>
+              改选棋子
+            </button>
+          ) : null}
+          <button type="button" className="fab top-btn" onClick={scrollToTop} title="回到顶部" aria-label="回到顶部">
+            ↑
+          </button>
+        </div>
       ) : null}
 
       <footer className="app-foot">

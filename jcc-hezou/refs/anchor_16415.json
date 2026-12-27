@@ -1,0 +1,86 @@
+{
+  "id": 16415,
+  "title": "合奏十七 娑娜",
+  "titleApi": [
+    "DA_Sona19",
+    "DA_Collab19"
+  ],
+  "difficulty": 3,
+  "tags": [
+    "速升8级"
+  ],
+  "heros": [
+    {
+      "id": "919086",
+      "key": "DA_Garen19",
+      "tftEquips": [
+        "DA_Crownguard",
+        "DA_GargoyleStoneplate",
+        "DA_SteraksGage"
+      ]
+    },
+    {
+      "id": "919050",
+      "key": "DA_Swain19"
+    },
+    {
+      "id": "919897",
+      "key": "DA_KSante19"
+    },
+    {
+      "id": "919003",
+      "key": "DA_Galio19"
+    },
+    {
+      "id": "919089",
+      "key": "DA_Leona19"
+    },
+    {
+      "id": "919036",
+      "key": "DA_DrMundo19",
+      "tftEquips": [
+        "DA_GargoyleStoneplate",
+        "DA_SpiritVisage",
+        "DA_WarmogsArmor"
+      ]
+    },
+    {
+      "id": "919958",
+      "key": "DA_Smeech19",
+      "tftEquips": [
+        "DA_Bloodthirster",
+        "DA_InfinityEdge",
+        "DA_SteraksGage"
+      ]
+    },
+    {
+      "id": "919103",
+      "key": "DA_19_Ahri"
+    },
+    {
+      "id": "919800",
+      "key": "DA_Mel19"
+    },
+    {
+      "id": "919037",
+      "key": "DA_Sona19",
+      "tftEquips": [
+        "DA_AdaptiveHelm",
+        "DA_BlueBuff",
+        "DA_GuinsoosRageblade"
+      ]
+    }
+  ],
+  "heroId": "919037",
+  "ext": "",
+  "jccCode": "【阵容码】#合奏娑娜#MjIwMDIzMzU0MTU0ODE0MTIxNzk2MzI2OTQ1Njk5",
+  "jccCodeEn": "",
+  "tftCode": "0240142d4114004123fb42a3e941942cTFTSet19",
+  "tier": "A",
+  "strategyId": 16415,
+  "score": 393.0,
+  "playRate": 0.07,
+  "won": 54.7,
+  "top4": 72.2,
+  "place": 2.898
+}

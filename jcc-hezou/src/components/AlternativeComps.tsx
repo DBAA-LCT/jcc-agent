@@ -5,16 +5,33 @@ import type { Alternative, Comp } from '../types.ts'
 import { costClass, pct, tierClass } from '../lib/ui.ts'
 import { UnitAvatar } from './UnitAvatar.tsx'
 
-/** 复制阵容码：copied 记录刚复制的是哪一套，用来显示"已复制" */
-function useCopy(): [number | null, (key: number, text: string) => void] {
-  const [copied, setCopied] = useState<number | null>(null)
+/** 剪贴板不可用时的回退：临时 textarea + execCommand */
+function fallbackCopy(text: string): boolean {
+  const ta = document.createElement('textarea')
+  ta.value = text
+  ta.style.position = 'fixed'
+  ta.style.opacity = '0'
+  document.body.appendChild(ta)
+  ta.select()
+  try {
+    return document.execCommand('copy')
+  } catch {
+    return false
+  } finally {
+    ta.remove()
+  }
+}
+
+/** 复制阵容码：记住刚复制的是哪一套，以及是否真的成功 */
+function useCopy(): [{ key: number; ok: boolean } | null, (key: number, text: string) => void] {
+  const [copied, setCopied] = useState<{ key: number; ok: boolean } | null>(null)
   const copy = (key: number, text: string) => {
-    const done = () => {
-      setCopied(key)
-      window.setTimeout(() => setCopied(null), 1500)
+    const done = (ok: boolean) => {
+      setCopied({ key, ok })
+      window.setTimeout(() => setCopied(null), 1800)
     }
-    if (navigator.clipboard?.writeText) navigator.clipboard.writeText(text).then(done, done)
-    else done()
+    if (navigator.clipboard?.writeText) navigator.clipboard.writeText(text).then(() => done(true), () => done(fallbackCopy(text)))
+    else done(fallbackCopy(text))
   }
   return [copied, copy]
 }
@@ -25,9 +42,10 @@ const DAYS = META.lineupScope?.time_window_days ?? 5
 export function CopyCodeButton({ compId, code }: { compId: number; code: string | null | undefined }) {
   const [copied, copy] = useCopy()
   if (!code) return null
+  const state = copied?.key === compId ? copied : null
   return (
-    <button type="button" className="btn small" onClick={() => copy(compId, code)}>
-      {copied === compId ? '已复制' : '复制阵容码'}
+    <button type="button" className={`btn small ${state && !state.ok ? 'btn-warn' : ''}`} onClick={() => copy(compId, code)}>
+      {state ? (state.ok ? '已复制 ✓' : '复制失败') : '复制阵容码'}
     </button>
   )
 }
@@ -46,10 +64,10 @@ function CompMeta({ comp }: { comp: Comp }) {
 }
 
 /** 攻略原型：DataTFT 的「合奏十七 娑娜」，其余格子随本局合奏组灵活拼 */
-export function AnchorCard() {
+export function AnchorCard({ id }: { id?: string }) {
   const code = ANCHOR_COMP.codes.jcc
   return (
-    <section className="panel anchor">
+    <section id={id} className="panel anchor">
       <div className="panel-head">
         <h2>
           <span className={`badge ${tierClass(ANCHOR_COMP.tier)}`}>{ANCHOR_COMP.tier}</span>
@@ -82,10 +100,10 @@ export function AnchorCard() {
   )
 }
 
-export function AlternativeComps({ alts }: { alts: Alternative[] }) {
+export function AlternativeComps({ alts, id }: { alts: Alternative[]; id?: string }) {
   if (alts.length === 0) return null
   return (
-    <section className="panel">
+    <section id={id} className="panel">
       <div className="panel-head">
         <h2>备选阵容 · 强势优先</h2>
         <span className="muted small">
