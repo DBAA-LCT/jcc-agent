@@ -36,7 +36,8 @@ function useCopy(): [{ key: number; ok: boolean } | null, (key: number, text: st
   return [copied, copy]
 }
 
-const DAYS = META.lineupScope?.time_window_days ?? 5
+const VER = META.lineupScope?.authoritativeVersion ?? ''
+const BATTLES = META.lineupScope?.battleCount?.toLocaleString() ?? '-'
 
 /** 「复制阵容码」按钮：自己记住刚复制的是哪一套 */
 export function CopyCodeButton({ compId, code }: { compId: number; code: string | null | undefined }) {
@@ -107,7 +108,7 @@ export function AlternativeComps({ alts, id }: { alts: Alternative[]; id?: strin
       <div className="panel-head">
         <h2>备选阵容 · 强势优先</h2>
         <span className="muted small">
-          评级按前四率/登顶率重算 · 紫色角标 = 本局合奏子 · 大师段位近 {DAYS} 天
+          评级取自 dataj.cc v{VER}（{BATTLES} 局）· 紫色角标 = 本局合奏子
         </span>
       </div>
       <div className="alts">
@@ -118,12 +119,12 @@ export function AlternativeComps({ alts, id }: { alts: Alternative[]; id?: strin
           return (
             <div key={a.compId} className="alt">
               <div className="alt-main">
-                <span className={`badge ${tierClass(a.tier)}`} title={`DataTFT 原评级 ${comp.tier} · 按实战战力重算为 ${a.tier}`}>
+                <span className={`badge ${tierClass(a.tier)}`} title={`dataj.cc v${VER} 权威评级 ${comp.tier} · 同档强度分 ${a.power.toFixed(0)}`}>
                   {a.tier}
                 </span>
                 <div className="alt-title">
-                  {comp.links.datatft_page ? (
-                    <a href={comp.links.datatft_page} target="_blank" rel="noreferrer">
+                  {comp.links.dataj_page ? (
+                    <a href={comp.links.dataj_page} target="_blank" rel="noreferrer">
                       {comp.title}
                     </a>
                   ) : (

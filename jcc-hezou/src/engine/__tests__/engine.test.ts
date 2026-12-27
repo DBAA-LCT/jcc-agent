@@ -387,11 +387,10 @@ describe('推荐引擎', () => {
     }
   }, 60_000)
 
-  it('附带最接近的现成阵容：第 40 组指向攻略阵容本身；不可玩的池子没有', () => {
+  it('附带最接近的现成阵容：从权威阵容库里挑共用棋子最多的一套；不可玩的池子没有', () => {
     const rec = recommend(groupPool(40))
-    expect(COMPS.find((c) => c.id === rec.nearest?.compId)?.title).toContain(ANCHOR_TITLE)
-    // 第 40 组（伊莉丝 卡尔萨斯 奇亚娜 奎桑提 阿狸）：攻略阵容只少 1 个人
-    expect(rec.nearest?.shared).toBeGreaterThanOrEqual(9)
+    expect(COMPS.find((c) => c.id === rec.nearest?.compId)?.title).toContain('琴女17')
+    expect(rec.nearest?.shared).toBeGreaterThanOrEqual(5)
     expect(rec.nearest?.total).toBe(boardOf(rec, 'lv10').units.length)
     expect(recommend([idOf('盖伦')]).nearest).toBeNull()
   })
@@ -432,7 +431,7 @@ describe('推荐引擎', () => {
   }, 60_000)
 
   it('备选阵容：强势优先、样本少的沉底，排除攻略阵容本身，重合棋子都来自本局合奏组', () => {
-    const anchorId = COMPS.find((c) => c.title.includes(ANCHOR_TITLE))!.id
+    const anchorId = ANCHOR_COMP.id
     for (const pool of [groupPool(25), groupPool(6), groupPool(31)]) {
       const rec = recommend(pool)
       expect(rec.alternatives.length).toBeGreaterThan(0)
@@ -451,24 +450,30 @@ describe('推荐引擎', () => {
     }
   })
 
-  it('战力评级按实战结果重算，不再被 DataTFT 的热度分带偏', () => {
+  it('战力评级与权威版本 dataj.cc 一致，最强与最热分开', () => {
     const ranked = [...COMPS].sort((a, b) => compPower(b).score - compPower(a).score)
-    // 「心之钢 琴女」前四 76%、登顶 52.9%、平均名次 2.75，是真正的版本答案
+    // 19.2d 权威榜首「琴女17」：均名 3.77 / 前四 58.8% / 登顶 42.0%
     const best = ranked[0]
-    expect(best.title).toContain('心之钢 琴女')
+    expect(best.title).toBe('琴女17')
     expect(compPower(best).tier).toBe('S')
     expect(compPower(best).lowSample).toBe(false)
-    // DataTFT 榜单里它没有 score（掉榜保底补进来），旧口径会把它埋掉
-    expect(best.score).toBeNull()
-    // 最热门的是「爵士乐凯尔」，和最强不是同一套：强度与热度必须分开
+    // 合奏专精攻略锚点独立保留，不被权威榜覆盖
+    expect(ANCHOR_COMP.title).toContain(ANCHOR_TITLE)
+    // 权威 S 档三套
+    expect(COMPS.filter((c) => compPower(c).tier === 'S').map((c) => c.title)).toEqual(
+      expect.arrayContaining(['琴女17', '6护卫', '国风95']),
+    )
+    // 最热门的是「爵士天使」（B 档），和最强不是同一套：强度与热度必须分开
     const hottest = [...COMPS].sort(
       (a, b) => (b.stats.grandmaster?.play_rate_pct ?? 0) - (a.stats.grandmaster?.play_rate_pct ?? 0),
     )[0]
-    expect(hottest.title).toBe('爵士乐凯尔')
+    expect(hottest.title).toBe('爵士天使')
+    expect(compPower(hottest).tier).toBe('B')
     expect(hottest.id).not.toBe(best.id)
-    // 登场率极低（几场对局）的阵容仍标样本少
-    const kat = COMPS.find((c) => c.title.includes('赌卡特琳娜'))
-    if (kat) expect(compPower(kat).lowSample).toBe(true)
+    // 样本不足 300 局的仍标样本少
+    const small = COMPS.find((c) => c.title.includes('举高点'))
+    expect(small).toBeTruthy()
+    expect(compPower(small!).lowSample).toBe(true)
   })
 })
 

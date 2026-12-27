@@ -36,7 +36,11 @@ export function CompDetail({ comp, onClose }: { comp: Comp; onClose?: () => void
         </div>
         <div className="panel-actions">
           <CopyCodeButton compId={comp.id} code={comp.codes.jcc} />
-          {comp.links.datatft_page ? (
+          {comp.links.dataj_page ? (
+            <a className="btn small" href={comp.links.dataj_page} target="_blank" rel="noreferrer">
+              dataj 权威原文
+            </a>
+          ) : comp.links.datatft_page ? (
             <a className="btn small" href={comp.links.datatft_page} target="_blank" rel="noreferrer">
               DataTFT 原文
             </a>
@@ -54,7 +58,7 @@ export function CompDetail({ comp, onClose }: { comp: Comp; onClose?: () => void
           <span>登顶率 {pct(stat.win_rate_pct)}</span>
           <span>登场率 {pct(stat.play_rate_pct, 2)}</span>
           <span>平均名次 {stat.avg_place?.toFixed(2) ?? '—'}</span>
-          <span>难度 {comp.difficulty ?? '—'}</span>
+          <span>样本 {comp.sampleCount?.toLocaleString() ?? '—'} 局</span>
         </div>
       ) : null}
 

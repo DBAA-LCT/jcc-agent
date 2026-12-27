@@ -1,1 +1,32 @@
-{"season":"S19","seasonName":"棱彩音乐盛典","builtAt":"2026-12-27 20:03:24 +0800","sources":[{"name":"腾讯官方数据 game.gtimg.cn","url":"https://game.gtimg.cn/images/lol/act/img/tft/js/chess.js","game_version":"16.24","season_key":"2026.S19","data_time":"2026-12-23 17:48:24"},{"name":"金铲铲大数据 DataTFT","url":"https://jcc.datatft.com","data_time":"2026-12-23 19:21:16 +0800"}],"lineupBuiltAt":"2026-12-27 20:03:24 +0800","lineupScope":{"tier_lists":{"grandmaster":{"games":470064,"lineups":31},"challenger":{"games":470064,"lineups":31}},"time_window_days":5,"note":"play_rate/top4_rate/win_rate 为百分比，avg_place 为平均名次；time_window_days 对应接口参数 time=5(推测为近5天)；出场率极低的阵容样本少，数据波动大"}}
+{
+  "season": "S19",
+  "seasonName": "棱彩音乐盛典",
+  "builtAt": "2026-12-27 22:43:21 +0800",
+  "sources": [
+    {
+      "name": "金铲铲大数据 dataj.cc（权威阵容榜）",
+      "url": "https://www.dataj.cc/comp",
+      "game_version": "19.2d",
+      "data_time": "2026-12-24T01:00:00.000Z"
+    },
+    {
+      "name": "腾讯官方数据 game.gtimg.cn",
+      "url": "https://game.gtimg.cn/images/lol/act/img/tft/js/chess.js",
+      "game_version": "16.24",
+      "season_key": "2026.S19",
+      "data_time": "2026-12-23 17:48:24"
+    },
+    {
+      "name": "金铲铲大数据 DataTFT（合奏攻略原文）",
+      "url": "https://jcc.datatft.com",
+      "data_time": "2026-12-23 19:21:16 +0800"
+    }
+  ],
+  "lineupBuiltAt": "2026-12-24T01:00:00.000Z",
+  "lineupScope": {
+    "note": "SABC 与均名/前四/登顶/出场率均取自 dataj.cc 当前版本高分段对局统计；合奏专精攻略原文仍来自 DataTFT。",
+    "authoritativeVersion": "19.2d",
+    "battleCount": 65689,
+    "lineupSource": "金铲铲大数据 dataj.cc"
+  }
+}

@@ -6,15 +6,16 @@ describe('通用阵容库', () => {
   it('默认按实战强度排，榜首是版本答案而不是热度榜首', () => {
     const rows = compRows()
     expect(rows.length).toBe(COMPS.length)
-    expect(rows[0].comp.title).toContain('心之钢 琴女')
+    expect(rows[0].comp.title).toBe('琴女17')
     expect(rows[0].power.tier).toBe('S')
     // 样本少的沉底
     for (let i = 1; i < rows.length; i++) {
       expect(Number(rows[i - 1].power.lowSample)).toBeLessThanOrEqual(Number(rows[i].power.lowSample))
     }
-    // 热度排序另算，榜首是登场率最高的「爵士乐凯尔」
+    // 热度排序另算，榜首是登场率最高的「爵士天使」（B 档）
     const hottest = compRows({ sort: 'heat' })
-    expect(hottest[0].comp.title).toBe('爵士乐凯尔')
+    expect(hottest[0].comp.title).toBe('爵士天使')
+    expect(hottest[0].power.tier).toBe('B')
     expect(hottest[0].power.heat).toBe(100)
   })
 
@@ -35,7 +36,7 @@ describe('通用阵容库', () => {
 
 describe('手牌配阵', () => {
   it('点选某套阵容的部分棋子（含主C），该阵容排首位且缺口清单准确', () => {
-    const target = COMPS.find((c) => c.title.includes('爵士乐凯尔'))!
+    const target = COMPS.find((c) => c.title.includes('爵士天使'))!
     const hand = target.champions.slice(0, 5).map((c) => c.id)
     const matches = matchHand(hand, { limit: 5 })
     expect(matches[0].comp.id).toBe(target.id)
@@ -50,7 +51,7 @@ describe('手牌配阵', () => {
 
   it('手牌为空时不乱猜，按强度排；也支持纯强度排序', () => {
     const empty = matchHand([])
-    expect(empty[0].comp.title).toContain('心之钢 琴女')
+    expect(empty[0].comp.title).toBe('琴女17')
     const byPower = matchHand([], { sort: 'power' })
     for (let i = 1; i < byPower.length; i++) {
       expect(byPower[i - 1].power.score).toBeGreaterThanOrEqual(byPower[i].power.score)

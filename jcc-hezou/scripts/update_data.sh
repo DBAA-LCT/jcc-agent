@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
-# 一键更新阵容/战力数据：抓 DataTFT 最新阵容 → 重建 data/ → 重建前端 src/data/ → 构建页面。
-# 金铲铲更新或热补后跑一次即可；脚本会对比新旧阵容战力，没变化就跳过重建。
+# 一键更新阵容/战力数据：抓权威 dataj.cc 当前版本 + 官方棋子/DataTFT 合奏组 → 重建数据 → 构建页面。
+# 金铲铲更新或热补后跑一次即可；脚本会对比权威阵容榜指纹，没变化就跳过重建。
 #
 # Usage:
 #   bash scripts/update_data.sh              # 抓最新数据，有变化才重建
@@ -24,31 +24,33 @@ for arg in "$@"; do
   esac
 done
 
-list_gm="$root/raw/datatft_comps_gm_t5/list.json"
+authoritative="$root/raw/dataj/rank.json"
+version_file="$root/raw/dataj/version.json"
 snapshot="$root/.workbuddy/data-snapshot.json"
 mkdir -p "$root/.workbuddy"
 
-# 用阵容列表的指纹判断数据是否变化：id + 登场率 + 前四率 + 登顶率 + 平均名次
+# 用权威阵容榜的指纹判断数据是否变化：版本 + 阵容 id/评级/统计
 fingerprint() {
-  if [ ! -f "$list_gm" ]; then echo "NO_DATA"; return; fi
-  python -I - "$list_gm" <<'PY'
+  if [ ! -f "$authoritative" ] || [ ! -f "$version_file" ]; then echo "NO_DATA"; return; fi
+  python -I - "$authoritative" "$version_file" <<'PY'
 import json, sys, hashlib
 try:
-    data = json.load(open(sys.argv[1], encoding="utf-8"))["data"]["list"]
+    ver = json.load(open(sys.argv[2], encoding="utf-8"))["gameVersion"]
+    data = json.load(open(sys.argv[1], encoding="utf-8"))["data"]
 except Exception:
     print("NO_DATA"); raise SystemExit
-rows = []
-for c in data:
-    rows.append((c.get("id"), str(c.get("playRate")), str(c.get("top4")),
-                 str(c.get("won")), str(c.get("place")), str(c.get("score")),
-                 str(c.get("tier"))))
-print(hashlib.sha256(repr(sorted(rows)).encode()).hexdigest())
+rows = [
+    (c.get("compId"), c.get("tier"), str(c.get("pickRate")), str(c.get("top4Rate")),
+     str(c.get("topRate")), str(c.get("avgPlacement")), str(c.get("sampleCount")))
+    for c in data
+]
+print(ver + ":" + hashlib.sha256(repr(sorted(rows)).encode()).hexdigest())
 PY
 }
 
 before="$(fingerprint)"
 if [ "$check_only" -eq 1 ]; then
-  echo "当前阵容数据指纹: $before"
+  echo "当前权威阵容数据指纹: $before"
   if [ -f "$snapshot" ]; then
     checked="$(python -I -c "import json,sys;print(json.load(open(sys.argv[1],encoding='utf-8'))['checkedAt'])" "$snapshot" 2>/dev/null || true)"
   else
@@ -61,23 +63,28 @@ fi
 if [ "$rebuild_only" -eq 1 ]; then
   echo "== 跳过抓取，用现有 raw/ 重建 =="
 else
-  echo "== 1/4 抓取最新阵容与数据 =="
+  echo "== 1/5 抓取权威阵容榜（dataj.cc） =="
+  bash "$root/scripts/fetch_dataj.sh"
+  echo "== 抓取官方棋子与 DataTFT 合奏组 =="
   bash "$root/scripts/fetch_all.sh" 19 --force
 fi
 
 after="$(fingerprint)"
 if [ "$before" = "$after" ] && [ "$force" -eq 0 ] && [ "$rebuild_only" -eq 0 ]; then
-  echo "阵容战力数据无变化（指纹 $after），跳过重建。"
+  echo "权威阵容数据无变化（指纹 $after），跳过重建。"
   echo "如需强制重建：bash scripts/update_data.sh --force"
 else
   echo "检测到数据变化: $before → $after"
-  echo "== 2/4 重建 data/ =="
+  echo "== 2/5 重建 data/（官方棋子与合奏组） =="
   python -I "$root/scripts/build_dataset.py" "$root/raw" "$root/data" 19
 
-  echo "== 3/4 重建前端 src/data/ =="
+  echo "== 3/5 重建前端 src/data/ =="
   node "$root/tools/build-data.mjs"
 
-  echo "== 4/4 构建页面 =="
+  echo "== 4/5 接入权威阵容主源（dataj.cc） =="
+  python -I "$root/scripts/build_comps_dataj.py"
+
+  echo "== 5/5 构建页面 =="
   npm run build
 fi
 
@@ -90,4 +97,4 @@ json.dump({"checkedAt": datetime.now(cst).strftime("%Y-%m-%d %H:%M:%S %z"),
            "fingerprint": sys.argv[2]},
           open(sys.argv[1], "w", encoding="utf-8"), ensure_ascii=False, indent=2)
 PY
-echo "完成。刷新浏览器即可看到最新数据。"
+echo "完成。刷新浏览器即可看到最新权威数据。"

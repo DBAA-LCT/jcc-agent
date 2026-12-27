@@ -73,11 +73,17 @@ export interface Comp {
   itemBuilds: { heroId: number; builds: number[][] }[]
   strategy: { core?: string; open?: string; earlyDesc?: string; midDesc?: string; finalDesc?: string }
   codes: { jcc?: string | null; tft?: string | null }
-  links: { team_builder?: string; datatft_page?: string }
-  /** 阵容的必要棋子（DataTFT 统计口径） */
+  links: { team_builder?: string; datatft_page?: string; dataj_page?: string }
+  /** 阵容的必要棋子 */
   core: number[]
   tips: { desc: string; time: string }[]
   updateTime: string | null
+  /** 权威实战站位（dataj.cc 阵容详情，row 0~3 / col 0~6） */
+  positions?: { id: number; row: 0 | 1 | 2 | 3; col: number }[]
+  /** 该阵容的实战样本局数 */
+  sampleCount?: number
+  /** 权威羁绊列表 */
+  traits?: string[]
 }
 
 export interface Rules {
@@ -91,7 +97,16 @@ export interface Meta {
   builtAt: string
   sources: { name: string; url: string; game_version?: string; data_time?: string }[]
   lineupBuiltAt: string
-  lineupScope: { tier_lists?: Record<string, { games: number; lineups: number }>; time_window_days?: number }
+  lineupScope: {
+    tier_lists?: Record<string, { games: number; lineups: number }>
+    time_window_days?: number
+    /** 权威阵容榜版本（dataj.cc） */
+    authoritativeVersion?: string
+    /** 权威榜样本局数 */
+    battleCount?: number
+    /** 权威阵容榜来源名 */
+    lineupSource?: string
+  }
 }
 
 /** 本赛季固定的合奏组合之一：每局随机一组棋子获得「合奏」，开局即可在商店里看到 */

@@ -1,0 +1,5846 @@
+[
+  {
+    "equipId": 2028,
+    "name": "石像鬼石板甲",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2248.png",
+    "sampleCount": 48866,
+    "playRate": 5.13,
+    "avgPlacement": 4.46,
+    "top4Rate": 50.63,
+    "topRate": 12.69,
+    "recommendedHeroes": [
+      {
+        "heroId": 4554,
+        "name": "盖伦",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_garen.png",
+        "sampleCount": 12513
+      },
+      {
+        "heroId": 4569,
+        "name": "约里克",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yorick.png",
+        "sampleCount": 9895
+      },
+      {
+        "heroId": 4562,
+        "name": "希瓦娜",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_shyvana.png",
+        "sampleCount": 5995
+      },
+      {
+        "heroId": 2555,
+        "name": "俄洛伊",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_illaoi.png",
+        "sampleCount": 4832
+      },
+      {
+        "heroId": 4559,
+        "name": "蕾欧娜",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_leona.png",
+        "sampleCount": 2461
+      }
+    ]
+  },
+  {
+    "equipId": 2010,
+    "name": "鬼索的狂暴之刃",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2010.png",
+    "sampleCount": 44412,
+    "playRate": 4.83,
+    "avgPlacement": 4.41,
+    "top4Rate": 51.13,
+    "topRate": 14.56,
+    "recommendedHeroes": [
+      {
+        "heroId": 4558,
+        "name": "凯尔",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_kayle.png",
+        "sampleCount": 11772
+      },
+      {
+        "heroId": 4557,
+        "name": "金克丝",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_jinx.png",
+        "sampleCount": 6839
+      },
+      {
+        "heroId": 5552,
+        "name": "厄斐琉斯",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_aphelios.png",
+        "sampleCount": 5412
+      },
+      {
+        "heroId": 2551,
+        "name": "艾希",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_ashe.png",
+        "sampleCount": 5069
+      },
+      {
+        "heroId": 5564,
+        "name": "崔斯特",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_twistedfate.png",
+        "sampleCount": 4053
+      }
+    ]
+  },
+  {
+    "equipId": 2001,
+    "name": "无尽之刃",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2001.png",
+    "sampleCount": 38719,
+    "playRate": 3.86,
+    "avgPlacement": 4.33,
+    "top4Rate": 53.36,
+    "topRate": 13.46,
+    "recommendedHeroes": [
+      {
+        "heroId": 4568,
+        "name": "永恩",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yone.png",
+        "sampleCount": 8116
+      },
+      {
+        "heroId": 4567,
+        "name": "亚索",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yasuo.png",
+        "sampleCount": 6363
+      },
+      {
+        "heroId": 4557,
+        "name": "金克丝",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_jinx.png",
+        "sampleCount": 5897
+      },
+      {
+        "heroId": 5552,
+        "name": "厄斐琉斯",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_aphelios.png",
+        "sampleCount": 4183
+      },
+      {
+        "heroId": 2551,
+        "name": "艾希",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_ashe.png",
+        "sampleCount": 4149
+      }
+    ]
+  },
+  {
+    "equipId": 2007,
+    "name": "斯特拉克的挑战护手",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/steraksgage.png",
+    "sampleCount": 37592,
+    "playRate": 3.75,
+    "avgPlacement": 4.23,
+    "top4Rate": 55.02,
+    "topRate": 14.92,
+    "recommendedHeroes": [
+      {
+        "heroId": 4554,
+        "name": "盖伦",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_garen.png",
+        "sampleCount": 15687
+      },
+      {
+        "heroId": 7552,
+        "name": "史密奇",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_smeech.png",
+        "sampleCount": 4211
+      },
+      {
+        "heroId": 4569,
+        "name": "约里克",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yorick.png",
+        "sampleCount": 2729
+      },
+      {
+        "heroId": 2564,
+        "name": "雷克顿",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_renekton.png",
+        "sampleCount": 2575
+      },
+      {
+        "heroId": 4567,
+        "name": "亚索",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yasuo.png",
+        "sampleCount": 2253
+      }
+    ]
+  },
+  {
+    "equipId": 2018,
+    "name": "冕卫",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/crownguard.png",
+    "sampleCount": 30447,
+    "playRate": 3.27,
+    "avgPlacement": 4.26,
+    "top4Rate": 54.77,
+    "topRate": 13.77,
+    "recommendedHeroes": [
+      {
+        "heroId": 4554,
+        "name": "盖伦",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_garen.png",
+        "sampleCount": 12641
+      },
+      {
+        "heroId": 4569,
+        "name": "约里克",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yorick.png",
+        "sampleCount": 3045
+      },
+      {
+        "heroId": 4562,
+        "name": "希瓦娜",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_shyvana.png",
+        "sampleCount": 2421
+      },
+      {
+        "heroId": 2561,
+        "name": "内瑟斯",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_nasus.png",
+        "sampleCount": 2302
+      },
+      {
+        "heroId": 2555,
+        "name": "俄洛伊",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_illaoi.png",
+        "sampleCount": 1800
+      }
+    ]
+  },
+  {
+    "equipId": 2011,
+    "name": "虚空之杖",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/voidstaff.png",
+    "sampleCount": 26513,
+    "playRate": 3.19,
+    "avgPlacement": 4.17,
+    "top4Rate": 56.12,
+    "topRate": 14.97,
+    "recommendedHeroes": [
+      {
+        "heroId": 4561,
+        "name": "梅尔",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_mel.png",
+        "sampleCount": 8553
+      },
+      {
+        "heroId": 2570,
+        "name": "萨勒芬妮",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_seraphine_change02.png",
+        "sampleCount": 6008
+      },
+      {
+        "heroId": 5564,
+        "name": "崔斯特",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_twistedfate.png",
+        "sampleCount": 2872
+      },
+      {
+        "heroId": 4558,
+        "name": "凯尔",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_kayle.png",
+        "sampleCount": 2551
+      },
+      {
+        "heroId": 2563,
+        "name": "烈娜塔·戈拉斯克",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_renata.png",
+        "sampleCount": 1658
+      }
+    ]
+  },
+  {
+    "equipId": 2038,
+    "name": "珠光护手",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2038.png",
+    "sampleCount": 27380,
+    "playRate": 2.95,
+    "avgPlacement": 4.25,
+    "top4Rate": 54.65,
+    "topRate": 14.24,
+    "recommendedHeroes": [
+      {
+        "heroId": 4558,
+        "name": "凯尔",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_kayle.png",
+        "sampleCount": 9230
+      },
+      {
+        "heroId": 4561,
+        "name": "梅尔",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_mel.png",
+        "sampleCount": 2646
+      },
+      {
+        "heroId": 2570,
+        "name": "萨勒芬妮",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_seraphine_change02.png",
+        "sampleCount": 2198
+      },
+      {
+        "heroId": 5564,
+        "name": "崔斯特",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_twistedfate.png",
+        "sampleCount": 1999
+      },
+      {
+        "heroId": 2563,
+        "name": "烈娜塔·戈拉斯克",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_renata.png",
+        "sampleCount": 1292
+      }
+    ]
+  },
+  {
+    "equipId": 2020,
+    "name": "莫雷洛秘典",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2020.png",
+    "sampleCount": 24057,
+    "playRate": 2.88,
+    "avgPlacement": 4.27,
+    "top4Rate": 54.34,
+    "topRate": 12.57,
+    "recommendedHeroes": [
+      {
+        "heroId": 2570,
+        "name": "萨勒芬妮",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_seraphine_change02.png",
+        "sampleCount": 7794
+      },
+      {
+        "heroId": 4561,
+        "name": "梅尔",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_mel.png",
+        "sampleCount": 6532
+      },
+      {
+        "heroId": 2563,
+        "name": "烈娜塔·戈拉斯克",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_renata.png",
+        "sampleCount": 1436
+      },
+      {
+        "heroId": 4550,
+        "name": "阿狸",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_ahri.png",
+        "sampleCount": 780
+      },
+      {
+        "heroId": 4552,
+        "name": "阿萝拉",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_aurora.png",
+        "sampleCount": 615
+      }
+    ]
+  },
+  {
+    "equipId": 2044,
+    "name": "秘法手套",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2044.png",
+    "sampleCount": 27767,
+    "playRate": 2.69,
+    "avgPlacement": 4.04,
+    "top4Rate": 58.89,
+    "topRate": 15.7,
+    "recommendedHeroes": [
+      {
+        "heroId": 4560,
+        "name": "洛克",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_locke.png",
+        "sampleCount": 2849
+      },
+      {
+        "heroId": 1556,
+        "name": "莉莉娅",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_lillia.png",
+        "sampleCount": 1996
+      },
+      {
+        "heroId": 1554,
+        "name": "凯南",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_kennen.png",
+        "sampleCount": 1870
+      },
+      {
+        "heroId": 5559,
+        "name": "努努和威朗普",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_nunu.png",
+        "sampleCount": 1337
+      },
+      {
+        "heroId": 4559,
+        "name": "蕾欧娜",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_leona.png",
+        "sampleCount": 1306
+      }
+    ]
+  },
+  {
+    "equipId": 2025,
+    "name": "振奋盔甲",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/spiritvisage.png",
+    "sampleCount": 24457,
+    "playRate": 2.69,
+    "avgPlacement": 4.33,
+    "top4Rate": 53.36,
+    "topRate": 13.42,
+    "recommendedHeroes": [
+      {
+        "heroId": 4569,
+        "name": "约里克",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yorick.png",
+        "sampleCount": 4746
+      },
+      {
+        "heroId": 4562,
+        "name": "希瓦娜",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_shyvana.png",
+        "sampleCount": 3525
+      },
+      {
+        "heroId": 2555,
+        "name": "俄洛伊",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_illaoi.png",
+        "sampleCount": 2685
+      },
+      {
+        "heroId": 4554,
+        "name": "盖伦",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_garen.png",
+        "sampleCount": 2459
+      },
+      {
+        "heroId": 4559,
+        "name": "蕾欧娜",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_leona.png",
+        "sampleCount": 1876
+      }
+    ]
+  },
+  {
+    "equipId": 2023,
+    "name": "圣盾使的誓约",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2023.png",
+    "sampleCount": 22568,
+    "playRate": 2.41,
+    "avgPlacement": 4.23,
+    "top4Rate": 54.75,
+    "topRate": 14.74,
+    "recommendedHeroes": [
+      {
+        "heroId": 4554,
+        "name": "盖伦",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_garen.png",
+        "sampleCount": 4267
+      },
+      {
+        "heroId": 2555,
+        "name": "俄洛伊",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_illaoi.png",
+        "sampleCount": 4183
+      },
+      {
+        "heroId": 4569,
+        "name": "约里克",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yorick.png",
+        "sampleCount": 3091
+      },
+      {
+        "heroId": 4562,
+        "name": "希瓦娜",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_shyvana.png",
+        "sampleCount": 2182
+      },
+      {
+        "heroId": 4559,
+        "name": "蕾欧娜",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_leona.png",
+        "sampleCount": 1502
+      }
+    ]
+  },
+  {
+    "equipId": 2034,
+    "name": "狂徒铠甲",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2034.png",
+    "sampleCount": 21474,
+    "playRate": 2.32,
+    "avgPlacement": 4.21,
+    "top4Rate": 55.13,
+    "topRate": 14.62,
+    "recommendedHeroes": [
+      {
+        "heroId": 4569,
+        "name": "约里克",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yorick.png",
+        "sampleCount": 4347
+      },
+      {
+        "heroId": 4562,
+        "name": "希瓦娜",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_shyvana.png",
+        "sampleCount": 2383
+      },
+      {
+        "heroId": 4554,
+        "name": "盖伦",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_garen.png",
+        "sampleCount": 2286
+      },
+      {
+        "heroId": 4559,
+        "name": "蕾欧娜",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_leona.png",
+        "sampleCount": 1796
+      },
+      {
+        "heroId": 2555,
+        "name": "俄洛伊",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_illaoi.png",
+        "sampleCount": 1412
+      }
+    ]
+  },
+  {
+    "equipId": 2006,
+    "name": "汲取剑",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2006.png",
+    "sampleCount": 20318,
+    "playRate": 2.23,
+    "avgPlacement": 3.98,
+    "top4Rate": 60.26,
+    "topRate": 15.82,
+    "recommendedHeroes": [
+      {
+        "heroId": 2561,
+        "name": "内瑟斯",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_nasus.png",
+        "sampleCount": 6012
+      },
+      {
+        "heroId": 7552,
+        "name": "史密奇",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_smeech.png",
+        "sampleCount": 2679
+      },
+      {
+        "heroId": 4567,
+        "name": "亚索",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yasuo.png",
+        "sampleCount": 1661
+      },
+      {
+        "heroId": 2564,
+        "name": "雷克顿",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_renekton.png",
+        "sampleCount": 1402
+      },
+      {
+        "heroId": 1556,
+        "name": "莉莉娅",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_lillia.png",
+        "sampleCount": 1093
+      }
+    ]
+  },
+  {
+    "equipId": 2037,
+    "name": "最后的轻语",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2053.png",
+    "sampleCount": 17301,
+    "playRate": 2.08,
+    "avgPlacement": 4.32,
+    "top4Rate": 53.41,
+    "topRate": 13.06,
+    "recommendedHeroes": [
+      {
+        "heroId": 4568,
+        "name": "永恩",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yone.png",
+        "sampleCount": 2680
+      },
+      {
+        "heroId": 4567,
+        "name": "亚索",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yasuo.png",
+        "sampleCount": 2287
+      },
+      {
+        "heroId": 4557,
+        "name": "金克丝",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_jinx.png",
+        "sampleCount": 2266
+      },
+      {
+        "heroId": 2551,
+        "name": "艾希",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_ashe.png",
+        "sampleCount": 1477
+      },
+      {
+        "heroId": 5564,
+        "name": "崔斯特",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_twistedfate.png",
+        "sampleCount": 1297
+      }
+    ]
+  },
+  {
+    "equipId": 2012,
+    "name": "泰坦的坚决",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2052.png",
+    "sampleCount": 19376,
+    "playRate": 2.02,
+    "avgPlacement": 3.93,
+    "top4Rate": 61.71,
+    "topRate": 15.27,
+    "recommendedHeroes": [
+      {
+        "heroId": 2561,
+        "name": "内瑟斯",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_nasus.png",
+        "sampleCount": 7627
+      },
+      {
+        "heroId": 2564,
+        "name": "雷克顿",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_renekton.png",
+        "sampleCount": 1723
+      },
+      {
+        "heroId": 7552,
+        "name": "史密奇",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_smeech.png",
+        "sampleCount": 1625
+      },
+      {
+        "heroId": 4567,
+        "name": "亚索",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yasuo.png",
+        "sampleCount": 1275
+      },
+      {
+        "heroId": 1556,
+        "name": "莉莉娅",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_lillia.png",
+        "sampleCount": 913
+      }
+    ]
+  },
+  {
+    "equipId": 2046,
+    "name": "巨人捕手",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2046.png",
+    "sampleCount": 17985,
+    "playRate": 2.02,
+    "avgPlacement": 4.14,
+    "top4Rate": 56.88,
+    "topRate": 14.37,
+    "recommendedHeroes": [
+      {
+        "heroId": 4558,
+        "name": "凯尔",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_kayle.png",
+        "sampleCount": 3149
+      },
+      {
+        "heroId": 4568,
+        "name": "永恩",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yone.png",
+        "sampleCount": 1793
+      },
+      {
+        "heroId": 4567,
+        "name": "亚索",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yasuo.png",
+        "sampleCount": 1548
+      },
+      {
+        "heroId": 5564,
+        "name": "崔斯特",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_twistedfate.png",
+        "sampleCount": 1280
+      },
+      {
+        "heroId": 7552,
+        "name": "史密奇",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_smeech.png",
+        "sampleCount": 1196
+      }
+    ]
+  },
+  {
+    "equipId": 2032,
+    "name": "薄暮法袍",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/evenshroud.png",
+    "sampleCount": 16120,
+    "playRate": 1.93,
+    "avgPlacement": 4.29,
+    "top4Rate": 53.6,
+    "topRate": 13.94,
+    "recommendedHeroes": [
+      {
+        "heroId": 4559,
+        "name": "蕾欧娜",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_leona.png",
+        "sampleCount": 2515
+      },
+      {
+        "heroId": 2564,
+        "name": "雷克顿",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_renekton.png",
+        "sampleCount": 1707
+      },
+      {
+        "heroId": 4562,
+        "name": "希瓦娜",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_shyvana.png",
+        "sampleCount": 1507
+      },
+      {
+        "heroId": 3558,
+        "name": "奎桑提",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_ksante.png",
+        "sampleCount": 1088
+      },
+      {
+        "heroId": 4554,
+        "name": "盖伦",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_garen.png",
+        "sampleCount": 1024
+      }
+    ]
+  },
+  {
+    "equipId": 2022,
+    "name": "蓝霸符",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2222.png",
+    "sampleCount": 15861,
+    "playRate": 1.81,
+    "avgPlacement": 4.03,
+    "top4Rate": 58.61,
+    "topRate": 18.1,
+    "recommendedHeroes": [
+      {
+        "heroId": 4561,
+        "name": "梅尔",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_mel.png",
+        "sampleCount": 3139
+      },
+      {
+        "heroId": 2570,
+        "name": "萨勒芬妮",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_seraphine_change02.png",
+        "sampleCount": 2118
+      },
+      {
+        "heroId": 2563,
+        "name": "烈娜塔·戈拉斯克",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_renata.png",
+        "sampleCount": 1539
+      },
+      {
+        "heroId": 7559,
+        "name": "娑娜",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_sona_heartsteel.png",
+        "sampleCount": 903
+      },
+      {
+        "heroId": 7555,
+        "name": "娑娜",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_sona_kda.png",
+        "sampleCount": 868
+      }
+    ]
+  },
+  {
+    "equipId": 2009,
+    "name": "红霸符",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2009.png",
+    "sampleCount": 15061,
+    "playRate": 1.81,
+    "avgPlacement": 4.38,
+    "top4Rate": 52.15,
+    "topRate": 12.46,
+    "recommendedHeroes": [
+      {
+        "heroId": 4561,
+        "name": "梅尔",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_mel.png",
+        "sampleCount": 3241
+      },
+      {
+        "heroId": 2570,
+        "name": "萨勒芬妮",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_seraphine_change02.png",
+        "sampleCount": 2043
+      },
+      {
+        "heroId": 4558,
+        "name": "凯尔",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_kayle.png",
+        "sampleCount": 1009
+      },
+      {
+        "heroId": 4550,
+        "name": "阿狸",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_ahri.png",
+        "sampleCount": 742
+      },
+      {
+        "heroId": 4568,
+        "name": "永恩",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yone.png",
+        "sampleCount": 734
+      }
+    ]
+  },
+  {
+    "equipId": 2024,
+    "name": "适应性头盔",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/adaptivehelm.png",
+    "sampleCount": 15799,
+    "playRate": 1.76,
+    "avgPlacement": 4.19,
+    "top4Rate": 55.59,
+    "topRate": 16.55,
+    "recommendedHeroes": [
+      {
+        "heroId": 4561,
+        "name": "梅尔",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_mel.png",
+        "sampleCount": 1754
+      },
+      {
+        "heroId": 2570,
+        "name": "萨勒芬妮",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_seraphine_change02.png",
+        "sampleCount": 1367
+      },
+      {
+        "heroId": 4569,
+        "name": "约里克",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yorick.png",
+        "sampleCount": 916
+      },
+      {
+        "heroId": 7559,
+        "name": "娑娜",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_sona_heartsteel.png",
+        "sampleCount": 836
+      },
+      {
+        "heroId": 2563,
+        "name": "烈娜塔·戈拉斯克",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_renata.png",
+        "sampleCount": 796
+      }
+    ]
+  },
+  {
+    "equipId": 2004,
+    "name": "朔极之矛",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2004.png",
+    "sampleCount": 13752,
+    "playRate": 1.56,
+    "avgPlacement": 4.09,
+    "top4Rate": 57.99,
+    "topRate": 14.5,
+    "recommendedHeroes": [
+      {
+        "heroId": 4561,
+        "name": "梅尔",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_mel.png",
+        "sampleCount": 2954
+      },
+      {
+        "heroId": 2570,
+        "name": "萨勒芬妮",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_seraphine_change02.png",
+        "sampleCount": 2357
+      },
+      {
+        "heroId": 2563,
+        "name": "烈娜塔·戈拉斯克",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_renata.png",
+        "sampleCount": 1501
+      },
+      {
+        "heroId": 4566,
+        "name": "霞",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_xayah.png",
+        "sampleCount": 837
+      },
+      {
+        "heroId": 5567,
+        "name": "泽丽",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_zeri.png",
+        "sampleCount": 700
+      }
+    ]
+  },
+  {
+    "equipId": 2017,
+    "name": "大天使之杖",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2017.png",
+    "sampleCount": 17493,
+    "playRate": 1.52,
+    "avgPlacement": 3.91,
+    "top4Rate": 61.6,
+    "topRate": 15.44,
+    "recommendedHeroes": [
+      {
+        "heroId": 2563,
+        "name": "烈娜塔·戈拉斯克",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_renata.png",
+        "sampleCount": 4840
+      },
+      {
+        "heroId": 2561,
+        "name": "内瑟斯",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_nasus.png",
+        "sampleCount": 4553
+      },
+      {
+        "heroId": 2570,
+        "name": "萨勒芬妮",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_seraphine_change02.png",
+        "sampleCount": 2127
+      },
+      {
+        "heroId": 4561,
+        "name": "梅尔",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_mel.png",
+        "sampleCount": 977
+      },
+      {
+        "heroId": 5564,
+        "name": "崔斯特",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_twistedfate.png",
+        "sampleCount": 895
+      }
+    ]
+  },
+  {
+    "equipId": 2039,
+    "name": "正义之手",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2039.png",
+    "sampleCount": 13263,
+    "playRate": 1.44,
+    "avgPlacement": 4.11,
+    "top4Rate": 58.24,
+    "topRate": 14.08,
+    "recommendedHeroes": [
+      {
+        "heroId": 4568,
+        "name": "永恩",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yone.png",
+        "sampleCount": 4057
+      },
+      {
+        "heroId": 4567,
+        "name": "亚索",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yasuo.png",
+        "sampleCount": 3280
+      },
+      {
+        "heroId": 7552,
+        "name": "史密奇",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_smeech.png",
+        "sampleCount": 1599
+      },
+      {
+        "heroId": 4572,
+        "name": "永恩",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yone.png",
+        "sampleCount": 555
+      },
+      {
+        "heroId": 5557,
+        "name": "莫德凯撒",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_mordekaiser.png",
+        "sampleCount": 338
+      }
+    ]
+  },
+  {
+    "equipId": 2045,
+    "name": "锐利之刃",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2045.png",
+    "sampleCount": 13037,
+    "playRate": 1.37,
+    "avgPlacement": 4.05,
+    "top4Rate": 59.09,
+    "topRate": 14.8,
+    "recommendedHeroes": [
+      {
+        "heroId": 2551,
+        "name": "艾希",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_ashe.png",
+        "sampleCount": 2683
+      },
+      {
+        "heroId": 4568,
+        "name": "永恩",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yone.png",
+        "sampleCount": 2180
+      },
+      {
+        "heroId": 4567,
+        "name": "亚索",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yasuo.png",
+        "sampleCount": 1816
+      },
+      {
+        "heroId": 4557,
+        "name": "金克丝",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_jinx.png",
+        "sampleCount": 1704
+      },
+      {
+        "heroId": 7552,
+        "name": "史密奇",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_smeech.png",
+        "sampleCount": 1142
+      }
+    ]
+  },
+  {
+    "equipId": 2029,
+    "name": "日炎斗篷",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2329.png",
+    "sampleCount": 9962,
+    "playRate": 1.2,
+    "avgPlacement": 4.38,
+    "top4Rate": 51.96,
+    "topRate": 12.27,
+    "recommendedHeroes": [
+      {
+        "heroId": 4569,
+        "name": "约里克",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yorick.png",
+        "sampleCount": 1297
+      },
+      {
+        "heroId": 4559,
+        "name": "蕾欧娜",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_leona.png",
+        "sampleCount": 1058
+      },
+      {
+        "heroId": 3557,
+        "name": "加里奥",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_galio.png",
+        "sampleCount": 987
+      },
+      {
+        "heroId": 2564,
+        "name": "雷克顿",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_renekton.png",
+        "sampleCount": 585
+      },
+      {
+        "heroId": 4562,
+        "name": "希瓦娜",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_shyvana.png",
+        "sampleCount": 546
+      }
+    ]
+  },
+  {
+    "equipId": 2016,
+    "name": "班克斯的魔法帽",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2016.png",
+    "sampleCount": 10701,
+    "playRate": 1.17,
+    "avgPlacement": 4,
+    "top4Rate": 59.69,
+    "topRate": 15.6,
+    "recommendedHeroes": [
+      {
+        "heroId": 4558,
+        "name": "凯尔",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_kayle.png",
+        "sampleCount": 2625
+      },
+      {
+        "heroId": 4561,
+        "name": "梅尔",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_mel.png",
+        "sampleCount": 1030
+      },
+      {
+        "heroId": 5564,
+        "name": "崔斯特",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_twistedfate.png",
+        "sampleCount": 1005
+      },
+      {
+        "heroId": 2570,
+        "name": "萨勒芬妮",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_seraphine_change02.png",
+        "sampleCount": 973
+      },
+      {
+        "heroId": 2563,
+        "name": "烈娜塔·戈拉斯克",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_renata.png",
+        "sampleCount": 786
+      }
+    ]
+  },
+  {
+    "equipId": 2005,
+    "name": "夜之锋刃",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2005.png",
+    "sampleCount": 9787,
+    "playRate": 1.14,
+    "avgPlacement": 3.81,
+    "top4Rate": 62.96,
+    "topRate": 19.38,
+    "recommendedHeroes": [
+      {
+        "heroId": 7552,
+        "name": "史密奇",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_smeech.png",
+        "sampleCount": 2394
+      },
+      {
+        "heroId": 5557,
+        "name": "莫德凯撒",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_mordekaiser.png",
+        "sampleCount": 2085
+      },
+      {
+        "heroId": 4567,
+        "name": "亚索",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yasuo.png",
+        "sampleCount": 1432
+      },
+      {
+        "heroId": 4568,
+        "name": "永恩",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yone.png",
+        "sampleCount": 1087
+      },
+      {
+        "heroId": 7560,
+        "name": "洛",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_rakan.png",
+        "sampleCount": 379
+      }
+    ]
+  },
+  {
+    "equipId": 2042,
+    "name": "强袭者的链枷",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/strikersflail.png",
+    "sampleCount": 8178,
+    "playRate": 0.96,
+    "avgPlacement": 4.08,
+    "top4Rate": 58.34,
+    "topRate": 14.5,
+    "recommendedHeroes": [
+      {
+        "heroId": 4558,
+        "name": "凯尔",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_kayle.png",
+        "sampleCount": 1804
+      },
+      {
+        "heroId": 4568,
+        "name": "永恩",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yone.png",
+        "sampleCount": 851
+      },
+      {
+        "heroId": 4557,
+        "name": "金克丝",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_jinx.png",
+        "sampleCount": 560
+      },
+      {
+        "heroId": 4567,
+        "name": "亚索",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yasuo.png",
+        "sampleCount": 524
+      },
+      {
+        "heroId": 5564,
+        "name": "崔斯特",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_twistedfate.png",
+        "sampleCount": 434
+      }
+    ]
+  },
+  {
+    "equipId": 2003,
+    "name": "海克斯科技枪刃",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2003.png",
+    "sampleCount": 7752,
+    "playRate": 0.9,
+    "avgPlacement": 3.89,
+    "top4Rate": 62.64,
+    "topRate": 15.97,
+    "recommendedHeroes": [
+      {
+        "heroId": 2563,
+        "name": "烈娜塔·戈拉斯克",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_renata.png",
+        "sampleCount": 1906
+      },
+      {
+        "heroId": 4558,
+        "name": "凯尔",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_kayle.png",
+        "sampleCount": 669
+      },
+      {
+        "heroId": 5564,
+        "name": "崔斯特",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_twistedfate.png",
+        "sampleCount": 660
+      },
+      {
+        "heroId": 2570,
+        "name": "萨勒芬妮",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_seraphine_change02.png",
+        "sampleCount": 643
+      },
+      {
+        "heroId": 4561,
+        "name": "梅尔",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_mel.png",
+        "sampleCount": 445
+      }
+    ]
+  },
+  {
+    "equipId": 2040,
+    "name": "坚定之心",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/nightharvester.png",
+    "sampleCount": 7742,
+    "playRate": 0.89,
+    "avgPlacement": 4.08,
+    "top4Rate": 58.29,
+    "topRate": 14.56,
+    "recommendedHeroes": [
+      {
+        "heroId": 4569,
+        "name": "约里克",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yorick.png",
+        "sampleCount": 1202
+      },
+      {
+        "heroId": 4559,
+        "name": "蕾欧娜",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_leona.png",
+        "sampleCount": 800
+      },
+      {
+        "heroId": 1556,
+        "name": "莉莉娅",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_lillia.png",
+        "sampleCount": 666
+      },
+      {
+        "heroId": 4554,
+        "name": "盖伦",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_garen.png",
+        "sampleCount": 567
+      },
+      {
+        "heroId": 4562,
+        "name": "希瓦娜",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_shyvana.png",
+        "sampleCount": 527
+      }
+    ]
+  },
+  {
+    "equipId": 2019,
+    "name": "离子火花",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2019.png",
+    "sampleCount": 7027,
+    "playRate": 0.84,
+    "avgPlacement": 3.87,
+    "top4Rate": 61.26,
+    "topRate": 18.77,
+    "recommendedHeroes": [
+      {
+        "heroId": 4569,
+        "name": "约里克",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yorick.png",
+        "sampleCount": 1052
+      },
+      {
+        "heroId": 3557,
+        "name": "加里奥",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_galio.png",
+        "sampleCount": 692
+      },
+      {
+        "heroId": 4559,
+        "name": "蕾欧娜",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_leona.png",
+        "sampleCount": 648
+      },
+      {
+        "heroId": 1556,
+        "name": "莉莉娅",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_lillia.png",
+        "sampleCount": 491
+      },
+      {
+        "heroId": 3563,
+        "name": "斯维因",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_swain.png",
+        "sampleCount": 395
+      }
+    ]
+  },
+  {
+    "equipId": 2013,
+    "name": "海妖之怒",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/krakensfury.png",
+    "sampleCount": 6811,
+    "playRate": 0.8,
+    "avgPlacement": 4.24,
+    "top4Rate": 55.32,
+    "topRate": 13.86,
+    "recommendedHeroes": [
+      {
+        "heroId": 2551,
+        "name": "艾希",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_ashe.png",
+        "sampleCount": 2036
+      },
+      {
+        "heroId": 5552,
+        "name": "厄斐琉斯",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_aphelios.png",
+        "sampleCount": 1536
+      },
+      {
+        "heroId": 4557,
+        "name": "金克丝",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_jinx.png",
+        "sampleCount": 1346
+      },
+      {
+        "heroId": 4564,
+        "name": "薇恩",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_vayne.png",
+        "sampleCount": 422
+      },
+      {
+        "heroId": 7552,
+        "name": "史密奇",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_smeech.png",
+        "sampleCount": 302
+      }
+    ]
+  },
+  {
+    "equipId": 2041,
+    "name": "水银",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2041.png",
+    "sampleCount": 5864,
+    "playRate": 0.69,
+    "avgPlacement": 4.14,
+    "top4Rate": 56.12,
+    "topRate": 14.94,
+    "recommendedHeroes": [
+      {
+        "heroId": 5557,
+        "name": "莫德凯撒",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_mordekaiser.png",
+        "sampleCount": 1690
+      },
+      {
+        "heroId": 7552,
+        "name": "史密奇",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_smeech.png",
+        "sampleCount": 687
+      },
+      {
+        "heroId": 4567,
+        "name": "亚索",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yasuo.png",
+        "sampleCount": 516
+      },
+      {
+        "heroId": 4568,
+        "name": "永恩",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yone.png",
+        "sampleCount": 416
+      },
+      {
+        "heroId": 5564,
+        "name": "崔斯特",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_twistedfate.png",
+        "sampleCount": 368
+      }
+    ]
+  },
+  {
+    "equipId": 2031,
+    "name": "巨龙之爪",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2031.png",
+    "sampleCount": 5440,
+    "playRate": 0.65,
+    "avgPlacement": 3.98,
+    "top4Rate": 60.02,
+    "topRate": 15.07,
+    "recommendedHeroes": [
+      {
+        "heroId": 4569,
+        "name": "约里克",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yorick.png",
+        "sampleCount": 889
+      },
+      {
+        "heroId": 4559,
+        "name": "蕾欧娜",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_leona.png",
+        "sampleCount": 660
+      },
+      {
+        "heroId": 4554,
+        "name": "盖伦",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_garen.png",
+        "sampleCount": 470
+      },
+      {
+        "heroId": 3557,
+        "name": "加里奥",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_galio.png",
+        "sampleCount": 372
+      },
+      {
+        "heroId": 4562,
+        "name": "希瓦娜",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_shyvana.png",
+        "sampleCount": 363
+      }
+    ]
+  },
+  {
+    "equipId": 2027,
+    "name": "棘刺背心",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2054.png",
+    "sampleCount": 4622,
+    "playRate": 0.55,
+    "avgPlacement": 3.81,
+    "top4Rate": 63.65,
+    "topRate": 17.16,
+    "recommendedHeroes": [
+      {
+        "heroId": 4569,
+        "name": "约里克",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yorick.png",
+        "sampleCount": 804
+      },
+      {
+        "heroId": 4559,
+        "name": "蕾欧娜",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_leona.png",
+        "sampleCount": 486
+      },
+      {
+        "heroId": 4562,
+        "name": "希瓦娜",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_shyvana.png",
+        "sampleCount": 373
+      },
+      {
+        "heroId": 4554,
+        "name": "盖伦",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_garen.png",
+        "sampleCount": 350
+      },
+      {
+        "heroId": 3557,
+        "name": "加里奥",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_galio.png",
+        "sampleCount": 297
+      }
+    ]
+  },
+  {
+    "equipId": 1007,
+    "name": "巨人腰带",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/1007.png",
+    "sampleCount": 4419,
+    "playRate": 0.54,
+    "avgPlacement": 4.51,
+    "top4Rate": 49.24,
+    "topRate": 11.95,
+    "recommendedHeroes": [
+      {
+        "heroId": 4559,
+        "name": "蕾欧娜",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_leona.png",
+        "sampleCount": 538
+      },
+      {
+        "heroId": 3557,
+        "name": "加里奥",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_galio.png",
+        "sampleCount": 529
+      },
+      {
+        "heroId": 3558,
+        "name": "奎桑提",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_ksante.png",
+        "sampleCount": 453
+      },
+      {
+        "heroId": 3563,
+        "name": "斯维因",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_swain.png",
+        "sampleCount": 321
+      },
+      {
+        "heroId": 1554,
+        "name": "凯南",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_kennen.png",
+        "sampleCount": 246
+      }
+    ]
+  },
+  {
+    "equipId": 6065,
+    "name": "投机者之刃",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/5008.png",
+    "sampleCount": 3989,
+    "playRate": 0.48,
+    "avgPlacement": 4.04,
+    "top4Rate": 58.16,
+    "topRate": 19.45,
+    "recommendedHeroes": [
+      {
+        "heroId": 4558,
+        "name": "凯尔",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_kayle.png",
+        "sampleCount": 1428
+      },
+      {
+        "heroId": 5564,
+        "name": "崔斯特",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_twistedfate.png",
+        "sampleCount": 544
+      },
+      {
+        "heroId": 2551,
+        "name": "艾希",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_ashe.png",
+        "sampleCount": 497
+      },
+      {
+        "heroId": 5552,
+        "name": "厄斐琉斯",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_aphelios.png",
+        "sampleCount": 328
+      },
+      {
+        "heroId": 4557,
+        "name": "金克丝",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_jinx.png",
+        "sampleCount": 214
+      }
+    ]
+  },
+  {
+    "equipId": 2014,
+    "name": "纳什之牙",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/nashorstooth.png",
+    "sampleCount": 4020,
+    "playRate": 0.47,
+    "avgPlacement": 3.92,
+    "top4Rate": 61.19,
+    "topRate": 16.39,
+    "recommendedHeroes": [
+      {
+        "heroId": 4561,
+        "name": "梅尔",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_mel.png",
+        "sampleCount": 538
+      },
+      {
+        "heroId": 2570,
+        "name": "萨勒芬妮",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_seraphine_change02.png",
+        "sampleCount": 502
+      },
+      {
+        "heroId": 2563,
+        "name": "烈娜塔·戈拉斯克",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_renata.png",
+        "sampleCount": 412
+      },
+      {
+        "heroId": 5564,
+        "name": "崔斯特",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_twistedfate.png",
+        "sampleCount": 360
+      },
+      {
+        "heroId": 7554,
+        "name": "提莫",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_teemo.png",
+        "sampleCount": 261
+      }
+    ]
+  },
+  {
+    "equipId": 41913,
+    "name": "护卫纹章",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/41913.png",
+    "sampleCount": 3475,
+    "playRate": 0.4,
+    "avgPlacement": 3.72,
+    "top4Rate": 64.86,
+    "topRate": 20.06,
+    "recommendedHeroes": [
+      {
+        "heroId": 2563,
+        "name": "烈娜塔·戈拉斯克",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_renata.png",
+        "sampleCount": 760
+      },
+      {
+        "heroId": 2570,
+        "name": "萨勒芬妮",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_seraphine_change02.png",
+        "sampleCount": 726
+      },
+      {
+        "heroId": 4554,
+        "name": "盖伦",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_garen.png",
+        "sampleCount": 316
+      },
+      {
+        "heroId": 3557,
+        "name": "加里奥",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_galio.png",
+        "sampleCount": 210
+      },
+      {
+        "heroId": 2569,
+        "name": "萨勒芬妮",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_seraphine_change01.png",
+        "sampleCount": 127
+      }
+    ]
+  },
+  {
+    "equipId": 1004,
+    "name": "女神之泪",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/1004.png",
+    "sampleCount": 3148,
+    "playRate": 0.38,
+    "avgPlacement": 4.69,
+    "top4Rate": 46.66,
+    "topRate": 9.88,
+    "recommendedHeroes": [
+      {
+        "heroId": 4561,
+        "name": "梅尔",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_mel.png",
+        "sampleCount": 373
+      },
+      {
+        "heroId": 5564,
+        "name": "崔斯特",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_twistedfate.png",
+        "sampleCount": 240
+      },
+      {
+        "heroId": 2570,
+        "name": "萨勒芬妮",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_seraphine_change02.png",
+        "sampleCount": 219
+      },
+      {
+        "heroId": 3554,
+        "name": "巴德",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_bard.png",
+        "sampleCount": 177
+      },
+      {
+        "heroId": 4550,
+        "name": "阿狸",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_ahri.png",
+        "sampleCount": 166
+      }
+    ]
+  },
+  {
+    "equipId": 41921,
+    "name": "舞者纹章",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/41921.png",
+    "sampleCount": 3095,
+    "playRate": 0.37,
+    "avgPlacement": 3.61,
+    "top4Rate": 65.95,
+    "topRate": 24.49,
+    "recommendedHeroes": [
+      {
+        "heroId": 5564,
+        "name": "崔斯特",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_twistedfate.png",
+        "sampleCount": 468
+      },
+      {
+        "heroId": 4560,
+        "name": "洛克",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_locke.png",
+        "sampleCount": 258
+      },
+      {
+        "heroId": 4561,
+        "name": "梅尔",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_mel.png",
+        "sampleCount": 221
+      },
+      {
+        "heroId": 5557,
+        "name": "莫德凯撒",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_mordekaiser.png",
+        "sampleCount": 192
+      },
+      {
+        "heroId": 7560,
+        "name": "洛",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_rakan.png",
+        "sampleCount": 189
+      }
+    ]
+  },
+  {
+    "equipId": 41909,
+    "name": "五杀乐队纹章",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/41909.png",
+    "sampleCount": 3162,
+    "playRate": 0.35,
+    "avgPlacement": 4.22,
+    "top4Rate": 54.14,
+    "topRate": 18.18,
+    "recommendedHeroes": [
+      {
+        "heroId": 4561,
+        "name": "梅尔",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_mel.png",
+        "sampleCount": 1000
+      },
+      {
+        "heroId": 5564,
+        "name": "崔斯特",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_twistedfate.png",
+        "sampleCount": 789
+      },
+      {
+        "heroId": 5558,
+        "name": "奈德丽",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_nidalee.png",
+        "sampleCount": 302
+      },
+      {
+        "heroId": 4554,
+        "name": "盖伦",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_garen.png",
+        "sampleCount": 142
+      },
+      {
+        "heroId": 7552,
+        "name": "史密奇",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_smeech.png",
+        "sampleCount": 135
+      }
+    ]
+  },
+  {
+    "equipId": 1006,
+    "name": "负极斗篷",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/1006.png",
+    "sampleCount": 2888,
+    "playRate": 0.35,
+    "avgPlacement": 4.53,
+    "top4Rate": 49.9,
+    "topRate": 10.66,
+    "recommendedHeroes": [
+      {
+        "heroId": 3557,
+        "name": "加里奥",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_galio.png",
+        "sampleCount": 363
+      },
+      {
+        "heroId": 3558,
+        "name": "奎桑提",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_ksante.png",
+        "sampleCount": 351
+      },
+      {
+        "heroId": 4559,
+        "name": "蕾欧娜",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_leona.png",
+        "sampleCount": 338
+      },
+      {
+        "heroId": 3563,
+        "name": "斯维因",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_swain.png",
+        "sampleCount": 206
+      },
+      {
+        "heroId": 4569,
+        "name": "约里克",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yorick.png",
+        "sampleCount": 152
+      }
+    ]
+  },
+  {
+    "equipId": 1005,
+    "name": "锁子甲",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/1005.png",
+    "sampleCount": 2877,
+    "playRate": 0.35,
+    "avgPlacement": 4.51,
+    "top4Rate": 49.98,
+    "topRate": 12.17,
+    "recommendedHeroes": [
+      {
+        "heroId": 3557,
+        "name": "加里奥",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_galio.png",
+        "sampleCount": 381
+      },
+      {
+        "heroId": 4559,
+        "name": "蕾欧娜",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_leona.png",
+        "sampleCount": 344
+      },
+      {
+        "heroId": 3558,
+        "name": "奎桑提",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_ksante.png",
+        "sampleCount": 301
+      },
+      {
+        "heroId": 3563,
+        "name": "斯维因",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_swain.png",
+        "sampleCount": 222
+      },
+      {
+        "heroId": 3552,
+        "name": "布隆",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_braum.png",
+        "sampleCount": 170
+      }
+    ]
+  },
+  {
+    "equipId": 1002,
+    "name": "反曲之弓",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/1002.png",
+    "sampleCount": 2789,
+    "playRate": 0.34,
+    "avgPlacement": 4.78,
+    "top4Rate": 45.5,
+    "topRate": 9.36,
+    "recommendedHeroes": [
+      {
+        "heroId": 5564,
+        "name": "崔斯特",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_twistedfate.png",
+        "sampleCount": 390
+      },
+      {
+        "heroId": 3554,
+        "name": "巴德",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_bard.png",
+        "sampleCount": 276
+      },
+      {
+        "heroId": 4561,
+        "name": "梅尔",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_mel.png",
+        "sampleCount": 221
+      },
+      {
+        "heroId": 4550,
+        "name": "阿狸",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_ahri.png",
+        "sampleCount": 140
+      },
+      {
+        "heroId": 2570,
+        "name": "萨勒芬妮",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_seraphine_change02.png",
+        "sampleCount": 122
+      }
+    ]
+  },
+  {
+    "equipId": 1003,
+    "name": "无用大棒",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/1003.png",
+    "sampleCount": 2763,
+    "playRate": 0.33,
+    "avgPlacement": 4.76,
+    "top4Rate": 45.06,
+    "topRate": 10.39,
+    "recommendedHeroes": [
+      {
+        "heroId": 5564,
+        "name": "崔斯特",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_twistedfate.png",
+        "sampleCount": 336
+      },
+      {
+        "heroId": 4561,
+        "name": "梅尔",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_mel.png",
+        "sampleCount": 286
+      },
+      {
+        "heroId": 4550,
+        "name": "阿狸",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_ahri.png",
+        "sampleCount": 187
+      },
+      {
+        "heroId": 2570,
+        "name": "萨勒芬妮",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_seraphine_change02.png",
+        "sampleCount": 177
+      },
+      {
+        "heroId": 3554,
+        "name": "巴德",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_bard.png",
+        "sampleCount": 166
+      }
+    ]
+  },
+  {
+    "equipId": 41903,
+    "name": "心之钢纹章",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/41903.png",
+    "sampleCount": 2550,
+    "playRate": 0.3,
+    "avgPlacement": 3.82,
+    "top4Rate": 62.86,
+    "topRate": 20.98,
+    "recommendedHeroes": [
+      {
+        "heroId": 4559,
+        "name": "蕾欧娜",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_leona.png",
+        "sampleCount": 295
+      },
+      {
+        "heroId": 7552,
+        "name": "史密奇",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_smeech.png",
+        "sampleCount": 235
+      },
+      {
+        "heroId": 3557,
+        "name": "加里奥",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_galio.png",
+        "sampleCount": 189
+      },
+      {
+        "heroId": 5564,
+        "name": "崔斯特",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_twistedfate.png",
+        "sampleCount": 182
+      },
+      {
+        "heroId": 4554,
+        "name": "盖伦",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_garen.png",
+        "sampleCount": 154
+      }
+    ]
+  },
+  {
+    "equipId": 41906,
+    "name": "离子火花纹章",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/41906.png",
+    "sampleCount": 2276,
+    "playRate": 0.26,
+    "avgPlacement": 3.88,
+    "top4Rate": 61.03,
+    "topRate": 17.75,
+    "recommendedHeroes": [
+      {
+        "heroId": 4566,
+        "name": "霞",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_xayah.png",
+        "sampleCount": 439
+      },
+      {
+        "heroId": 5559,
+        "name": "努努和威朗普",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_nunu.png",
+        "sampleCount": 175
+      },
+      {
+        "heroId": 5556,
+        "name": "厄运小姐",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_missfortune.png",
+        "sampleCount": 164
+      },
+      {
+        "heroId": 7552,
+        "name": "史密奇",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_smeech.png",
+        "sampleCount": 160
+      },
+      {
+        "heroId": 4565,
+        "name": "孙悟空",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_wukong.png",
+        "sampleCount": 157
+      }
+    ]
+  },
+  {
+    "equipId": 41922,
+    "name": "迅击鼓手纹章",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/41922.png",
+    "sampleCount": 2220,
+    "playRate": 0.26,
+    "avgPlacement": 3.78,
+    "top4Rate": 62.93,
+    "topRate": 21.31,
+    "recommendedHeroes": [
+      {
+        "heroId": 7552,
+        "name": "史密奇",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_smeech.png",
+        "sampleCount": 462
+      },
+      {
+        "heroId": 4561,
+        "name": "梅尔",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_mel.png",
+        "sampleCount": 410
+      },
+      {
+        "heroId": 5564,
+        "name": "崔斯特",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_twistedfate.png",
+        "sampleCount": 374
+      },
+      {
+        "heroId": 2570,
+        "name": "萨勒芬妮",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_seraphine_change02.png",
+        "sampleCount": 122
+      },
+      {
+        "heroId": 2564,
+        "name": "雷克顿",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_renekton.png",
+        "sampleCount": 103
+      }
+    ]
+  },
+  {
+    "equipId": 1001,
+    "name": "暴风之剑",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/1001.png",
+    "sampleCount": 1934,
+    "playRate": 0.23,
+    "avgPlacement": 4.65,
+    "top4Rate": 48.04,
+    "topRate": 10.08,
+    "recommendedHeroes": [
+      {
+        "heroId": 3566,
+        "name": "佛耶戈",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_viego.png",
+        "sampleCount": 151
+      },
+      {
+        "heroId": 7552,
+        "name": "史密奇",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_smeech.png",
+        "sampleCount": 117
+      },
+      {
+        "heroId": 4560,
+        "name": "洛克",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_locke.png",
+        "sampleCount": 99
+      },
+      {
+        "heroId": 4567,
+        "name": "亚索",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yasuo.png",
+        "sampleCount": 96
+      },
+      {
+        "heroId": 5564,
+        "name": "崔斯特",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_twistedfate.png",
+        "sampleCount": 96
+      }
+    ]
+  },
+  {
+    "equipId": 41914,
+    "name": "编舞师纹章",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/41914.png",
+    "sampleCount": 1836,
+    "playRate": 0.22,
+    "avgPlacement": 3.62,
+    "top4Rate": 65.52,
+    "topRate": 25,
+    "recommendedHeroes": [
+      {
+        "heroId": 7552,
+        "name": "史密奇",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_smeech.png",
+        "sampleCount": 274
+      },
+      {
+        "heroId": 4561,
+        "name": "梅尔",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_mel.png",
+        "sampleCount": 128
+      },
+      {
+        "heroId": 3557,
+        "name": "加里奥",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_galio.png",
+        "sampleCount": 126
+      },
+      {
+        "heroId": 4568,
+        "name": "永恩",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yone.png",
+        "sampleCount": 111
+      },
+      {
+        "heroId": 4567,
+        "name": "亚索",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yasuo.png",
+        "sampleCount": 95
+      }
+    ]
+  },
+  {
+    "equipId": 1009,
+    "name": "拳套",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/1009.png",
+    "sampleCount": 1798,
+    "playRate": 0.22,
+    "avgPlacement": 4.83,
+    "top4Rate": 45.38,
+    "topRate": 9.79,
+    "recommendedHeroes": [
+      {
+        "heroId": 5564,
+        "name": "崔斯特",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_twistedfate.png",
+        "sampleCount": 135
+      },
+      {
+        "heroId": 4560,
+        "name": "洛克",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_locke.png",
+        "sampleCount": 111
+      },
+      {
+        "heroId": 4561,
+        "name": "梅尔",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_mel.png",
+        "sampleCount": 103
+      },
+      {
+        "heroId": 3554,
+        "name": "巴德",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_bard.png",
+        "sampleCount": 96
+      },
+      {
+        "heroId": 3566,
+        "name": "佛耶戈",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_viego.png",
+        "sampleCount": 72
+      }
+    ]
+  },
+  {
+    "equipId": 41905,
+    "name": "大触打击乐纹章",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/41905.png",
+    "sampleCount": 1823,
+    "playRate": 0.21,
+    "avgPlacement": 3.73,
+    "top4Rate": 64.23,
+    "topRate": 20.74,
+    "recommendedHeroes": [
+      {
+        "heroId": 2564,
+        "name": "雷克顿",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_renekton.png",
+        "sampleCount": 300
+      },
+      {
+        "heroId": 7552,
+        "name": "史密奇",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_smeech.png",
+        "sampleCount": 210
+      },
+      {
+        "heroId": 3557,
+        "name": "加里奥",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_galio.png",
+        "sampleCount": 169
+      },
+      {
+        "heroId": 4569,
+        "name": "约里克",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yorick.png",
+        "sampleCount": 68
+      },
+      {
+        "heroId": 4560,
+        "name": "洛克",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_locke.png",
+        "sampleCount": 67
+      }
+    ]
+  },
+  {
+    "equipId": 41908,
+    "name": "K/DA纹章",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/41908.png",
+    "sampleCount": 1655,
+    "playRate": 0.2,
+    "avgPlacement": 3.64,
+    "top4Rate": 65.8,
+    "topRate": 22.54,
+    "recommendedHeroes": [
+      {
+        "heroId": 4561,
+        "name": "梅尔",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_mel.png",
+        "sampleCount": 141
+      },
+      {
+        "heroId": 2570,
+        "name": "萨勒芬妮",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_seraphine_change02.png",
+        "sampleCount": 125
+      },
+      {
+        "heroId": 7552,
+        "name": "史密奇",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_smeech.png",
+        "sampleCount": 104
+      },
+      {
+        "heroId": 4560,
+        "name": "洛克",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_locke.png",
+        "sampleCount": 90
+      },
+      {
+        "heroId": 3557,
+        "name": "加里奥",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_galio.png",
+        "sampleCount": 89
+      }
+    ]
+  },
+  {
+    "equipId": 41916,
+    "name": "主唱纹章",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/41916.png",
+    "sampleCount": 1532,
+    "playRate": 0.18,
+    "avgPlacement": 3.9,
+    "top4Rate": 60.97,
+    "topRate": 20.82,
+    "recommendedHeroes": [
+      {
+        "heroId": 1560,
+        "name": "塔里克",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_taric.png",
+        "sampleCount": 234
+      },
+      {
+        "heroId": 3552,
+        "name": "布隆",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_braum.png",
+        "sampleCount": 168
+      },
+      {
+        "heroId": 4569,
+        "name": "约里克",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yorick.png",
+        "sampleCount": 120
+      },
+      {
+        "heroId": 4554,
+        "name": "盖伦",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_garen.png",
+        "sampleCount": 115
+      },
+      {
+        "heroId": 5569,
+        "name": "蒙多医生",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_drmundo.png",
+        "sampleCount": 87
+      }
+    ]
+  },
+  {
+    "equipId": 41918,
+    "name": "主宰纹章",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/41918.png",
+    "sampleCount": 1527,
+    "playRate": 0.18,
+    "avgPlacement": 3.62,
+    "top4Rate": 65.68,
+    "topRate": 26.06,
+    "recommendedHeroes": [
+      {
+        "heroId": 7552,
+        "name": "史密奇",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_smeech.png",
+        "sampleCount": 344
+      },
+      {
+        "heroId": 4554,
+        "name": "盖伦",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_garen.png",
+        "sampleCount": 120
+      },
+      {
+        "heroId": 5557,
+        "name": "莫德凯撒",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_mordekaiser.png",
+        "sampleCount": 117
+      },
+      {
+        "heroId": 3557,
+        "name": "加里奥",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_galio.png",
+        "sampleCount": 91
+      },
+      {
+        "heroId": 2564,
+        "name": "雷克顿",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_renekton.png",
+        "sampleCount": 78
+      }
+    ]
+  },
+  {
+    "equipId": 6057,
+    "name": "三相之力",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/3607.png",
+    "sampleCount": 1483,
+    "playRate": 0.18,
+    "avgPlacement": 4.39,
+    "top4Rate": 52.46,
+    "topRate": 10.52,
+    "recommendedHeroes": [
+      {
+        "heroId": 4567,
+        "name": "亚索",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yasuo.png",
+        "sampleCount": 521
+      },
+      {
+        "heroId": 4568,
+        "name": "永恩",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yone.png",
+        "sampleCount": 501
+      },
+      {
+        "heroId": 7552,
+        "name": "史密奇",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_smeech.png",
+        "sampleCount": 72
+      },
+      {
+        "heroId": 4572,
+        "name": "永恩",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yone.png",
+        "sampleCount": 45
+      },
+      {
+        "heroId": 2561,
+        "name": "内瑟斯",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_nasus.png",
+        "sampleCount": 41
+      }
+    ]
+  },
+  {
+    "equipId": 41907,
+    "name": "爵士乐纹章",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/41907.png",
+    "sampleCount": 1432,
+    "playRate": 0.17,
+    "avgPlacement": 4.08,
+    "top4Rate": 57.26,
+    "topRate": 19.41,
+    "recommendedHeroes": [
+      {
+        "heroId": 4561,
+        "name": "梅尔",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_mel.png",
+        "sampleCount": 189
+      },
+      {
+        "heroId": 4560,
+        "name": "洛克",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_locke.png",
+        "sampleCount": 132
+      },
+      {
+        "heroId": 3563,
+        "name": "斯维因",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_swain.png",
+        "sampleCount": 110
+      },
+      {
+        "heroId": 4558,
+        "name": "凯尔",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_kayle.png",
+        "sampleCount": 80
+      },
+      {
+        "heroId": 3552,
+        "name": "布隆",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_braum.png",
+        "sampleCount": 63
+      }
+    ]
+  },
+  {
+    "equipId": 41910,
+    "name": "摇滚恶魔纹章",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/41910.png",
+    "sampleCount": 1430,
+    "playRate": 0.17,
+    "avgPlacement": 3.8,
+    "top4Rate": 61.61,
+    "topRate": 22.38,
+    "recommendedHeroes": [
+      {
+        "heroId": 7552,
+        "name": "史密奇",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_smeech.png",
+        "sampleCount": 227
+      },
+      {
+        "heroId": 4561,
+        "name": "梅尔",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_mel.png",
+        "sampleCount": 172
+      },
+      {
+        "heroId": 3557,
+        "name": "加里奥",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_galio.png",
+        "sampleCount": 164
+      },
+      {
+        "heroId": 5564,
+        "name": "崔斯特",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_twistedfate.png",
+        "sampleCount": 88
+      },
+      {
+        "heroId": 3554,
+        "name": "巴德",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_bard.png",
+        "sampleCount": 79
+      }
+    ]
+  },
+  {
+    "equipId": 41919,
+    "name": "经纪人纹章",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/41919.png",
+    "sampleCount": 1424,
+    "playRate": 0.17,
+    "avgPlacement": 3.32,
+    "top4Rate": 71.7,
+    "topRate": 28.58,
+    "recommendedHeroes": [
+      {
+        "heroId": 3557,
+        "name": "加里奥",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_galio.png",
+        "sampleCount": 146
+      },
+      {
+        "heroId": 4561,
+        "name": "梅尔",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_mel.png",
+        "sampleCount": 143
+      },
+      {
+        "heroId": 5564,
+        "name": "崔斯特",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_twistedfate.png",
+        "sampleCount": 126
+      },
+      {
+        "heroId": 5559,
+        "name": "努努和威朗普",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_nunu.png",
+        "sampleCount": 92
+      },
+      {
+        "heroId": 3558,
+        "name": "奎桑提",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_ksante.png",
+        "sampleCount": 73
+      }
+    ]
+  },
+  {
+    "equipId": 6052,
+    "name": "大亨之铠",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/5004.png",
+    "sampleCount": 1404,
+    "playRate": 0.17,
+    "avgPlacement": 4.2,
+    "top4Rate": 54.49,
+    "topRate": 17.74,
+    "recommendedHeroes": [
+      {
+        "heroId": 4569,
+        "name": "约里克",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yorick.png",
+        "sampleCount": 316
+      },
+      {
+        "heroId": 4554,
+        "name": "盖伦",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_garen.png",
+        "sampleCount": 239
+      },
+      {
+        "heroId": 2555,
+        "name": "俄洛伊",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_illaoi.png",
+        "sampleCount": 160
+      },
+      {
+        "heroId": 4562,
+        "name": "希瓦娜",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_shyvana.png",
+        "sampleCount": 124
+      },
+      {
+        "heroId": 3557,
+        "name": "加里奥",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_galio.png",
+        "sampleCount": 77
+      }
+    ]
+  },
+  {
+    "equipId": 2036,
+    "name": "金铲铲冠冕",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2036.png",
+    "sampleCount": 1377,
+    "playRate": 0.16,
+    "avgPlacement": 4.13,
+    "top4Rate": 57.44,
+    "topRate": 17.28,
+    "recommendedHeroes": [
+      {
+        "heroId": 3554,
+        "name": "巴德",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_bard.png",
+        "sampleCount": 210
+      },
+      {
+        "heroId": 3558,
+        "name": "奎桑提",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_ksante.png",
+        "sampleCount": 91
+      },
+      {
+        "heroId": 4550,
+        "name": "阿狸",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_ahri.png",
+        "sampleCount": 72
+      },
+      {
+        "heroId": 2556,
+        "name": "贾克斯",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_jax.png",
+        "sampleCount": 70
+      },
+      {
+        "heroId": 3550,
+        "name": "拉露恩",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_alune.png",
+        "sampleCount": 58
+      }
+    ]
+  },
+  {
+    "equipId": 41917,
+    "name": "音乐制作人纹章",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/41917.png",
+    "sampleCount": 1336,
+    "playRate": 0.16,
+    "avgPlacement": 3.56,
+    "top4Rate": 67.44,
+    "topRate": 23.95,
+    "recommendedHeroes": [
+      {
+        "heroId": 7552,
+        "name": "史密奇",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_smeech.png",
+        "sampleCount": 421
+      },
+      {
+        "heroId": 4568,
+        "name": "永恩",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yone.png",
+        "sampleCount": 77
+      },
+      {
+        "heroId": 4560,
+        "name": "洛克",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_locke.png",
+        "sampleCount": 58
+      },
+      {
+        "heroId": 4556,
+        "name": "烬",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_jhin.png",
+        "sampleCount": 52
+      },
+      {
+        "heroId": 3566,
+        "name": "佛耶戈",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_viego.png",
+        "sampleCount": 50
+      }
+    ]
+  },
+  {
+    "equipId": 41901,
+    "name": "海之歌纹章",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/41901.png",
+    "sampleCount": 1329,
+    "playRate": 0.16,
+    "avgPlacement": 3.76,
+    "top4Rate": 63.96,
+    "topRate": 19.04,
+    "recommendedHeroes": [
+      {
+        "heroId": 4561,
+        "name": "梅尔",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_mel.png",
+        "sampleCount": 141
+      },
+      {
+        "heroId": 2570,
+        "name": "萨勒芬妮",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_seraphine_change02.png",
+        "sampleCount": 135
+      },
+      {
+        "heroId": 3557,
+        "name": "加里奥",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_galio.png",
+        "sampleCount": 125
+      },
+      {
+        "heroId": 3552,
+        "name": "布隆",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_braum.png",
+        "sampleCount": 95
+      },
+      {
+        "heroId": 2555,
+        "name": "俄洛伊",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_illaoi.png",
+        "sampleCount": 62
+      }
+    ]
+  },
+  {
+    "equipId": 41902,
+    "name": "古典乐纹章",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/41902.png",
+    "sampleCount": 1288,
+    "playRate": 0.15,
+    "avgPlacement": 3.72,
+    "top4Rate": 64.05,
+    "topRate": 21.82,
+    "recommendedHeroes": [
+      {
+        "heroId": 4561,
+        "name": "梅尔",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_mel.png",
+        "sampleCount": 178
+      },
+      {
+        "heroId": 7552,
+        "name": "史密奇",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_smeech.png",
+        "sampleCount": 135
+      },
+      {
+        "heroId": 3557,
+        "name": "加里奥",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_galio.png",
+        "sampleCount": 114
+      },
+      {
+        "heroId": 2570,
+        "name": "萨勒芬妮",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_seraphine_change02.png",
+        "sampleCount": 95
+      },
+      {
+        "heroId": 4560,
+        "name": "洛克",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_locke.png",
+        "sampleCount": 76
+      }
+    ]
+  },
+  {
+    "equipId": 6059,
+    "name": "金币收集者",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/3603.png",
+    "sampleCount": 1218,
+    "playRate": 0.15,
+    "avgPlacement": 4.18,
+    "top4Rate": 55.75,
+    "topRate": 15.02,
+    "recommendedHeroes": [
+      {
+        "heroId": 4568,
+        "name": "永恩",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yone.png",
+        "sampleCount": 416
+      },
+      {
+        "heroId": 4567,
+        "name": "亚索",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yasuo.png",
+        "sampleCount": 223
+      },
+      {
+        "heroId": 4557,
+        "name": "金克丝",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_jinx.png",
+        "sampleCount": 153
+      },
+      {
+        "heroId": 2551,
+        "name": "艾希",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_ashe.png",
+        "sampleCount": 118
+      },
+      {
+        "heroId": 5552,
+        "name": "厄斐琉斯",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_aphelios.png",
+        "sampleCount": 83
+      }
+    ]
+  },
+  {
+    "equipId": 41911,
+    "name": "真实伤害纹章",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/41911.png",
+    "sampleCount": 1197,
+    "playRate": 0.14,
+    "avgPlacement": 3.8,
+    "top4Rate": 63.83,
+    "topRate": 20.22,
+    "recommendedHeroes": [
+      {
+        "heroId": 4568,
+        "name": "永恩",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yone.png",
+        "sampleCount": 156
+      },
+      {
+        "heroId": 7552,
+        "name": "史密奇",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_smeech.png",
+        "sampleCount": 110
+      },
+      {
+        "heroId": 4561,
+        "name": "梅尔",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_mel.png",
+        "sampleCount": 82
+      },
+      {
+        "heroId": 4560,
+        "name": "洛克",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_locke.png",
+        "sampleCount": 81
+      },
+      {
+        "heroId": 5564,
+        "name": "崔斯特",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_twistedfate.png",
+        "sampleCount": 77
+      }
+    ]
+  },
+  {
+    "equipId": 41923,
+    "name": "天才纹章",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/41923.png",
+    "sampleCount": 1187,
+    "playRate": 0.14,
+    "avgPlacement": 3.68,
+    "top4Rate": 64.95,
+    "topRate": 21.65,
+    "recommendedHeroes": [
+      {
+        "heroId": 4561,
+        "name": "梅尔",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_mel.png",
+        "sampleCount": 136
+      },
+      {
+        "heroId": 3557,
+        "name": "加里奥",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_galio.png",
+        "sampleCount": 130
+      },
+      {
+        "heroId": 4560,
+        "name": "洛克",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_locke.png",
+        "sampleCount": 63
+      },
+      {
+        "heroId": 5559,
+        "name": "努努和威朗普",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_nunu.png",
+        "sampleCount": 59
+      },
+      {
+        "heroId": 3551,
+        "name": "阿木木",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_amumu.png",
+        "sampleCount": 49
+      }
+    ]
+  },
+  {
+    "equipId": 41920,
+    "name": "非主流纹章",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/41920.png",
+    "sampleCount": 1184,
+    "playRate": 0.14,
+    "avgPlacement": 3.63,
+    "top4Rate": 65.37,
+    "topRate": 22.13,
+    "recommendedHeroes": [
+      {
+        "heroId": 7552,
+        "name": "史密奇",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_smeech.png",
+        "sampleCount": 202
+      },
+      {
+        "heroId": 4561,
+        "name": "梅尔",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_mel.png",
+        "sampleCount": 120
+      },
+      {
+        "heroId": 4560,
+        "name": "洛克",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_locke.png",
+        "sampleCount": 83
+      },
+      {
+        "heroId": 5564,
+        "name": "崔斯特",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_twistedfate.png",
+        "sampleCount": 71
+      },
+      {
+        "heroId": 4557,
+        "name": "金克丝",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_jinx.png",
+        "sampleCount": 58
+      }
+    ]
+  },
+  {
+    "equipId": 2094,
+    "name": "光明版巨人捕手",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2583.png",
+    "sampleCount": 1159,
+    "playRate": 0.14,
+    "avgPlacement": 4.14,
+    "top4Rate": 57.55,
+    "topRate": 14.15,
+    "recommendedHeroes": [
+      {
+        "heroId": 4568,
+        "name": "永恩",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yone.png",
+        "sampleCount": 244
+      },
+      {
+        "heroId": 4558,
+        "name": "凯尔",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_kayle.png",
+        "sampleCount": 237
+      },
+      {
+        "heroId": 2551,
+        "name": "艾希",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_ashe.png",
+        "sampleCount": 157
+      },
+      {
+        "heroId": 4557,
+        "name": "金克丝",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_jinx.png",
+        "sampleCount": 138
+      },
+      {
+        "heroId": 5552,
+        "name": "厄斐琉斯",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_aphelios.png",
+        "sampleCount": 74
+      }
+    ]
+  },
+  {
+    "equipId": 41912,
+    "name": "法师纹章",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/41912.png",
+    "sampleCount": 1130,
+    "playRate": 0.13,
+    "avgPlacement": 3.83,
+    "top4Rate": 61.5,
+    "topRate": 23.19,
+    "recommendedHeroes": [
+      {
+        "heroId": 5564,
+        "name": "崔斯特",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_twistedfate.png",
+        "sampleCount": 190
+      },
+      {
+        "heroId": 4558,
+        "name": "凯尔",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_kayle.png",
+        "sampleCount": 85
+      },
+      {
+        "heroId": 7560,
+        "name": "洛",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_rakan.png",
+        "sampleCount": 68
+      },
+      {
+        "heroId": 5554,
+        "name": "格温",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_gwen.png",
+        "sampleCount": 66
+      },
+      {
+        "heroId": 5559,
+        "name": "努努和威朗普",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_nunu.png",
+        "sampleCount": 58
+      }
+    ]
+  },
+  {
+    "equipId": 2092,
+    "name": "光明版秘法手套",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2581.png",
+    "sampleCount": 886,
+    "playRate": 0.11,
+    "avgPlacement": 4.25,
+    "top4Rate": 54.74,
+    "topRate": 12.08,
+    "recommendedHeroes": [
+      {
+        "heroId": 4568,
+        "name": "永恩",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yone.png",
+        "sampleCount": 190
+      },
+      {
+        "heroId": 4572,
+        "name": "永恩",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yone.png",
+        "sampleCount": 116
+      },
+      {
+        "heroId": 2564,
+        "name": "雷克顿",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_renekton.png",
+        "sampleCount": 88
+      },
+      {
+        "heroId": 7552,
+        "name": "史密奇",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_smeech.png",
+        "sampleCount": 71
+      },
+      {
+        "heroId": 4560,
+        "name": "洛克",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_locke.png",
+        "sampleCount": 42
+      }
+    ]
+  },
+  {
+    "equipId": 6020,
+    "name": "兰顿之兆",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/3602.png",
+    "sampleCount": 873,
+    "playRate": 0.11,
+    "avgPlacement": 4.14,
+    "top4Rate": 56.93,
+    "topRate": 16.27,
+    "recommendedHeroes": [
+      {
+        "heroId": 5554,
+        "name": "格温",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_gwen.png",
+        "sampleCount": 199
+      },
+      {
+        "heroId": 3557,
+        "name": "加里奥",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_galio.png",
+        "sampleCount": 113
+      },
+      {
+        "heroId": 3563,
+        "name": "斯维因",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_swain.png",
+        "sampleCount": 91
+      },
+      {
+        "heroId": 1558,
+        "name": "奥拉夫",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_olaf.png",
+        "sampleCount": 58
+      },
+      {
+        "heroId": 3552,
+        "name": "布隆",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_braum.png",
+        "sampleCount": 50
+      }
+    ]
+  },
+  {
+    "equipId": 2066,
+    "name": "光明版鬼索的狂暴之刃",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2555.png",
+    "sampleCount": 811,
+    "playRate": 0.1,
+    "avgPlacement": 4.25,
+    "top4Rate": 55.49,
+    "topRate": 14.43,
+    "recommendedHeroes": [
+      {
+        "heroId": 4558,
+        "name": "凯尔",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_kayle.png",
+        "sampleCount": 266
+      },
+      {
+        "heroId": 4557,
+        "name": "金克丝",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_jinx.png",
+        "sampleCount": 139
+      },
+      {
+        "heroId": 5552,
+        "name": "厄斐琉斯",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_aphelios.png",
+        "sampleCount": 123
+      },
+      {
+        "heroId": 2551,
+        "name": "艾希",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_ashe.png",
+        "sampleCount": 120
+      },
+      {
+        "heroId": 5557,
+        "name": "莫德凯撒",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_mordekaiser.png",
+        "sampleCount": 82
+      }
+    ]
+  },
+  {
+    "equipId": 2048,
+    "name": "金锅铲冠冕",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/tactician_s_cape.png",
+    "sampleCount": 691,
+    "playRate": 0.08,
+    "avgPlacement": 4.69,
+    "top4Rate": 46.45,
+    "topRate": 10.85,
+    "recommendedHeroes": [
+      {
+        "heroId": 3554,
+        "name": "巴德",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_bard.png",
+        "sampleCount": 86
+      },
+      {
+        "heroId": 4550,
+        "name": "阿狸",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_ahri.png",
+        "sampleCount": 35
+      },
+      {
+        "heroId": 3558,
+        "name": "奎桑提",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_ksante.png",
+        "sampleCount": 33
+      },
+      {
+        "heroId": 2570,
+        "name": "萨勒芬妮",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_seraphine_change02.png",
+        "sampleCount": 30
+      },
+      {
+        "heroId": 2558,
+        "name": "卢锡安",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_lucian.png",
+        "sampleCount": 29
+      }
+    ]
+  },
+  {
+    "equipId": 9481,
+    "name": "巴德的旅者号角",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/s19_bardhorn.png",
+    "sampleCount": 667,
+    "playRate": 0.08,
+    "avgPlacement": 5.39,
+    "top4Rate": 32.08,
+    "topRate": 6.6,
+    "recommendedHeroes": [
+      {
+        "heroId": 3554,
+        "name": "巴德",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_bard.png",
+        "sampleCount": 667
+      }
+    ]
+  },
+  {
+    "equipId": 6084,
+    "name": "探索者的护臂",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/seeker_s_armguard.png",
+    "sampleCount": 655,
+    "playRate": 0.08,
+    "avgPlacement": 4.13,
+    "top4Rate": 57.4,
+    "topRate": 16.34,
+    "recommendedHeroes": [
+      {
+        "heroId": 5557,
+        "name": "莫德凯撒",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_mordekaiser.png",
+        "sampleCount": 137
+      },
+      {
+        "heroId": 2561,
+        "name": "内瑟斯",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_nasus.png",
+        "sampleCount": 116
+      },
+      {
+        "heroId": 4572,
+        "name": "永恩",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yone.png",
+        "sampleCount": 104
+      },
+      {
+        "heroId": 4558,
+        "name": "凯尔",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_kayle.png",
+        "sampleCount": 90
+      },
+      {
+        "heroId": 4568,
+        "name": "永恩",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yone.png",
+        "sampleCount": 38
+      }
+    ]
+  },
+  {
+    "equipId": 6080,
+    "name": "疾射火炮",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/rapid_firecannon.png",
+    "sampleCount": 653,
+    "playRate": 0.08,
+    "avgPlacement": 4.44,
+    "top4Rate": 50.84,
+    "topRate": 11.49,
+    "recommendedHeroes": [
+      {
+        "heroId": 4568,
+        "name": "永恩",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yone.png",
+        "sampleCount": 222
+      },
+      {
+        "heroId": 5557,
+        "name": "莫德凯撒",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_mordekaiser.png",
+        "sampleCount": 171
+      },
+      {
+        "heroId": 4558,
+        "name": "凯尔",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_kayle.png",
+        "sampleCount": 46
+      },
+      {
+        "heroId": 5552,
+        "name": "厄斐琉斯",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_aphelios.png",
+        "sampleCount": 40
+      },
+      {
+        "heroId": 2551,
+        "name": "艾希",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_ashe.png",
+        "sampleCount": 37
+      }
+    ]
+  },
+  {
+    "equipId": 6087,
+    "name": "纳沃利烁刃",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/flickerblade.png",
+    "sampleCount": 635,
+    "playRate": 0.08,
+    "avgPlacement": 4.3,
+    "top4Rate": 53.54,
+    "topRate": 13.7,
+    "recommendedHeroes": [
+      {
+        "heroId": 4558,
+        "name": "凯尔",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_kayle.png",
+        "sampleCount": 225
+      },
+      {
+        "heroId": 2551,
+        "name": "艾希",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_ashe.png",
+        "sampleCount": 140
+      },
+      {
+        "heroId": 5552,
+        "name": "厄斐琉斯",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_aphelios.png",
+        "sampleCount": 79
+      },
+      {
+        "heroId": 4557,
+        "name": "金克丝",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_jinx.png",
+        "sampleCount": 69
+      },
+      {
+        "heroId": 5564,
+        "name": "崔斯特",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_twistedfate.png",
+        "sampleCount": 40
+      }
+    ]
+  },
+  {
+    "equipId": 6085,
+    "name": "光盾徽章",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/lightshield_crest.png",
+    "sampleCount": 612,
+    "playRate": 0.07,
+    "avgPlacement": 4.44,
+    "top4Rate": 52.12,
+    "topRate": 10.62,
+    "recommendedHeroes": [
+      {
+        "heroId": 4569,
+        "name": "约里克",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yorick.png",
+        "sampleCount": 115
+      },
+      {
+        "heroId": 4554,
+        "name": "盖伦",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_garen.png",
+        "sampleCount": 86
+      },
+      {
+        "heroId": 2555,
+        "name": "俄洛伊",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_illaoi.png",
+        "sampleCount": 68
+      },
+      {
+        "heroId": 4559,
+        "name": "蕾欧娜",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_leona.png",
+        "sampleCount": 55
+      },
+      {
+        "heroId": 4562,
+        "name": "希瓦娜",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_shyvana.png",
+        "sampleCount": 43
+      }
+    ]
+  },
+  {
+    "equipId": 6083,
+    "name": "枯萎珠宝",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/blighting_jewel.png",
+    "sampleCount": 609,
+    "playRate": 0.07,
+    "avgPlacement": 4.45,
+    "top4Rate": 50.9,
+    "topRate": 11.49,
+    "recommendedHeroes": [
+      {
+        "heroId": 4561,
+        "name": "梅尔",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_mel.png",
+        "sampleCount": 260
+      },
+      {
+        "heroId": 2570,
+        "name": "萨勒芬妮",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_seraphine_change02.png",
+        "sampleCount": 199
+      },
+      {
+        "heroId": 2563,
+        "name": "烈娜塔·戈拉斯克",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_renata.png",
+        "sampleCount": 69
+      },
+      {
+        "heroId": 5564,
+        "name": "崔斯特",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_twistedfate.png",
+        "sampleCount": 23
+      },
+      {
+        "heroId": 2569,
+        "name": "萨勒芬妮",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_seraphine_change01.png",
+        "sampleCount": 18
+      }
+    ]
+  },
+  {
+    "equipId": 6019,
+    "name": "基克的先驱",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2007.png",
+    "sampleCount": 592,
+    "playRate": 0.07,
+    "avgPlacement": 4.5,
+    "top4Rate": 50.51,
+    "topRate": 12.67,
+    "recommendedHeroes": [
+      {
+        "heroId": 5564,
+        "name": "崔斯特",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_twistedfate.png",
+        "sampleCount": 78
+      },
+      {
+        "heroId": 3566,
+        "name": "佛耶戈",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_viego.png",
+        "sampleCount": 77
+      },
+      {
+        "heroId": 4561,
+        "name": "梅尔",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_mel.png",
+        "sampleCount": 44
+      },
+      {
+        "heroId": 3554,
+        "name": "巴德",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_bard.png",
+        "sampleCount": 42
+      },
+      {
+        "heroId": 1553,
+        "name": "凯隐",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_kayn.png",
+        "sampleCount": 25
+      }
+    ]
+  },
+  {
+    "equipId": 6058,
+    "name": "魔蕴",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/3604.png",
+    "sampleCount": 577,
+    "playRate": 0.07,
+    "avgPlacement": 4.54,
+    "top4Rate": 50.43,
+    "topRate": 10.75,
+    "recommendedHeroes": [
+      {
+        "heroId": 4561,
+        "name": "梅尔",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_mel.png",
+        "sampleCount": 134
+      },
+      {
+        "heroId": 2570,
+        "name": "萨勒芬妮",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_seraphine_change02.png",
+        "sampleCount": 109
+      },
+      {
+        "heroId": 2563,
+        "name": "烈娜塔·戈拉斯克",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_renata.png",
+        "sampleCount": 74
+      },
+      {
+        "heroId": 4568,
+        "name": "永恩",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yone.png",
+        "sampleCount": 57
+      },
+      {
+        "heroId": 4572,
+        "name": "永恩",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yone.png",
+        "sampleCount": 18
+      }
+    ]
+  },
+  {
+    "equipId": 6089,
+    "name": "顽强不屈",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/theindomitable.png",
+    "sampleCount": 575,
+    "playRate": 0.07,
+    "avgPlacement": 4.63,
+    "top4Rate": 47.13,
+    "topRate": 10.26,
+    "recommendedHeroes": [
+      {
+        "heroId": 4569,
+        "name": "约里克",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yorick.png",
+        "sampleCount": 107
+      },
+      {
+        "heroId": 4554,
+        "name": "盖伦",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_garen.png",
+        "sampleCount": 99
+      },
+      {
+        "heroId": 4562,
+        "name": "希瓦娜",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_shyvana.png",
+        "sampleCount": 69
+      },
+      {
+        "heroId": 2555,
+        "name": "俄洛伊",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_illaoi.png",
+        "sampleCount": 63
+      },
+      {
+        "heroId": 4559,
+        "name": "蕾欧娜",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_leona.png",
+        "sampleCount": 34
+      }
+    ]
+  },
+  {
+    "equipId": 2059,
+    "name": "光明版无尽之刃",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2548.png",
+    "sampleCount": 546,
+    "playRate": 0.07,
+    "avgPlacement": 4.14,
+    "top4Rate": 58.97,
+    "topRate": 11.17,
+    "recommendedHeroes": [
+      {
+        "heroId": 4568,
+        "name": "永恩",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yone.png",
+        "sampleCount": 155
+      },
+      {
+        "heroId": 4557,
+        "name": "金克丝",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_jinx.png",
+        "sampleCount": 101
+      },
+      {
+        "heroId": 5552,
+        "name": "厄斐琉斯",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_aphelios.png",
+        "sampleCount": 76
+      },
+      {
+        "heroId": 2551,
+        "name": "艾希",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_ashe.png",
+        "sampleCount": 74
+      },
+      {
+        "heroId": 4567,
+        "name": "亚索",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yasuo.png",
+        "sampleCount": 53
+      }
+    ]
+  },
+  {
+    "equipId": 6070,
+    "name": "连指手套",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/mittens.png",
+    "sampleCount": 541,
+    "playRate": 0.07,
+    "avgPlacement": 4.25,
+    "top4Rate": 55.27,
+    "topRate": 14.42,
+    "recommendedHeroes": [
+      {
+        "heroId": 4568,
+        "name": "永恩",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yone.png",
+        "sampleCount": 117
+      },
+      {
+        "heroId": 5557,
+        "name": "莫德凯撒",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_mordekaiser.png",
+        "sampleCount": 93
+      },
+      {
+        "heroId": 4567,
+        "name": "亚索",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yasuo.png",
+        "sampleCount": 80
+      },
+      {
+        "heroId": 7552,
+        "name": "史密奇",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_smeech.png",
+        "sampleCount": 59
+      },
+      {
+        "heroId": 4558,
+        "name": "凯尔",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_kayle.png",
+        "sampleCount": 40
+      }
+    ]
+  },
+  {
+    "equipId": 2071,
+    "name": "光明版班克斯的魔法帽",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2560.png",
+    "sampleCount": 529,
+    "playRate": 0.06,
+    "avgPlacement": 4.15,
+    "top4Rate": 56.9,
+    "topRate": 14.56,
+    "recommendedHeroes": [
+      {
+        "heroId": 4558,
+        "name": "凯尔",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_kayle.png",
+        "sampleCount": 239
+      },
+      {
+        "heroId": 2563,
+        "name": "烈娜塔·戈拉斯克",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_renata.png",
+        "sampleCount": 54
+      },
+      {
+        "heroId": 2570,
+        "name": "萨勒芬妮",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_seraphine_change02.png",
+        "sampleCount": 52
+      },
+      {
+        "heroId": 4561,
+        "name": "梅尔",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_mel.png",
+        "sampleCount": 24
+      },
+      {
+        "heroId": 5557,
+        "name": "莫德凯撒",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_mordekaiser.png",
+        "sampleCount": 20
+      }
+    ]
+  },
+  {
+    "equipId": 6069,
+    "name": "鱼骨头",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/fishbones.png",
+    "sampleCount": 505,
+    "playRate": 0.06,
+    "avgPlacement": 4.77,
+    "top4Rate": 45.94,
+    "topRate": 8.32,
+    "recommendedHeroes": [
+      {
+        "heroId": 4567,
+        "name": "亚索",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yasuo.png",
+        "sampleCount": 114
+      },
+      {
+        "heroId": 4568,
+        "name": "永恩",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yone.png",
+        "sampleCount": 103
+      },
+      {
+        "heroId": 2551,
+        "name": "艾希",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_ashe.png",
+        "sampleCount": 80
+      },
+      {
+        "heroId": 4557,
+        "name": "金克丝",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_jinx.png",
+        "sampleCount": 35
+      },
+      {
+        "heroId": 5557,
+        "name": "莫德凯撒",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_mordekaiser.png",
+        "sampleCount": 34
+      }
+    ]
+  },
+  {
+    "equipId": 2093,
+    "name": "光明版锐利之刃",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2582.png",
+    "sampleCount": 504,
+    "playRate": 0.06,
+    "avgPlacement": 4.2,
+    "top4Rate": 57.14,
+    "topRate": 12.5,
+    "recommendedHeroes": [
+      {
+        "heroId": 2551,
+        "name": "艾希",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_ashe.png",
+        "sampleCount": 131
+      },
+      {
+        "heroId": 4568,
+        "name": "永恩",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yone.png",
+        "sampleCount": 111
+      },
+      {
+        "heroId": 4557,
+        "name": "金克丝",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_jinx.png",
+        "sampleCount": 99
+      },
+      {
+        "heroId": 5552,
+        "name": "厄斐琉斯",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_aphelios.png",
+        "sampleCount": 50
+      },
+      {
+        "heroId": 4564,
+        "name": "薇恩",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_vayne.png",
+        "sampleCount": 28
+      }
+    ]
+  },
+  {
+    "equipId": 6054,
+    "name": "死亡之蔑",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/3609.png",
+    "sampleCount": 499,
+    "playRate": 0.06,
+    "avgPlacement": 4.21,
+    "top4Rate": 58.12,
+    "topRate": 12.63,
+    "recommendedHeroes": [
+      {
+        "heroId": 4568,
+        "name": "永恩",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yone.png",
+        "sampleCount": 134
+      },
+      {
+        "heroId": 4567,
+        "name": "亚索",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yasuo.png",
+        "sampleCount": 119
+      },
+      {
+        "heroId": 2564,
+        "name": "雷克顿",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_renekton.png",
+        "sampleCount": 50
+      },
+      {
+        "heroId": 7552,
+        "name": "史密奇",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_smeech.png",
+        "sampleCount": 47
+      },
+      {
+        "heroId": 2561,
+        "name": "内瑟斯",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_nasus.png",
+        "sampleCount": 43
+      }
+    ]
+  },
+  {
+    "equipId": 2081,
+    "name": "光明版石像鬼石板甲",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2570.png",
+    "sampleCount": 484,
+    "playRate": 0.06,
+    "avgPlacement": 4.49,
+    "top4Rate": 49.59,
+    "topRate": 11.36,
+    "recommendedHeroes": [
+      {
+        "heroId": 4554,
+        "name": "盖伦",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_garen.png",
+        "sampleCount": 128
+      },
+      {
+        "heroId": 4562,
+        "name": "希瓦娜",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_shyvana.png",
+        "sampleCount": 77
+      },
+      {
+        "heroId": 2555,
+        "name": "俄洛伊",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_illaoi.png",
+        "sampleCount": 76
+      },
+      {
+        "heroId": 4569,
+        "name": "约里克",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yorick.png",
+        "sampleCount": 69
+      },
+      {
+        "heroId": 1555,
+        "name": "可酷伯",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_kobuko.png",
+        "sampleCount": 23
+      }
+    ]
+  },
+  {
+    "equipId": 6088,
+    "name": "斯塔缇克电刃",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/statikkshiv.png",
+    "sampleCount": 477,
+    "playRate": 0.06,
+    "avgPlacement": 4.14,
+    "top4Rate": 58.91,
+    "topRate": 12.58,
+    "recommendedHeroes": [
+      {
+        "heroId": 4558,
+        "name": "凯尔",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_kayle.png",
+        "sampleCount": 325
+      },
+      {
+        "heroId": 5564,
+        "name": "崔斯特",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_twistedfate.png",
+        "sampleCount": 54
+      },
+      {
+        "heroId": 2570,
+        "name": "萨勒芬妮",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_seraphine_change02.png",
+        "sampleCount": 21
+      },
+      {
+        "heroId": 2563,
+        "name": "烈娜塔·戈拉斯克",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_renata.png",
+        "sampleCount": 10
+      },
+      {
+        "heroId": 2556,
+        "name": "贾克斯",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_jax.png",
+        "sampleCount": 6
+      }
+    ]
+  },
+  {
+    "equipId": 2087,
+    "name": "光明版珠光护手",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2576.png",
+    "sampleCount": 463,
+    "playRate": 0.06,
+    "avgPlacement": 4.2,
+    "top4Rate": 54.43,
+    "topRate": 15.77,
+    "recommendedHeroes": [
+      {
+        "heroId": 4558,
+        "name": "凯尔",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_kayle.png",
+        "sampleCount": 237
+      },
+      {
+        "heroId": 2563,
+        "name": "烈娜塔·戈拉斯克",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_renata.png",
+        "sampleCount": 43
+      },
+      {
+        "heroId": 5557,
+        "name": "莫德凯撒",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_mordekaiser.png",
+        "sampleCount": 23
+      },
+      {
+        "heroId": 2570,
+        "name": "萨勒芬妮",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_seraphine_change02.png",
+        "sampleCount": 20
+      },
+      {
+        "heroId": 4572,
+        "name": "永恩",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yone.png",
+        "sampleCount": 19
+      }
+    ]
+  },
+  {
+    "equipId": 2088,
+    "name": "光明版正义之手",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2577.png",
+    "sampleCount": 443,
+    "playRate": 0.05,
+    "avgPlacement": 4.3,
+    "top4Rate": 54.4,
+    "topRate": 10.38,
+    "recommendedHeroes": [
+      {
+        "heroId": 4568,
+        "name": "永恩",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yone.png",
+        "sampleCount": 253
+      },
+      {
+        "heroId": 4567,
+        "name": "亚索",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yasuo.png",
+        "sampleCount": 92
+      },
+      {
+        "heroId": 4572,
+        "name": "永恩",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yone.png",
+        "sampleCount": 23
+      },
+      {
+        "heroId": 5557,
+        "name": "莫德凯撒",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_mordekaiser.png",
+        "sampleCount": 20
+      },
+      {
+        "heroId": 7552,
+        "name": "史密奇",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_smeech.png",
+        "sampleCount": 10
+      }
+    ]
+  },
+  {
+    "equipId": 2064,
+    "name": "光明版斯特拉克的挑战护手",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/steraksmegashield.png",
+    "sampleCount": 435,
+    "playRate": 0.05,
+    "avgPlacement": 4.45,
+    "top4Rate": 51.72,
+    "topRate": 11.03,
+    "recommendedHeroes": [
+      {
+        "heroId": 4554,
+        "name": "盖伦",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_garen.png",
+        "sampleCount": 194
+      },
+      {
+        "heroId": 4568,
+        "name": "永恩",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yone.png",
+        "sampleCount": 103
+      },
+      {
+        "heroId": 4567,
+        "name": "亚索",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yasuo.png",
+        "sampleCount": 58
+      },
+      {
+        "heroId": 7552,
+        "name": "史密奇",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_smeech.png",
+        "sampleCount": 22
+      },
+      {
+        "heroId": 2564,
+        "name": "雷克顿",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_renekton.png",
+        "sampleCount": 15
+      }
+    ]
+  },
+  {
+    "equipId": 6022,
+    "name": "兹若特传送门",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2214.png",
+    "sampleCount": 425,
+    "playRate": 0.05,
+    "avgPlacement": 4.53,
+    "top4Rate": 47.76,
+    "topRate": 11.53,
+    "recommendedHeroes": [
+      {
+        "heroId": 3557,
+        "name": "加里奥",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_galio.png",
+        "sampleCount": 50
+      },
+      {
+        "heroId": 3563,
+        "name": "斯维因",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_swain.png",
+        "sampleCount": 41
+      },
+      {
+        "heroId": 1560,
+        "name": "塔里克",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_taric.png",
+        "sampleCount": 40
+      },
+      {
+        "heroId": 3558,
+        "name": "奎桑提",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_ksante.png",
+        "sampleCount": 29
+      },
+      {
+        "heroId": 3552,
+        "name": "布隆",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_braum.png",
+        "sampleCount": 27
+      }
+    ]
+  },
+  {
+    "equipId": 6021,
+    "name": "能量圣杯",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2124.png",
+    "sampleCount": 414,
+    "playRate": 0.05,
+    "avgPlacement": 4.56,
+    "top4Rate": 50.48,
+    "topRate": 8.7,
+    "recommendedHeroes": [
+      {
+        "heroId": 4561,
+        "name": "梅尔",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_mel.png",
+        "sampleCount": 62
+      },
+      {
+        "heroId": 3554,
+        "name": "巴德",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_bard.png",
+        "sampleCount": 56
+      },
+      {
+        "heroId": 2559,
+        "name": "璐璐",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_lulu.png",
+        "sampleCount": 48
+      },
+      {
+        "heroId": 1556,
+        "name": "莉莉娅",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_lillia.png",
+        "sampleCount": 28
+      },
+      {
+        "heroId": 4560,
+        "name": "洛克",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_locke.png",
+        "sampleCount": 24
+      }
+    ]
+  },
+  {
+    "equipId": 6061,
+    "name": "碎舰者",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2098.png",
+    "sampleCount": 405,
+    "playRate": 0.05,
+    "avgPlacement": 4.49,
+    "top4Rate": 49.88,
+    "topRate": 12.1,
+    "recommendedHeroes": [
+      {
+        "heroId": 4554,
+        "name": "盖伦",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_garen.png",
+        "sampleCount": 98
+      },
+      {
+        "heroId": 2555,
+        "name": "俄洛伊",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_illaoi.png",
+        "sampleCount": 69
+      },
+      {
+        "heroId": 4569,
+        "name": "约里克",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yorick.png",
+        "sampleCount": 45
+      },
+      {
+        "heroId": 4559,
+        "name": "蕾欧娜",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_leona.png",
+        "sampleCount": 18
+      },
+      {
+        "heroId": 4562,
+        "name": "希瓦娜",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_shyvana.png",
+        "sampleCount": 18
+      }
+    ]
+  },
+  {
+    "equipId": 6091,
+    "name": "黎明核心",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/dawncore.png",
+    "sampleCount": 398,
+    "playRate": 0.05,
+    "avgPlacement": 4.49,
+    "top4Rate": 50.75,
+    "topRate": 12.31,
+    "recommendedHeroes": [
+      {
+        "heroId": 4561,
+        "name": "梅尔",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_mel.png",
+        "sampleCount": 94
+      },
+      {
+        "heroId": 2563,
+        "name": "烈娜塔·戈拉斯克",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_renata.png",
+        "sampleCount": 73
+      },
+      {
+        "heroId": 2570,
+        "name": "萨勒芬妮",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_seraphine_change02.png",
+        "sampleCount": 70
+      },
+      {
+        "heroId": 4567,
+        "name": "亚索",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yasuo.png",
+        "sampleCount": 25
+      },
+      {
+        "heroId": 4550,
+        "name": "阿狸",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_ahri.png",
+        "sampleCount": 19
+      }
+    ]
+  },
+  {
+    "equipId": 2067,
+    "name": "光明版虚空之杖",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/icathiasrevenge.png",
+    "sampleCount": 394,
+    "playRate": 0.05,
+    "avgPlacement": 4.22,
+    "top4Rate": 56.09,
+    "topRate": 12.44,
+    "recommendedHeroes": [
+      {
+        "heroId": 2570,
+        "name": "萨勒芬妮",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_seraphine_change02.png",
+        "sampleCount": 111
+      },
+      {
+        "heroId": 4558,
+        "name": "凯尔",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_kayle.png",
+        "sampleCount": 108
+      },
+      {
+        "heroId": 2563,
+        "name": "烈娜塔·戈拉斯克",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_renata.png",
+        "sampleCount": 70
+      },
+      {
+        "heroId": 4561,
+        "name": "梅尔",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_mel.png",
+        "sampleCount": 54
+      },
+      {
+        "heroId": 5564,
+        "name": "崔斯特",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_twistedfate.png",
+        "sampleCount": 8
+      }
+    ]
+  },
+  {
+    "equipId": 6067,
+    "name": "飞升护符",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/talisman_of_ascension.png",
+    "sampleCount": 390,
+    "playRate": 0.05,
+    "avgPlacement": 4.02,
+    "top4Rate": 60,
+    "topRate": 16.41,
+    "recommendedHeroes": [
+      {
+        "heroId": 2561,
+        "name": "内瑟斯",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_nasus.png",
+        "sampleCount": 84
+      },
+      {
+        "heroId": 4558,
+        "name": "凯尔",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_kayle.png",
+        "sampleCount": 48
+      },
+      {
+        "heroId": 2564,
+        "name": "雷克顿",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_renekton.png",
+        "sampleCount": 45
+      },
+      {
+        "heroId": 2563,
+        "name": "烈娜塔·戈拉斯克",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_renata.png",
+        "sampleCount": 36
+      },
+      {
+        "heroId": 2570,
+        "name": "萨勒芬妮",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_seraphine_change02.png",
+        "sampleCount": 34
+      }
+    ]
+  },
+  {
+    "equipId": 2085,
+    "name": "光明版狂徒铠甲",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2574.png",
+    "sampleCount": 369,
+    "playRate": 0.04,
+    "avgPlacement": 4.79,
+    "top4Rate": 43.36,
+    "topRate": 10.3,
+    "recommendedHeroes": [
+      {
+        "heroId": 4554,
+        "name": "盖伦",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_garen.png",
+        "sampleCount": 68
+      },
+      {
+        "heroId": 4569,
+        "name": "约里克",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yorick.png",
+        "sampleCount": 63
+      },
+      {
+        "heroId": 2555,
+        "name": "俄洛伊",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_illaoi.png",
+        "sampleCount": 50
+      },
+      {
+        "heroId": 4562,
+        "name": "希瓦娜",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_shyvana.png",
+        "sampleCount": 50
+      },
+      {
+        "heroId": 2561,
+        "name": "内瑟斯",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_nasus.png",
+        "sampleCount": 36
+      }
+    ]
+  },
+  {
+    "equipId": 2076,
+    "name": "光明版蓝霸符",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2565.png",
+    "sampleCount": 367,
+    "playRate": 0.04,
+    "avgPlacement": 4.28,
+    "top4Rate": 55.04,
+    "topRate": 15.26,
+    "recommendedHeroes": [
+      {
+        "heroId": 2563,
+        "name": "烈娜塔·戈拉斯克",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_renata.png",
+        "sampleCount": 117
+      },
+      {
+        "heroId": 2570,
+        "name": "萨勒芬妮",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_seraphine_change02.png",
+        "sampleCount": 75
+      },
+      {
+        "heroId": 4561,
+        "name": "梅尔",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_mel.png",
+        "sampleCount": 40
+      },
+      {
+        "heroId": 7559,
+        "name": "娑娜",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_sona_heartsteel.png",
+        "sampleCount": 18
+      },
+      {
+        "heroId": 4550,
+        "name": "阿狸",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_ahri.png",
+        "sampleCount": 17
+      }
+    ]
+  },
+  {
+    "equipId": 9474,
+    "name": "天祈绘卷",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/s19_scrollofheavenlyprayer.png",
+    "sampleCount": 364,
+    "playRate": 0.04,
+    "avgPlacement": 3.37,
+    "top4Rate": 73.63,
+    "topRate": 17.31,
+    "recommendedHeroes": [
+      {
+        "heroId": 5555,
+        "name": "李青",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_leesin.png",
+        "sampleCount": 142
+      },
+      {
+        "heroId": 7551,
+        "name": "迦娜",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_janna.png",
+        "sampleCount": 108
+      },
+      {
+        "heroId": 4565,
+        "name": "孙悟空",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_wukong.png",
+        "sampleCount": 57
+      },
+      {
+        "heroId": 4566,
+        "name": "霞",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_xayah.png",
+        "sampleCount": 57
+      }
+    ]
+  },
+  {
+    "equipId": 6060,
+    "name": "中娅悖论",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/3610.png",
+    "sampleCount": 335,
+    "playRate": 0.04,
+    "avgPlacement": 4.37,
+    "top4Rate": 51.64,
+    "topRate": 12.84,
+    "recommendedHeroes": [
+      {
+        "heroId": 5557,
+        "name": "莫德凯撒",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_mordekaiser.png",
+        "sampleCount": 66
+      },
+      {
+        "heroId": 4572,
+        "name": "永恩",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yone.png",
+        "sampleCount": 41
+      },
+      {
+        "heroId": 4558,
+        "name": "凯尔",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_kayle.png",
+        "sampleCount": 36
+      },
+      {
+        "heroId": 2563,
+        "name": "烈娜塔·戈拉斯克",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_renata.png",
+        "sampleCount": 22
+      },
+      {
+        "heroId": 2570,
+        "name": "萨勒芬妮",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_seraphine_change02.png",
+        "sampleCount": 20
+      }
+    ]
+  },
+  {
+    "equipId": 6098,
+    "name": "永恒契约",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/eternalpact.png",
+    "sampleCount": 330,
+    "playRate": 0.04,
+    "avgPlacement": 4.32,
+    "top4Rate": 53.64,
+    "topRate": 11.82,
+    "recommendedHeroes": [
+      {
+        "heroId": 4561,
+        "name": "梅尔",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_mel.png",
+        "sampleCount": 84
+      },
+      {
+        "heroId": 2563,
+        "name": "烈娜塔·戈拉斯克",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_renata.png",
+        "sampleCount": 65
+      },
+      {
+        "heroId": 2570,
+        "name": "萨勒芬妮",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_seraphine_change02.png",
+        "sampleCount": 59
+      },
+      {
+        "heroId": 5564,
+        "name": "崔斯特",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_twistedfate.png",
+        "sampleCount": 17
+      },
+      {
+        "heroId": 4550,
+        "name": "阿狸",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_ahri.png",
+        "sampleCount": 14
+      }
+    ]
+  },
+  {
+    "equipId": 6096,
+    "name": "恶火小斧",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/hellfirehatchet.png",
+    "sampleCount": 285,
+    "playRate": 0.03,
+    "avgPlacement": 4.37,
+    "top4Rate": 54.04,
+    "topRate": 8.77,
+    "recommendedHeroes": [
+      {
+        "heroId": 4568,
+        "name": "永恩",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yone.png",
+        "sampleCount": 75
+      },
+      {
+        "heroId": 4567,
+        "name": "亚索",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yasuo.png",
+        "sampleCount": 73
+      },
+      {
+        "heroId": 7552,
+        "name": "史密奇",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_smeech.png",
+        "sampleCount": 38
+      },
+      {
+        "heroId": 2564,
+        "name": "雷克顿",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_renekton.png",
+        "sampleCount": 31
+      },
+      {
+        "heroId": 5557,
+        "name": "莫德凯撒",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_mordekaiser.png",
+        "sampleCount": 9
+      }
+    ]
+  },
+  {
+    "equipId": 2069,
+    "name": "光明版海妖之怒",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/torrentialmaelstrom.png",
+    "sampleCount": 278,
+    "playRate": 0.03,
+    "avgPlacement": 4.15,
+    "top4Rate": 57.55,
+    "topRate": 18.35,
+    "recommendedHeroes": [
+      {
+        "heroId": 2551,
+        "name": "艾希",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_ashe.png",
+        "sampleCount": 117
+      },
+      {
+        "heroId": 5552,
+        "name": "厄斐琉斯",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_aphelios.png",
+        "sampleCount": 58
+      },
+      {
+        "heroId": 4557,
+        "name": "金克丝",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_jinx.png",
+        "sampleCount": 57
+      },
+      {
+        "heroId": 4564,
+        "name": "薇恩",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_vayne.png",
+        "sampleCount": 21
+      },
+      {
+        "heroId": 1562,
+        "name": "芸阿娜",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yunara.png",
+        "sampleCount": 11
+      }
+    ]
+  },
+  {
+    "equipId": 2079,
+    "name": "光明版振奋盔甲",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/morespiritedvisage.png",
+    "sampleCount": 276,
+    "playRate": 0.03,
+    "avgPlacement": 4.42,
+    "top4Rate": 50,
+    "topRate": 10.14,
+    "recommendedHeroes": [
+      {
+        "heroId": 4569,
+        "name": "约里克",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yorick.png",
+        "sampleCount": 59
+      },
+      {
+        "heroId": 2555,
+        "name": "俄洛伊",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_illaoi.png",
+        "sampleCount": 42
+      },
+      {
+        "heroId": 2561,
+        "name": "内瑟斯",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_nasus.png",
+        "sampleCount": 37
+      },
+      {
+        "heroId": 4554,
+        "name": "盖伦",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_garen.png",
+        "sampleCount": 33
+      },
+      {
+        "heroId": 4562,
+        "name": "希瓦娜",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_shyvana.png",
+        "sampleCount": 33
+      }
+    ]
+  },
+  {
+    "equipId": 6095,
+    "name": "帽子饮品",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/cappajuice.png",
+    "sampleCount": 271,
+    "playRate": 0.03,
+    "avgPlacement": 4.57,
+    "top4Rate": 47.23,
+    "topRate": 12.55,
+    "recommendedHeroes": [
+      {
+        "heroId": 4558,
+        "name": "凯尔",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_kayle.png",
+        "sampleCount": 45
+      },
+      {
+        "heroId": 2551,
+        "name": "艾希",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_ashe.png",
+        "sampleCount": 32
+      },
+      {
+        "heroId": 2570,
+        "name": "萨勒芬妮",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_seraphine_change02.png",
+        "sampleCount": 28
+      },
+      {
+        "heroId": 2563,
+        "name": "烈娜塔·戈拉斯克",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_renata.png",
+        "sampleCount": 27
+      },
+      {
+        "heroId": 4568,
+        "name": "永恩",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yone.png",
+        "sampleCount": 19
+      }
+    ]
+  },
+  {
+    "equipId": 6092,
+    "name": "黎明圣盾",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/aegisofdawn.png",
+    "sampleCount": 268,
+    "playRate": 0.03,
+    "avgPlacement": 4.24,
+    "top4Rate": 54.85,
+    "topRate": 13.43,
+    "recommendedHeroes": [
+      {
+        "heroId": 4554,
+        "name": "盖伦",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_garen.png",
+        "sampleCount": 51
+      },
+      {
+        "heroId": 2555,
+        "name": "俄洛伊",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_illaoi.png",
+        "sampleCount": 38
+      },
+      {
+        "heroId": 4569,
+        "name": "约里克",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yorick.png",
+        "sampleCount": 38
+      },
+      {
+        "heroId": 4562,
+        "name": "希瓦娜",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_shyvana.png",
+        "sampleCount": 28
+      },
+      {
+        "heroId": 2561,
+        "name": "内瑟斯",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_nasus.png",
+        "sampleCount": 23
+      }
+    ]
+  },
+  {
+    "equipId": 2068,
+    "name": "光明版泰坦的坚决",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2557.png",
+    "sampleCount": 267,
+    "playRate": 0.03,
+    "avgPlacement": 4.06,
+    "top4Rate": 59.55,
+    "topRate": 14.61,
+    "recommendedHeroes": [
+      {
+        "heroId": 2561,
+        "name": "内瑟斯",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_nasus.png",
+        "sampleCount": 114
+      },
+      {
+        "heroId": 5557,
+        "name": "莫德凯撒",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_mordekaiser.png",
+        "sampleCount": 41
+      },
+      {
+        "heroId": 4568,
+        "name": "永恩",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yone.png",
+        "sampleCount": 34
+      },
+      {
+        "heroId": 4567,
+        "name": "亚索",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yasuo.png",
+        "sampleCount": 21
+      },
+      {
+        "heroId": 2564,
+        "name": "雷克顿",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_renekton.png",
+        "sampleCount": 11
+      }
+    ]
+  },
+  {
+    "equipId": 2091,
+    "name": "光明版强袭者的链枷",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/chainstriker.png",
+    "sampleCount": 262,
+    "playRate": 0.03,
+    "avgPlacement": 4.25,
+    "top4Rate": 54.2,
+    "topRate": 12.21,
+    "recommendedHeroes": [
+      {
+        "heroId": 4568,
+        "name": "永恩",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yone.png",
+        "sampleCount": 59
+      },
+      {
+        "heroId": 2551,
+        "name": "艾希",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_ashe.png",
+        "sampleCount": 44
+      },
+      {
+        "heroId": 4558,
+        "name": "凯尔",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_kayle.png",
+        "sampleCount": 41
+      },
+      {
+        "heroId": 4557,
+        "name": "金克丝",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_jinx.png",
+        "sampleCount": 33
+      },
+      {
+        "heroId": 5552,
+        "name": "厄斐琉斯",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_aphelios.png",
+        "sampleCount": 16
+      }
+    ]
+  },
+  {
+    "equipId": 6090,
+    "name": "巨型九头蛇",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/titanichydra.png",
+    "sampleCount": 259,
+    "playRate": 0.03,
+    "avgPlacement": 4.41,
+    "top4Rate": 51.74,
+    "topRate": 10.04,
+    "recommendedHeroes": [
+      {
+        "heroId": 7552,
+        "name": "史密奇",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_smeech.png",
+        "sampleCount": 47
+      },
+      {
+        "heroId": 4567,
+        "name": "亚索",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yasuo.png",
+        "sampleCount": 46
+      },
+      {
+        "heroId": 4568,
+        "name": "永恩",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yone.png",
+        "sampleCount": 45
+      },
+      {
+        "heroId": 2551,
+        "name": "艾希",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_ashe.png",
+        "sampleCount": 43
+      },
+      {
+        "heroId": 2564,
+        "name": "雷克顿",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_renekton.png",
+        "sampleCount": 15
+      }
+    ]
+  },
+  {
+    "equipId": 6072,
+    "name": "密银黎明",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/silvermere_dawn.png",
+    "sampleCount": 257,
+    "playRate": 0.03,
+    "avgPlacement": 4.53,
+    "top4Rate": 50.97,
+    "topRate": 12.06,
+    "recommendedHeroes": [
+      {
+        "heroId": 7552,
+        "name": "史密奇",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_smeech.png",
+        "sampleCount": 47
+      },
+      {
+        "heroId": 2564,
+        "name": "雷克顿",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_renekton.png",
+        "sampleCount": 38
+      },
+      {
+        "heroId": 4567,
+        "name": "亚索",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yasuo.png",
+        "sampleCount": 37
+      },
+      {
+        "heroId": 4554,
+        "name": "盖伦",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_garen.png",
+        "sampleCount": 32
+      },
+      {
+        "heroId": 2561,
+        "name": "内瑟斯",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_nasus.png",
+        "sampleCount": 14
+      }
+    ]
+  },
+  {
+    "equipId": 6075,
+    "name": "智慧末刃",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/wit_s_end.png",
+    "sampleCount": 257,
+    "playRate": 0.03,
+    "avgPlacement": 4.72,
+    "top4Rate": 45.91,
+    "topRate": 10.51,
+    "recommendedHeroes": [
+      {
+        "heroId": 4558,
+        "name": "凯尔",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_kayle.png",
+        "sampleCount": 78
+      },
+      {
+        "heroId": 5557,
+        "name": "莫德凯撒",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_mordekaiser.png",
+        "sampleCount": 45
+      },
+      {
+        "heroId": 5564,
+        "name": "崔斯特",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_twistedfate.png",
+        "sampleCount": 22
+      },
+      {
+        "heroId": 4572,
+        "name": "永恩",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yone.png",
+        "sampleCount": 17
+      },
+      {
+        "heroId": 4568,
+        "name": "永恩",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yone.png",
+        "sampleCount": 14
+      }
+    ]
+  },
+  {
+    "equipId": 6076,
+    "name": "禁忌雕像",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/forbidden_idol.png",
+    "sampleCount": 247,
+    "playRate": 0.03,
+    "avgPlacement": 4.35,
+    "top4Rate": 51.82,
+    "topRate": 14.57,
+    "recommendedHeroes": [
+      {
+        "heroId": 4562,
+        "name": "希瓦娜",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_shyvana.png",
+        "sampleCount": 104
+      },
+      {
+        "heroId": 4554,
+        "name": "盖伦",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_garen.png",
+        "sampleCount": 46
+      },
+      {
+        "heroId": 4569,
+        "name": "约里克",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yorick.png",
+        "sampleCount": 16
+      },
+      {
+        "heroId": 3557,
+        "name": "加里奥",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_galio.png",
+        "sampleCount": 15
+      },
+      {
+        "heroId": 4559,
+        "name": "蕾欧娜",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_leona.png",
+        "sampleCount": 12
+      }
+    ]
+  },
+  {
+    "equipId": 2086,
+    "name": "光明版最后的轻语",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2575.png",
+    "sampleCount": 234,
+    "playRate": 0.03,
+    "avgPlacement": 4.39,
+    "top4Rate": 52.56,
+    "topRate": 13.25,
+    "recommendedHeroes": [
+      {
+        "heroId": 4568,
+        "name": "永恩",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yone.png",
+        "sampleCount": 61
+      },
+      {
+        "heroId": 4557,
+        "name": "金克丝",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_jinx.png",
+        "sampleCount": 49
+      },
+      {
+        "heroId": 2551,
+        "name": "艾希",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_ashe.png",
+        "sampleCount": 38
+      },
+      {
+        "heroId": 5552,
+        "name": "厄斐琉斯",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_aphelios.png",
+        "sampleCount": 33
+      },
+      {
+        "heroId": 4567,
+        "name": "亚索",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yasuo.png",
+        "sampleCount": 18
+      }
+    ]
+  },
+  {
+    "equipId": 6094,
+    "name": "虚空护手",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/voidgauntlet.png",
+    "sampleCount": 234,
+    "playRate": 0.03,
+    "avgPlacement": 4.62,
+    "top4Rate": 48.72,
+    "topRate": 7.69,
+    "recommendedHeroes": [
+      {
+        "heroId": 4569,
+        "name": "约里克",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yorick.png",
+        "sampleCount": 40
+      },
+      {
+        "heroId": 2555,
+        "name": "俄洛伊",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_illaoi.png",
+        "sampleCount": 28
+      },
+      {
+        "heroId": 4554,
+        "name": "盖伦",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_garen.png",
+        "sampleCount": 27
+      },
+      {
+        "heroId": 4559,
+        "name": "蕾欧娜",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_leona.png",
+        "sampleCount": 19
+      },
+      {
+        "heroId": 4562,
+        "name": "希瓦娜",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_shyvana.png",
+        "sampleCount": 16
+      }
+    ]
+  },
+  {
+    "equipId": 6093,
+    "name": "黄昏圣盾",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/aegisofdusk.png",
+    "sampleCount": 225,
+    "playRate": 0.03,
+    "avgPlacement": 4.47,
+    "top4Rate": 50.67,
+    "topRate": 10.67,
+    "recommendedHeroes": [
+      {
+        "heroId": 4569,
+        "name": "约里克",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yorick.png",
+        "sampleCount": 50
+      },
+      {
+        "heroId": 2561,
+        "name": "内瑟斯",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_nasus.png",
+        "sampleCount": 26
+      },
+      {
+        "heroId": 4554,
+        "name": "盖伦",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_garen.png",
+        "sampleCount": 22
+      },
+      {
+        "heroId": 4562,
+        "name": "希瓦娜",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_shyvana.png",
+        "sampleCount": 21
+      },
+      {
+        "heroId": 4559,
+        "name": "蕾欧娜",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_leona.png",
+        "sampleCount": 16
+      }
+    ]
+  },
+  {
+    "equipId": 2073,
+    "name": "光明版冕卫",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/royalcrownshield.png",
+    "sampleCount": 225,
+    "playRate": 0.03,
+    "avgPlacement": 4.79,
+    "top4Rate": 47.11,
+    "topRate": 6.22,
+    "recommendedHeroes": [
+      {
+        "heroId": 4554,
+        "name": "盖伦",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_garen.png",
+        "sampleCount": 94
+      },
+      {
+        "heroId": 2561,
+        "name": "内瑟斯",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_nasus.png",
+        "sampleCount": 51
+      },
+      {
+        "heroId": 2555,
+        "name": "俄洛伊",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_illaoi.png",
+        "sampleCount": 21
+      },
+      {
+        "heroId": 4569,
+        "name": "约里克",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yorick.png",
+        "sampleCount": 15
+      },
+      {
+        "heroId": 4562,
+        "name": "希瓦娜",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_shyvana.png",
+        "sampleCount": 12
+      }
+    ]
+  },
+  {
+    "equipId": 2075,
+    "name": "光明版莫雷洛秘典",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2564.png",
+    "sampleCount": 213,
+    "playRate": 0.03,
+    "avgPlacement": 4.55,
+    "top4Rate": 49.3,
+    "topRate": 7.98,
+    "recommendedHeroes": [
+      {
+        "heroId": 2570,
+        "name": "萨勒芬妮",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_seraphine_change02.png",
+        "sampleCount": 91
+      },
+      {
+        "heroId": 2563,
+        "name": "烈娜塔·戈拉斯克",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_renata.png",
+        "sampleCount": 54
+      },
+      {
+        "heroId": 4561,
+        "name": "梅尔",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_mel.png",
+        "sampleCount": 29
+      },
+      {
+        "heroId": 2569,
+        "name": "萨勒芬妮",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_seraphine_change01.png",
+        "sampleCount": 13
+      },
+      {
+        "heroId": 4558,
+        "name": "凯尔",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_kayle.png",
+        "sampleCount": 10
+      }
+    ]
+  },
+  {
+    "equipId": 2072,
+    "name": "光明版大天使之杖",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2561.png",
+    "sampleCount": 192,
+    "playRate": 0.02,
+    "avgPlacement": 3.94,
+    "top4Rate": 58.33,
+    "topRate": 15.1,
+    "recommendedHeroes": [
+      {
+        "heroId": 2561,
+        "name": "内瑟斯",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_nasus.png",
+        "sampleCount": 50
+      },
+      {
+        "heroId": 2563,
+        "name": "烈娜塔·戈拉斯克",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_renata.png",
+        "sampleCount": 42
+      },
+      {
+        "heroId": 4558,
+        "name": "凯尔",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_kayle.png",
+        "sampleCount": 41
+      },
+      {
+        "heroId": 2570,
+        "name": "萨勒芬妮",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_seraphine_change02.png",
+        "sampleCount": 15
+      },
+      {
+        "heroId": 4561,
+        "name": "梅尔",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_mel.png",
+        "sampleCount": 6
+      }
+    ]
+  },
+  {
+    "equipId": 2077,
+    "name": "光明版圣盾使的誓约",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2566.png",
+    "sampleCount": 188,
+    "playRate": 0.02,
+    "avgPlacement": 4.73,
+    "top4Rate": 47.34,
+    "topRate": 7.98,
+    "recommendedHeroes": [
+      {
+        "heroId": 2555,
+        "name": "俄洛伊",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_illaoi.png",
+        "sampleCount": 54
+      },
+      {
+        "heroId": 4554,
+        "name": "盖伦",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_garen.png",
+        "sampleCount": 52
+      },
+      {
+        "heroId": 4562,
+        "name": "希瓦娜",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_shyvana.png",
+        "sampleCount": 19
+      },
+      {
+        "heroId": 4569,
+        "name": "约里克",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yorick.png",
+        "sampleCount": 16
+      },
+      {
+        "heroId": 2561,
+        "name": "内瑟斯",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_nasus.png",
+        "sampleCount": 10
+      }
+    ]
+  },
+  {
+    "equipId": 6071,
+    "name": "卢登的激荡",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/luden_s_tempest.png",
+    "sampleCount": 176,
+    "playRate": 0.02,
+    "avgPlacement": 4.49,
+    "top4Rate": 47.73,
+    "topRate": 13.07,
+    "recommendedHeroes": [
+      {
+        "heroId": 4561,
+        "name": "梅尔",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_mel.png",
+        "sampleCount": 20
+      },
+      {
+        "heroId": 4558,
+        "name": "凯尔",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_kayle.png",
+        "sampleCount": 15
+      },
+      {
+        "heroId": 4568,
+        "name": "永恩",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yone.png",
+        "sampleCount": 13
+      },
+      {
+        "heroId": 2570,
+        "name": "萨勒芬妮",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_seraphine_change02.png",
+        "sampleCount": 12
+      },
+      {
+        "heroId": 4567,
+        "name": "亚索",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yasuo.png",
+        "sampleCount": 12
+      }
+    ]
+  },
+  {
+    "equipId": 6086,
+    "name": "巫妖之祸",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/lich_bane.png",
+    "sampleCount": 168,
+    "playRate": 0.02,
+    "avgPlacement": 4.29,
+    "top4Rate": 52.38,
+    "topRate": 14.29,
+    "recommendedHeroes": [
+      {
+        "heroId": 4561,
+        "name": "梅尔",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_mel.png",
+        "sampleCount": 29
+      },
+      {
+        "heroId": 4558,
+        "name": "凯尔",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_kayle.png",
+        "sampleCount": 17
+      },
+      {
+        "heroId": 2563,
+        "name": "烈娜塔·戈拉斯克",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_renata.png",
+        "sampleCount": 16
+      },
+      {
+        "heroId": 2570,
+        "name": "萨勒芬妮",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_seraphine_change02.png",
+        "sampleCount": 15
+      },
+      {
+        "heroId": 5558,
+        "name": "奈德丽",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_nidalee.png",
+        "sampleCount": 12
+      }
+    ]
+  },
+  {
+    "equipId": 2065,
+    "name": "光明版红霸符",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2554.png",
+    "sampleCount": 161,
+    "playRate": 0.02,
+    "avgPlacement": 4.89,
+    "top4Rate": 39.13,
+    "topRate": 6.21,
+    "recommendedHeroes": [
+      {
+        "heroId": 4558,
+        "name": "凯尔",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_kayle.png",
+        "sampleCount": 55
+      },
+      {
+        "heroId": 4561,
+        "name": "梅尔",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_mel.png",
+        "sampleCount": 18
+      },
+      {
+        "heroId": 2570,
+        "name": "萨勒芬妮",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_seraphine_change02.png",
+        "sampleCount": 16
+      },
+      {
+        "heroId": 4557,
+        "name": "金克丝",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_jinx.png",
+        "sampleCount": 11
+      },
+      {
+        "heroId": 2551,
+        "name": "艾希",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_ashe.png",
+        "sampleCount": 10
+      }
+    ]
+  },
+  {
+    "equipId": 2062,
+    "name": "光明版夜之锋刃",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2551.png",
+    "sampleCount": 159,
+    "playRate": 0.02,
+    "avgPlacement": 4.88,
+    "top4Rate": 45.91,
+    "topRate": 7.55,
+    "recommendedHeroes": [
+      {
+        "heroId": 4568,
+        "name": "永恩",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yone.png",
+        "sampleCount": 47
+      },
+      {
+        "heroId": 5557,
+        "name": "莫德凯撒",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_mordekaiser.png",
+        "sampleCount": 43
+      },
+      {
+        "heroId": 4567,
+        "name": "亚索",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yasuo.png",
+        "sampleCount": 41
+      },
+      {
+        "heroId": 4572,
+        "name": "永恩",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yone.png",
+        "sampleCount": 6
+      },
+      {
+        "heroId": 7552,
+        "name": "史密奇",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_smeech.png",
+        "sampleCount": 4
+      }
+    ]
+  },
+  {
+    "equipId": 2063,
+    "name": "光明版汲取剑",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2552.png",
+    "sampleCount": 157,
+    "playRate": 0.02,
+    "avgPlacement": 4.48,
+    "top4Rate": 48.41,
+    "topRate": 15.92,
+    "recommendedHeroes": [
+      {
+        "heroId": 2561,
+        "name": "内瑟斯",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_nasus.png",
+        "sampleCount": 53
+      },
+      {
+        "heroId": 4567,
+        "name": "亚索",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yasuo.png",
+        "sampleCount": 29
+      },
+      {
+        "heroId": 4568,
+        "name": "永恩",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yone.png",
+        "sampleCount": 26
+      },
+      {
+        "heroId": 5557,
+        "name": "莫德凯撒",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_mordekaiser.png",
+        "sampleCount": 20
+      },
+      {
+        "heroId": 2564,
+        "name": "雷克顿",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_renekton.png",
+        "sampleCount": 7
+      }
+    ]
+  },
+  {
+    "equipId": 2060,
+    "name": "光明版海克斯科技枪刃",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2549.png",
+    "sampleCount": 154,
+    "playRate": 0.02,
+    "avgPlacement": 4.42,
+    "top4Rate": 50,
+    "topRate": 12.34,
+    "recommendedHeroes": [
+      {
+        "heroId": 2563,
+        "name": "烈娜塔·戈拉斯克",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_renata.png",
+        "sampleCount": 58
+      },
+      {
+        "heroId": 4558,
+        "name": "凯尔",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_kayle.png",
+        "sampleCount": 32
+      },
+      {
+        "heroId": 2570,
+        "name": "萨勒芬妮",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_seraphine_change02.png",
+        "sampleCount": 16
+      },
+      {
+        "heroId": 5557,
+        "name": "莫德凯撒",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_mordekaiser.png",
+        "sampleCount": 11
+      },
+      {
+        "heroId": 2551,
+        "name": "艾希",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_ashe.png",
+        "sampleCount": 6
+      }
+    ]
+  },
+  {
+    "equipId": 2078,
+    "name": "光明版适应性头盔",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/jakshotheprotean.png",
+    "sampleCount": 139,
+    "playRate": 0.02,
+    "avgPlacement": 4.22,
+    "top4Rate": 56.12,
+    "topRate": 20.14,
+    "recommendedHeroes": [
+      {
+        "heroId": 2563,
+        "name": "烈娜塔·戈拉斯克",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_renata.png",
+        "sampleCount": 31
+      },
+      {
+        "heroId": 2570,
+        "name": "萨勒芬妮",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_seraphine_change02.png",
+        "sampleCount": 21
+      },
+      {
+        "heroId": 2555,
+        "name": "俄洛伊",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_illaoi.png",
+        "sampleCount": 15
+      },
+      {
+        "heroId": 4561,
+        "name": "梅尔",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_mel.png",
+        "sampleCount": 12
+      },
+      {
+        "heroId": 7559,
+        "name": "娑娜",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_sona_heartsteel.png",
+        "sampleCount": 8
+      }
+    ]
+  },
+  {
+    "equipId": 6079,
+    "name": "视界专注",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/horizon_focus.png",
+    "sampleCount": 125,
+    "playRate": 0.02,
+    "avgPlacement": 4.42,
+    "top4Rate": 51.2,
+    "topRate": 15.2,
+    "recommendedHeroes": [
+      {
+        "heroId": 3557,
+        "name": "加里奥",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_galio.png",
+        "sampleCount": 22
+      },
+      {
+        "heroId": 3558,
+        "name": "奎桑提",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_ksante.png",
+        "sampleCount": 19
+      },
+      {
+        "heroId": 4551,
+        "name": "阿利斯塔",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_alistar.png",
+        "sampleCount": 14
+      },
+      {
+        "heroId": 3552,
+        "name": "布隆",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_braum.png",
+        "sampleCount": 11
+      },
+      {
+        "heroId": 3551,
+        "name": "阿木木",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_amumu.png",
+        "sampleCount": 6
+      }
+    ]
+  },
+  {
+    "equipId": 9475,
+    "name": "异兽绘卷",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/s19_scrollofthebeast.png",
+    "sampleCount": 120,
+    "playRate": 0.01,
+    "avgPlacement": 3.62,
+    "top4Rate": 69.17,
+    "topRate": 18.33,
+    "recommendedHeroes": [
+      {
+        "heroId": 5555,
+        "name": "李青",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_leesin.png",
+        "sampleCount": 50
+      },
+      {
+        "heroId": 4566,
+        "name": "霞",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_xayah.png",
+        "sampleCount": 37
+      },
+      {
+        "heroId": 7551,
+        "name": "迦娜",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_janna.png",
+        "sampleCount": 29
+      },
+      {
+        "heroId": 4565,
+        "name": "孙悟空",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_wukong.png",
+        "sampleCount": 4
+      }
+    ]
+  },
+  {
+    "equipId": 2047,
+    "name": "金锅锅冠冕",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/tactician_s_shield.png",
+    "sampleCount": 96,
+    "playRate": 0.01,
+    "avgPlacement": 4.3,
+    "top4Rate": 51.04,
+    "topRate": 21.88,
+    "recommendedHeroes": [
+      {
+        "heroId": 3558,
+        "name": "奎桑提",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_ksante.png",
+        "sampleCount": 13
+      },
+      {
+        "heroId": 1558,
+        "name": "奥拉夫",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_olaf.png",
+        "sampleCount": 8
+      },
+      {
+        "heroId": 3554,
+        "name": "巴德",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_bard.png",
+        "sampleCount": 7
+      },
+      {
+        "heroId": 1554,
+        "name": "凯南",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_kennen.png",
+        "sampleCount": 6
+      },
+      {
+        "heroId": 1553,
+        "name": "凯隐",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_kayn.png",
+        "sampleCount": 5
+      }
+    ]
+  },
+  {
+    "equipId": 1008,
+    "name": "金铲铲",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/1008.png",
+    "sampleCount": 81,
+    "playRate": 0.01,
+    "avgPlacement": 5.25,
+    "top4Rate": 37.04,
+    "topRate": 6.17,
+    "recommendedHeroes": [
+      {
+        "heroId": 5564,
+        "name": "崔斯特",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_twistedfate.png",
+        "sampleCount": 8
+      },
+      {
+        "heroId": 3554,
+        "name": "巴德",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_bard.png",
+        "sampleCount": 6
+      },
+      {
+        "heroId": 4559,
+        "name": "蕾欧娜",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_leona.png",
+        "sampleCount": 6
+      },
+      {
+        "heroId": 2563,
+        "name": "烈娜塔·戈拉斯克",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_renata.png",
+        "sampleCount": 4
+      },
+      {
+        "heroId": 4561,
+        "name": "梅尔",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_mel.png",
+        "sampleCount": 4
+      }
+    ]
+  },
+  {
+    "equipId": 1010,
+    "name": "金锅锅",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/frying_pan.png",
+    "sampleCount": 64,
+    "playRate": 0.01,
+    "avgPlacement": 5.94,
+    "top4Rate": 23.44,
+    "topRate": 4.69,
+    "recommendedHeroes": [
+      {
+        "heroId": 5564,
+        "name": "崔斯特",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_twistedfate.png",
+        "sampleCount": 7
+      },
+      {
+        "heroId": 2570,
+        "name": "萨勒芬妮",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_seraphine_change02.png",
+        "sampleCount": 6
+      },
+      {
+        "heroId": 3554,
+        "name": "巴德",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_bard.png",
+        "sampleCount": 6
+      },
+      {
+        "heroId": 1556,
+        "name": "莉莉娅",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_lillia.png",
+        "sampleCount": 5
+      },
+      {
+        "heroId": 4561,
+        "name": "梅尔",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_mel.png",
+        "sampleCount": 4
+      }
+    ]
+  },
+  {
+    "equipId": 2061,
+    "name": "光明版朔极之矛",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2550.png",
+    "sampleCount": 63,
+    "playRate": 0.01,
+    "avgPlacement": 4.9,
+    "top4Rate": 46.03,
+    "topRate": 4.76,
+    "recommendedHeroes": [
+      {
+        "heroId": 2563,
+        "name": "烈娜塔·戈拉斯克",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_renata.png",
+        "sampleCount": 20
+      },
+      {
+        "heroId": 4561,
+        "name": "梅尔",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_mel.png",
+        "sampleCount": 9
+      },
+      {
+        "heroId": 2570,
+        "name": "萨勒芬妮",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_seraphine_change02.png",
+        "sampleCount": 7
+      },
+      {
+        "heroId": 4566,
+        "name": "霞",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_xayah.png",
+        "sampleCount": 5
+      },
+      {
+        "heroId": 5567,
+        "name": "泽丽",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_zeri.png",
+        "sampleCount": 3
+      }
+    ]
+  },
+  {
+    "equipId": 2080,
+    "name": "光明版棘刺背心",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2569.png",
+    "sampleCount": 45,
+    "playRate": 0.01,
+    "avgPlacement": 4.76,
+    "top4Rate": 44.44,
+    "topRate": 4.44,
+    "recommendedHeroes": [
+      {
+        "heroId": 4562,
+        "name": "希瓦娜",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_shyvana.png",
+        "sampleCount": 10
+      },
+      {
+        "heroId": 4554,
+        "name": "盖伦",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_garen.png",
+        "sampleCount": 7
+      },
+      {
+        "heroId": 4569,
+        "name": "约里克",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yorick.png",
+        "sampleCount": 6
+      },
+      {
+        "heroId": 2555,
+        "name": "俄洛伊",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_illaoi.png",
+        "sampleCount": 4
+      },
+      {
+        "heroId": 2561,
+        "name": "内瑟斯",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_nasus.png",
+        "sampleCount": 4
+      }
+    ]
+  },
+  {
+    "equipId": 2090,
+    "name": "光明版水银",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2579.png",
+    "sampleCount": 44,
+    "playRate": 0.01,
+    "avgPlacement": 4.91,
+    "top4Rate": 40.91,
+    "topRate": 11.36,
+    "recommendedHeroes": [
+      {
+        "heroId": 5557,
+        "name": "莫德凯撒",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_mordekaiser.png",
+        "sampleCount": 12
+      },
+      {
+        "heroId": 4567,
+        "name": "亚索",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yasuo.png",
+        "sampleCount": 8
+      },
+      {
+        "heroId": 4568,
+        "name": "永恩",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yone.png",
+        "sampleCount": 7
+      },
+      {
+        "heroId": 2551,
+        "name": "艾希",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_ashe.png",
+        "sampleCount": 3
+      },
+      {
+        "heroId": 4558,
+        "name": "凯尔",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_kayle.png",
+        "sampleCount": 3
+      }
+    ]
+  },
+  {
+    "equipId": 2084,
+    "name": "光明版薄暮法袍",
+    "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/equinox.png",
+    "sampleCount": 43,
+    "playRate": 0.01,
+    "avgPlacement": 4.79,
+    "top4Rate": 48.84,
+    "topRate": 6.98,
+    "recommendedHeroes": [
+      {
+        "heroId": 4562,
+        "name": "希瓦娜",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_shyvana.png",
+        "sampleCount": 13
+      },
+      {
+        "heroId": 2555,
+        "name": "俄洛伊",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_illaoi.png",
+        "sampleCount": 9
+      },
+      {
+        "heroId": 2564,
+        "name": "雷克顿",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_renekton.png",
+        "sampleCount": 6
+      },
+      {
+        "heroId": 4554,
+        "name": "盖伦",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_garen.png",
+        "sampleCount": 6
+      },
+      {
+        "heroId": 4559,
+        "name": "蕾欧娜",
+        "picture": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_leona.png",
+        "sampleCount": 2
+      }
+    ]
+  }
+]

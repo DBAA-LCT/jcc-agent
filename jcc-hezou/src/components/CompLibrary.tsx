@@ -1,5 +1,6 @@
 import { useMemo, useState } from 'react'
 import { allTags, compRows, COMP_SORTS, type CompSort } from '../engine/generic.ts'
+import { META } from '../engine/dataset.ts'
 import { compPower } from '../engine/power.ts'
 import { costClass, pct, tierClass } from '../lib/ui.ts'
 import type { Comp } from '../types.ts'
@@ -54,7 +55,9 @@ export function CompLibrary() {
       <section className="panel">
         <div className="panel-head">
           <h2>全部阵容 · {rows.length} 套</h2>
-          <span className="muted small">强度按平均名次 / 前四率 / 登顶率重算，热度按登场率单列</span>
+          <span className="muted small">
+            评级取自金铲铲大数据 dataj.cc v{META.lineupScope?.authoritativeVersion ?? '-'}（{META.lineupScope?.battleCount?.toLocaleString() ?? '-'} 局），热度按登场率单列
+          </span>
         </div>
         <div className="gen-toolbar">
           <input

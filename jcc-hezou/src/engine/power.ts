@@ -1,17 +1,17 @@
 /**
- * 阵容战力评级：DataTFT 自带的 S/A/B/C/D 和 score 都偏「热度」，
- * 和实战强弱对不上（前四 76%、登顶 52.9% 的「心之钢 琴女」连 score 都是空）。
- * 这里只用实战结果算强度，另给热度分，两个维度分开，不混为一谈。
+ * 阵容战力评级：以 dataj.cc（金铲铲大数据）当前版本的权威 SABC 为准，
+ * 官方分档直接展示；再用实战结果算 0~100 强度分，用于同档内排序。
+ * 热度分单列（登场率归一），不混进强度，避免「最热」被当成「最强」。
  */
 import { COMPS } from './dataset.ts'
 import type { Comp } from '../types.ts'
 
 export interface Power {
-  /** 强度分 0~100，越高越强 */
+  /** 强度分 0~100，越高越强（同档内细分排序用） */
   score: number
-  /** 重算评级 S/A/B/C/D */
+  /** 权威评级 S/A/B/C/D（dataj.cc 当前版本） */
   tier: string
-  /** 出场率极低（几十局以内），样本不足 */
+  /** 样本极少，波动大 */
   lowSample: boolean
   /** 登场率（%），代表热度 */
   playRate: number
@@ -29,12 +29,15 @@ export const MAX_PLAY_RATE = Math.max(
   ...COMPS.map((c) => statOf(c)?.play_rate_pct ?? 0),
 )
 
-/** 登场率低于 0.01%（约 47 局 / 47 万局）才算样本不足；0.06% 已有约 280 局，足够可信 */
+/** 低于 300 局或登场率 <0.01% 视为样本偏少 */
+export const MIN_SAMPLE = 300
 export const LOW_SAMPLE_PLAY = 0.01
 
+const TIER_BASE: Record<string, number> = { S: 75, A: 60, B: 45, C: 30, D: 15 }
+
 /**
- * 强度分 = 平均名次 40% + 前四率 30% + 登顶率 30%（登顶率按 2.2 倍放大后封顶 100）。
- * 登场率不参与打折：冷门不等于弱，只在样本极低时向均值温和收缩。
+ * 强度分 = 权威档位基准分 + 实战细分（平均名次 40% + 前四率 30% + 登顶率 30%）。
+ * 这样既和权威 SABC 完全一致，又能在同档内按均名/前四/登顶排出先后。
  */
 export function compPower(comp: Comp, maxPlayRate = MAX_PLAY_RATE): Power {
   const stat = statOf(comp)
@@ -45,14 +48,11 @@ export function compPower(comp: Comp, maxPlayRate = MAX_PLAY_RATE): Power {
   const play = clamp(stat.play_rate_pct ?? 0, 0, 100)
 
   const placePart = ((9 - place) / 8) * 100
-  let score = placePart * 0.4 + top4 * 0.3 + Math.min(100, win * 2.2) * 0.3
+  const detail = placePart * 0.4 + top4 * 0.3 + Math.min(100, win * 2.2) * 0.3
+  const tier = stat.tier || (detail >= 60 ? 'S' : detail >= 45 ? 'A' : detail >= 32 ? 'B' : detail >= 18 ? 'C' : 'D')
+  const score = clamp((TIER_BASE[tier] ?? 15) + detail * 0.25, 0, 100)
+  const lowSample = (comp.sampleCount !== undefined && comp.sampleCount < MIN_SAMPLE) || play < LOW_SAMPLE_PLAY
 
-  const lowSample = play < LOW_SAMPLE_PLAY
-  // 几场对局的偶然高分向均值收缩，但不封顶成 C/D，避免误杀低登场率的真版本答案
-  if (lowSample) score = 45 + (score - 45) * 0.6
-  score = clamp(score, 0, 100)
-
-  const tier = score >= 60 ? 'S' : score >= 45 ? 'A' : score >= 32 ? 'B' : score >= 18 ? 'C' : 'D'
   return { score, tier, lowSample, playRate: play, heat: clamp((play / maxPlayRate) * 100, 0, 100) }
 }
 

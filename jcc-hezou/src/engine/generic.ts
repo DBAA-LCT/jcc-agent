@@ -3,7 +3,7 @@
  * - 阵容库：按实战强度（默认）、热度、前四率、登顶率排序，支持筛选
  * - 手牌配阵：点选已有棋子，按重合度 + 强度找最贴近的阵容，并给出缺口清单
  */
-import { COMPS, TRAIT_BY_KEY, UNIT_BY_ID } from './dataset.ts'
+import { COMPS, META, TRAIT_BY_KEY, UNIT_BY_ID } from './dataset.ts'
 import { MODEL } from './model.ts'
 import { place, type PhaseBoard } from './phases.ts'
 import { compPower, type Power } from './power.ts'
@@ -32,7 +32,7 @@ export interface CompFilter {
 
 const statOf = (comp: Comp) => comp.stats.grandmaster ?? comp.stats.challenger
 const nameOf = (id: number) => UNIT_BY_ID.get(id)?.name ?? ''
-const UNIT_BY_NAME = new Map([...UNIT_BY_ID.values()].map((u) => [u.name, u]))
+const UNIT_BY_KEY = new Map([...UNIT_BY_ID.values()].map((u) => [u.key, u]))
 
 const SORT_LABEL: Record<CompSort, string> = {
   power: '强度',
@@ -88,7 +88,7 @@ function toRow(comp: Comp): CompRow {
     comp,
     power: compPower(comp),
     units,
-    carryUnit: units.find((u) => u.name === comp.carry),
+    carryUnit: UNIT_BY_KEY.get(comp.carry ?? ''),
     traits: coreTraits(comp),
   }
 }
@@ -149,7 +149,7 @@ export function matchHand(hand: number[], opts: { limit?: number; sort?: 'fit' |
       .map((id) => ({ id, name: nameOf(id), cost: UNIT_BY_ID.get(id)?.cost ?? 0 }))
       .sort((a, b) => b.cost - a.cost || a.id - b.id)
     const power = compPower(comp)
-    const carryId = UNIT_BY_NAME.get(comp.carry ?? '')?.id
+    const carryId = UNIT_BY_KEY.get(comp.carry ?? '')?.id
     const haveWeight = have.reduce((s, id) => s + 1 + (UNIT_BY_ID.get(id)?.cost ?? 1) * 0.35, 0)
     const totalWeight = ids.reduce((s, id) => s + 1 + (UNIT_BY_ID.get(id)?.cost ?? 1) * 0.35, 0)
     const ratio = ids.length ? have.length / ids.length : 0
@@ -172,21 +172,45 @@ export function allTags(): string[] {
   return [...new Set(COMPS.flatMap((c) => c.tags))].sort()
 }
 
-/** 把任意现成阵容排成 4 排蜂巢站位图，复用合奏模式的棋盘布局算法 */
+/** 把任意现成阵容排成 4 排蜂巢站位图：优先用权威实战站位，缺失时回退到布局算法 */
 export function compPhaseBoard(comp: Comp): PhaseBoard {
+  const items = new Map<number, number[]>()
+  for (const ch of comp.champions) if (ch.items.length) items.set(ch.id, ch.items)
+  const carryId = UNIT_BY_KEY.get(comp.carry ?? '')?.id
+
+  if (comp.positions?.length) {
+    const units = comp.positions.map((p) => ({
+      id: p.id,
+      row: p.row,
+      col: p.col,
+      role: (p.id === carryId
+        ? '主C'
+        : items.has(p.id)
+          ? (p.row < 2 ? '主坦' : '副C')
+          : '功能') as BoardRole,
+      hezou: false,
+      items: items.get(p.id) ?? [],
+    }))
+    const ver = META.lineupScope?.authoritativeVersion ?? ''
+    return {
+      key: 'late',
+      level: comp.champions.length,
+      title: `${comp.title} · 实战站位`,
+      desc: `站位与装备来自金铲铲大数据 ${ver} 实战统计，主 C ${UNIT_BY_ID.get(carryId ?? -1)?.name ?? comp.carry}，可按对手微调。`,
+      units,
+    }
+  }
+
   const ids = comp.champions
     .map((c) => MODEL.idxOf.get(c.id))
     .filter((i): i is number => i !== undefined)
-  const items = new Map<number, number[]>()
-  for (const ch of comp.champions) if (ch.items.length) items.set(ch.id, ch.items)
   const roles = new Map<number, BoardRole>()
-  const carryId = UNIT_BY_NAME.get(comp.carry ?? '')?.id
   if (carryId !== undefined) roles.set(carryId, '主C')
   return {
     key: 'late',
     level: comp.champions.length,
     title: `${comp.title} · 站位参考`,
-    desc: `主 C ${comp.carry || '输出核心'}，装备按 DataTFT 统计口径；前排靠中线、后排靠底角，可按对手微调。`,
+    desc: `主 C ${comp.carry || '输出核心'}，前排靠中线、后排靠底角，可按对手微调。`,
     units: place(ids, new Set(), comp.champions.length, items, roles),
   }
 }
