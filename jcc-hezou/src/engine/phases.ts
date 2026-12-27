@@ -100,7 +100,7 @@ const BACK_COLS = [1, 5, 3, 2, 4, 0, 6]
  * 给一组棋子排站位：按前后排分开，各自按角色和强度排序后填进列位。
  * 主坦居中、主 C / 副 C 占后排两角，其余按强度往中间填。
  */
-function place(
+export function place(
   ids: number[],
   hezou: Set<number>,
   level: number,

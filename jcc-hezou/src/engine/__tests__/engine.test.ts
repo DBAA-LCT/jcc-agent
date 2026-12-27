@@ -5,6 +5,7 @@ import { BoardState } from '../board.ts'
 import { fixedLineup, findGroups, rankGroups, recommend } from '../recommend.ts'
 import { countActive, findUnlockBoard, searchUnlockBoard } from '../unlock.ts'
 import { buildPhaseBoards } from '../phases.ts'
+import { compPower } from '../power.ts'
 import { ANCHOR_TITLE, W } from '../weights.ts'
 import type { Board, Recommendation, StageKey } from '../../types.ts'
 
@@ -450,23 +451,24 @@ describe('推荐引擎', () => {
     }
   })
 
-  it('备选阵容：战力评级按实战数据重算，和 DataTFT 自带的分档可以不同', () => {
-    const byTitle = new Map(COMPS.map((c) => [c.title, c]))
-    const rec = recommend(groupPool(25))
-    // 「海之歌艾希」前四 58%、登顶 15%、登场率最高，应重算到 S；DataTFT 原评级是 A
-    const high = rec.alternatives.find((a) => byTitle.get(COMPS.find((c) => c.id === a.compId)!.title)?.title.includes('海之歌'))
-    const comp = high ? COMPS.find((c) => c.id === high.compId)! : null
-    if (comp && high) {
-      expect(comp.tier).toBe('A')
-      expect(high.tier).toBe('S')
-      expect(high.power).toBeGreaterThan(40)
-    }
-    // 登场率极低（几场对局）的阵容被打上样本少标记
+  it('战力评级按实战结果重算，不再被 DataTFT 的热度分带偏', () => {
+    const ranked = [...COMPS].sort((a, b) => compPower(b).score - compPower(a).score)
+    // 「心之钢 琴女」前四 76%、登顶 52.9%、平均名次 2.75，是真正的版本答案
+    const best = ranked[0]
+    expect(best.title).toContain('心之钢 琴女')
+    expect(compPower(best).tier).toBe('S')
+    expect(compPower(best).lowSample).toBe(false)
+    // DataTFT 榜单里它没有 score（掉榜保底补进来），旧口径会把它埋掉
+    expect(best.score).toBeNull()
+    // 最热门的是「爵士乐凯尔」，和最强不是同一套：强度与热度必须分开
+    const hottest = [...COMPS].sort(
+      (a, b) => (b.stats.grandmaster?.play_rate_pct ?? 0) - (a.stats.grandmaster?.play_rate_pct ?? 0),
+    )[0]
+    expect(hottest.title).toBe('爵士乐凯尔')
+    expect(hottest.id).not.toBe(best.id)
+    // 登场率极低（几场对局）的阵容仍标样本少
     const kat = COMPS.find((c) => c.title.includes('赌卡特琳娜'))
-    if (kat) {
-      const alt = rec.alternatives.find((a) => a.compId === kat.id)
-      if (alt) expect(alt.lowSample).toBe(true)
-    }
+    if (kat) expect(compPower(kat).lowSample).toBe(true)
   })
 })
 

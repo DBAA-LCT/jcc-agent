@@ -2101,3 +2101,498 @@ details.panel[open] > summary {
     bottom: var(--s-3);
   }
 }
+
+/* ---- 通用模式：顶部模式切换 / 阵容库 / 手牌配阵 ---------------------------------- */
+.app-modes {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--s-3);
+  max-width: 1380px;
+  margin: 0 auto var(--s-4);
+  padding: 0 var(--s-4);
+}
+.app-modes button {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+  padding: var(--s-3) var(--s-4);
+  border: 1px solid var(--line);
+  border-radius: var(--r-md);
+  background: var(--panel);
+  color: var(--text-2);
+  cursor: pointer;
+  text-align: left;
+  transition: border-color var(--t), background var(--t), color var(--t), transform var(--t-fast);
+}
+.app-modes button:hover {
+  border-color: var(--line-2);
+  background: var(--panel-2);
+  color: var(--text);
+}
+.app-modes button:active {
+  transform: translateY(1px);
+}
+.app-modes button.on {
+  border-color: var(--gold);
+  background: color-mix(in srgb, var(--gold) 12%, var(--panel));
+  color: var(--gold-2);
+  box-shadow: var(--glow-gold);
+}
+.app-modes button b {
+  font-size: 14px;
+  font-weight: 600;
+}
+.app-modes button span {
+  font-size: 11px;
+  color: var(--muted);
+}
+.app-modes button.on span {
+  color: var(--text-2);
+}
+
+.gen-layout {
+  max-width: 1380px;
+  margin: 0 auto;
+  padding: 0 var(--s-4) var(--s-8);
+}
+.gen-page {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-4);
+}
+.center {
+  text-align: center;
+  padding: var(--s-6) 0;
+}
+
+.wind-cards {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--s-3);
+}
+.wind-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-2);
+  padding: var(--s-4);
+  border: 1px solid var(--line);
+  border-radius: var(--r-lg);
+  background: var(--panel);
+}
+.wind-card:first-child {
+  border-color: color-mix(in srgb, var(--gold) 50%, var(--line));
+}
+.wind-label {
+  font-size: 11px;
+  letter-spacing: 0.04em;
+  color: var(--gold-2);
+}
+.wind-main {
+  display: flex;
+  align-items: center;
+  gap: var(--s-2);
+  font-size: 17px;
+}
+
+.gen-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--s-3);
+  margin-bottom: var(--s-4);
+}
+.gen-search {
+  flex: 1 1 220px;
+  min-width: 0;
+  padding: 8px 12px;
+  border: 1px solid var(--line);
+  border-radius: var(--r-sm);
+  background: var(--bg-2);
+  color: var(--text);
+  font-size: 13px;
+  outline: none;
+  transition: border-color var(--t);
+}
+.gen-search:focus {
+  border-color: var(--gold);
+}
+.gen-search::placeholder {
+  color: var(--muted-2);
+}
+.gen-sorts,
+.gen-filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--s-1);
+}
+.gen-sorts {
+  padding: 3px;
+  border: 1px solid var(--line);
+  border-radius: var(--r-sm);
+  background: var(--bg-2);
+}
+.gen-sorts button {
+  padding: 5px 11px;
+  border: 0;
+  border-radius: 4px;
+  background: transparent;
+  color: var(--muted);
+  font-size: 12px;
+  cursor: pointer;
+  transition: background var(--t), color var(--t);
+}
+.gen-sorts button:hover {
+  color: var(--text);
+}
+.gen-sorts button.on {
+  background: var(--panel-3);
+  color: var(--gold-2);
+}
+.gen-filters select {
+  padding: 6px 10px;
+  border: 1px solid var(--line);
+  border-radius: var(--r-sm);
+  background: var(--bg-2);
+  color: var(--text-2);
+  font-size: 12px;
+  cursor: pointer;
+}
+.gen-check {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding-left: var(--s-2);
+  font-size: 12px;
+  color: var(--muted);
+  cursor: pointer;
+}
+.gen-check input {
+  accent-color: var(--gold);
+}
+
+.lib-list,
+.match-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-2);
+}
+.lib-item,
+.match-item {
+  border: 1px solid var(--line);
+  border-radius: var(--r-md);
+  background: var(--panel-2);
+  overflow: hidden;
+  transition: border-color var(--t);
+}
+.lib-item:hover,
+.match-item:hover {
+  border-color: var(--line-2);
+}
+.lib-item.open,
+.match-item.open {
+  border-color: color-mix(in srgb, var(--gold) 55%, var(--line));
+}
+.lib-main,
+.match-main {
+  display: flex;
+  align-items: center;
+  gap: var(--s-4);
+  padding: var(--s-3) var(--s-4);
+}
+.lib-rank {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  flex: none;
+  width: 52px;
+}
+.lib-score {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--gold-2);
+}
+.lib-info,
+.match-info {
+  flex: 1 1 auto;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.lib-title {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--s-2);
+  font-size: 14px;
+}
+.lib-tag {
+  padding: 1px 7px;
+  border-radius: var(--r-sm);
+  background: var(--panel-3);
+  color: var(--muted);
+  font-size: 11px;
+}
+.lib-units {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+.lib-unit {
+  display: inline-flex;
+  border: 1px solid color-mix(in srgb, var(--cost, #666) 65%, transparent);
+  border-radius: 6px;
+  overflow: hidden;
+}
+.lib-heat {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 5px;
+  flex: none;
+  width: 80px;
+}
+.heat-bar {
+  display: block;
+  width: 72px;
+  height: 5px;
+  border-radius: var(--r-pill);
+  background: var(--panel-3);
+  overflow: hidden;
+}
+.heat-bar i {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: var(--gold);
+}
+
+/* 通用阵容详情 */
+.comp-detail {
+  padding: var(--s-4);
+  border-top: 1px solid var(--line);
+  background: var(--panel);
+}
+.comp-detail-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--s-3);
+  margin-bottom: var(--s-2);
+}
+.comp-detail-title {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--s-2);
+  font-size: 15px;
+}
+.detail-tabs {
+  display: flex;
+  gap: var(--s-1);
+  margin: var(--s-3) 0;
+  padding: 3px;
+  border: 1px solid var(--line);
+  border-radius: var(--r-sm);
+  background: var(--bg-2);
+  width: fit-content;
+}
+.detail-tabs button {
+  padding: 6px 14px;
+  border: 0;
+  border-radius: 4px;
+  background: transparent;
+  color: var(--muted);
+  font-size: 12px;
+  cursor: pointer;
+}
+.detail-tabs button.on {
+  background: var(--panel-3);
+  color: var(--gold-2);
+}
+.build-box,
+.guide-box {
+  margin-top: var(--s-3);
+  padding: var(--s-3) var(--s-4);
+  border: 1px solid var(--line);
+  border-radius: var(--r-md);
+  background: var(--panel-2);
+}
+.build-head {
+  display: flex;
+  align-items: center;
+  gap: var(--s-2);
+  margin-bottom: var(--s-2);
+}
+.build-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-2);
+}
+.build-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--s-3);
+}
+.build-items {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-2);
+}
+.guide-box {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-3);
+}
+.guide-step b {
+  color: var(--gold-2);
+  font-size: 13px;
+}
+.guide-step p,
+.guide-step li {
+  margin: 4px 0 0;
+  color: var(--text-2);
+  font-size: 12px;
+  line-height: 1.65;
+}
+.guide-step ul {
+  margin: 4px 0 0;
+  padding-left: 18px;
+}
+
+/* 手牌配阵 */
+.hand-pool {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-3);
+}
+.hand-cost-row {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--s-3);
+}
+.hand-cost-tag {
+  flex: none;
+  width: 36px;
+  padding: 4px 0;
+  border-radius: var(--r-sm);
+  border: 1px solid color-mix(in srgb, var(--cost, #666) 60%, transparent);
+  color: var(--cost, var(--text));
+  font-size: 11px;
+  text-align: center;
+}
+.hand-units {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-2);
+}
+.hand-unit {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding: 3px 8px 3px 3px;
+  border: 1px solid var(--line);
+  border-radius: var(--r-sm);
+  background: var(--panel-2);
+  color: var(--text-2);
+  font-size: 11px;
+  cursor: pointer;
+  transition: border-color var(--t), background var(--t), transform var(--t-fast);
+}
+.hand-unit:hover {
+  border-color: var(--cost, var(--line-2));
+  transform: translateY(-1px);
+}
+.hand-unit.on {
+  border-color: var(--gold);
+  background: color-mix(in srgb, var(--gold) 16%, var(--panel-2));
+  color: var(--gold-2);
+  box-shadow: var(--glow-gold);
+}
+.hand-selected {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--s-2);
+  margin-top: var(--s-4);
+  padding-top: var(--s-3);
+  border-top: 1px solid var(--line);
+}
+.match-fit {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex: none;
+  width: 60px;
+}
+.match-fit b {
+  font-size: 17px;
+  color: var(--gold-2);
+}
+.match-split {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-2) var(--s-4);
+}
+.match-have,
+.match-missing {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px;
+}
+.match-have .chip,
+.match-missing .chip {
+  padding: 2px 8px 2px 2px;
+}
+.match-have .chip:not(:has(img)) {
+  padding-left: 8px;
+}
+.chip.is-owned {
+  border-color: var(--gold);
+  background: color-mix(in srgb, var(--gold) 14%, var(--panel-2));
+}
+
+@media (max-width: 980px) {
+  .wind-cards {
+    grid-template-columns: 1fr;
+  }
+  .lib-main,
+  .match-main {
+    flex-wrap: wrap;
+    gap: var(--s-3);
+  }
+  .lib-heat {
+    width: auto;
+    flex-direction: row;
+    align-items: center;
+  }
+}
+@media (max-width: 600px) {
+  .app-modes {
+    gap: var(--s-2);
+    padding: 0 var(--s-2);
+  }
+  .app-modes button {
+    padding: var(--s-2);
+  }
+  .app-modes button b {
+    font-size: 12px;
+  }
+  .app-modes button span {
+    display: none;
+  }
+  .hand-cost-row {
+    flex-direction: column;
+    gap: var(--s-1);
+  }
+  .gen-toolbar,
+  .gen-filters {
+    gap: var(--s-2);
+  }
+}

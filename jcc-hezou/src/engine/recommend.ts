@@ -287,8 +287,8 @@ const MAX_ALTS = 6
 
 /**
  * 备选阵容：按实战战力优先，让玩家看到强势阵容；同档内再看本局合奏子能复用几个、羁绊有无交集。
- * 战力分用 compPower 算（前四率 + 登顶率 + 平均名次，按登场率打折），不再信 DataTFT 自带的 S/A/B/C/D。
- * 登场率极低的（几场对局的偶然高分）沉到最后，需要专属强化的阵容降权。
+ * 战力分用 compPower 算（平均名次 + 前四率 + 登顶率），不再信 DataTFT 自带的 S/A/B/C/D 与热度分。
+ * 登场率不作为强度折扣，仅几场对局的极低样本沉底。
  */
 function rankAlternatives(pool: number[]): Alternative[] {
   const m = MODEL

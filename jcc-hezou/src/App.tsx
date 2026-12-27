@@ -1,6 +1,8 @@
 import { useCallback, useDeferredValue, useEffect, useMemo, useRef, useState } from 'react'
+import { CompLibrary } from './components/CompLibrary.tsx'
 import { GroupFinder } from './components/GroupFinder.tsx'
 import type { PickerMode } from './components/GroupFinder.tsx'
+import { HandMatcher } from './components/HandMatcher.tsx'
 import { ResultPanel } from './components/ResultPanel.tsx'
 import { GROUPS, HEZOU_CANDIDATES, META, UNITS } from './engine/dataset.ts'
 import { findGroups, rankGroups, recommend } from './engine/recommend.ts'
@@ -30,6 +32,9 @@ export default function App() {
   const groupIds = useMemo(() => new Set(GROUPS.groups.map((g) => g.id)), [])
   const stageKeys = useMemo(() => new Set<string>(STAGES.map((s) => s.key)), [])
 
+  const [appMode, setAppMode] = usePersistedState<'hezou' | 'library' | 'hand'>('jcc-app-mode:v1', 'hezou', (v) =>
+    v === 'hezou' || v === 'library' || v === 'hand' ? v : null,
+  )
   const [mode, setMode] = usePersistedState<PickerMode>('jcc-hezou:mode:v1', 'group', (v) =>
     v === 'group' || v === 'custom' ? v : null,
   )
@@ -117,14 +122,27 @@ export default function App() {
   }, [])
   const scrollToTop = useCallback(() => window.scrollTo({ top: 0, behavior: 'smooth' }), [])
 
+  const HEAD_COPY = {
+    hezou: {
+      title: '合奏十七',
+      sub: `本局合奏组推荐 · ${META.season}「${META.seasonName}」 · 10 级 + 7 费双核（娑娜、史密奇）`,
+    },
+    library: {
+      title: '金铲铲阵容库',
+      sub: `${META.season}「${META.seasonName}」 · 强度与热度分开看，版本最强和最热门一目了然`,
+    },
+    hand: {
+      title: '手牌配阵',
+      sub: `点选已有棋子，自动找最贴近的 ${META.season} 阵容与补牌缺口`,
+    },
+  }[appMode]
+
   return (
     <div className="app">
       <header className="app-head">
         <div>
-          <h1 className="brand">合奏十七</h1>
-          <p className="sub">
-            本局合奏组推荐 · {META.season}「{META.seasonName}」 · 10 级 + 7 费双核（娑娜、史密奇）
-          </p>
+          <h1 className="brand">{HEAD_COPY.title}</h1>
+          <p className="sub">{HEAD_COPY.sub}</p>
         </div>
         <div className="versions">
           {official ? (
@@ -148,6 +166,28 @@ export default function App() {
         </div>
       </header>
 
+      <nav className="app-modes" aria-label="工具模式">
+        {(
+          [
+            ['hezou', '合奏专精', '琴女 / 史密奇路线'],
+            ['library', '阵容库', '强度榜与热度榜'],
+            ['hand', '手牌配阵', '点棋子找路线'],
+          ] as const
+        ).map(([key, label, hint]) => (
+          <button
+            key={key}
+            type="button"
+            className={appMode === key ? 'on' : ''}
+            aria-current={appMode === key ? 'page' : undefined}
+            onClick={() => setAppMode(key)}
+          >
+            <b>{label}</b>
+            <span>{hint}</span>
+          </button>
+        ))}
+      </nav>
+
+      {appMode === 'hezou' ? (
       <main className="layout">
         <GroupFinder
           mode={mode}
@@ -181,15 +221,25 @@ export default function App() {
           pending={pending}
         />
       </main>
+      ) : (
+        <main className="gen-layout">{appMode === 'library' ? <CompLibrary /> : <HandMatcher />}</main>
+      )}
 
       {/* 悬浮工具条：随时回到顶部；手机上结果在下方很远处，再加一个改选棋子 */}
-      {!empty ? (
+      {appMode === 'hezou' && !empty ? (
         <div className={`fab-group ${stacked ? '' : 'desktop'}`}>
           {stacked ? (
             <button type="button" className="fab" onClick={jumpToPicker}>
               改选棋子
             </button>
           ) : null}
+          <button type="button" className="fab top-btn" onClick={scrollToTop} title="回到顶部" aria-label="回到顶部">
+            ↑
+          </button>
+        </div>
+      ) : null}
+      {appMode !== 'hezou' ? (
+        <div className="fab-group desktop">
           <button type="button" className="fab top-btn" onClick={scrollToTop} title="回到顶部" aria-label="回到顶部">
             ↑
           </button>
