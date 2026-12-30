@@ -7,6 +7,7 @@ import { CompDetail } from './CompDetail.tsx'
 import { UnitAvatar } from './UnitAvatar.tsx'
 
 const COSTS = [1, 2, 3, 4, 5]
+const UNIT_BY_KEY = new Map(UNITS.map((u) => [u.key, u]))
 
 /** 手牌配阵：点选场上/备战席已有的棋子，找最贴近的现成阵容并列出缺口 */
 export function HandMatcher() {
@@ -122,7 +123,7 @@ export function HandMatcher() {
                       <span>前四 {pct(st?.top4_rate_pct)}</span>
                       <span>登顶 {pct(st?.win_rate_pct)}</span>
                       <span>登场 {pct(st?.play_rate_pct, 2)}</span>
-                      <span>主 C {m.comp.carry || '—'}</span>
+                      <span>主 C {(UNIT_BY_KEY.get(m.comp.carry ?? '')?.name ?? m.comp.carry) || '—'}</span>
                     </div>
                     {hand.length ? (
                       <div className="match-split">

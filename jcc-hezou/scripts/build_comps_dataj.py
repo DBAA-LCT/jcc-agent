@@ -2,9 +2,12 @@
 """
 把 dataj.cc 权威阵容数据转换成前端 Comp 结构。
 
+注：通用阵容库的主源已切到 jcc.datatft.com（见 scripts/build_comps_jcc.py），
+raw/dataj 的详情现在用于给 jcc 阵容继承实战站位。本脚本仅作旧版对照保留，
+不要再单独运行覆盖 src/data/comps.json。
+
 输入：raw/dataj/{version.json,rank.json,details/*.json,equips.json}
-输出：src/data/comps.json（权威 34 套，供阵容库/手牌配阵/备选阵容）
-      src/data/anchor.json（合奏专精原攻略锚点，从旧 comps.json 拆分保留）
+输出：src/data/comps.json（旧版 dataj 34 套，已不再作为主源）
 """
 import json
 import os

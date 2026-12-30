@@ -108,7 +108,7 @@ export function AlternativeComps({ alts, id }: { alts: Alternative[]; id?: strin
       <div className="panel-head">
         <h2>备选阵容 · 强势优先</h2>
         <span className="muted small">
-          评级取自 dataj.cc v{VER}（{BATTLES} 局）· 紫色角标 = 本局合奏子
+          评级取自 jcc.datatft.com v{VER}（{BATTLES} 局）· 紫色角标 = 本局合奏子
         </span>
       </div>
       <div className="alts">
@@ -116,15 +116,16 @@ export function AlternativeComps({ alts, id }: { alts: Alternative[]; id?: strin
           const comp = COMPS.find((c) => c.id === a.compId)
           if (!comp) return null
           const shared = new Set(a.overlap)
+          const pageUrl = comp.links.datatft_page ?? comp.links.dataj_page
           return (
             <div key={a.compId} className="alt">
               <div className="alt-main">
-                <span className={`badge ${tierClass(a.tier)}`} title={`dataj.cc v${VER} 权威评级 ${comp.tier} · 同档强度分 ${a.power.toFixed(0)}`}>
+                <span className={`badge ${tierClass(a.tier)}`} title={`jcc 评级 v${VER} ${comp.tier} · 同档强度分 ${a.power.toFixed(0)}`}>
                   {a.tier}
                 </span>
                 <div className="alt-title">
-                  {comp.links.dataj_page ? (
-                    <a href={comp.links.dataj_page} target="_blank" rel="noreferrer">
+                  {pageUrl ? (
+                    <a href={pageUrl} target="_blank" rel="noreferrer">
                       {comp.title}
                     </a>
                   ) : (

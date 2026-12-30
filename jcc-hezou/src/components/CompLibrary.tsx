@@ -56,7 +56,7 @@ export function CompLibrary() {
         <div className="panel-head">
           <h2>全部阵容 · {rows.length} 套</h2>
           <span className="muted small">
-            评级取自金铲铲大数据 dataj.cc v{META.lineupScope?.authoritativeVersion ?? '-'}（{META.lineupScope?.battleCount?.toLocaleString() ?? '-'} 局），热度按登场率单列
+            评级取自 jcc.datatft.com v{META.lineupScope?.authoritativeVersion ?? '-'}（{META.lineupScope?.battleCount?.toLocaleString() ?? '-'} 局），热度按登场率单列
           </span>
         </div>
         <div className="gen-toolbar">
@@ -118,7 +118,7 @@ export function CompLibrary() {
                       <span>登顶 {pct(st?.win_rate_pct)}</span>
                       <span>登场 {pct(st?.play_rate_pct, 2)}</span>
                       <span>名次 {st?.avg_place?.toFixed(2) ?? '—'}</span>
-                      <span>主 C {r.comp.carry || '—'}</span>
+                      <span>主 C {(r.carryUnit?.name ?? r.comp.carry) || '—'}</span>
                       {r.traits.length ? <span>{r.traits.join(' / ')}</span> : null}
                     </div>
                     <div className="lib-units">

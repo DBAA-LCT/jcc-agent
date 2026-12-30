@@ -389,7 +389,7 @@ describe('推荐引擎', () => {
 
   it('附带最接近的现成阵容：从权威阵容库里挑共用棋子最多的一套；不可玩的池子没有', () => {
     const rec = recommend(groupPool(40))
-    expect(COMPS.find((c) => c.id === rec.nearest?.compId)?.title).toContain('琴女17')
+    expect(COMPS.find((c) => c.id === rec.nearest?.compId)?.title).toContain('心之钢 琴女')
     expect(rec.nearest?.shared).toBeGreaterThanOrEqual(5)
     expect(rec.nearest?.total).toBe(boardOf(rec, 'lv10').units.length)
     expect(recommend([idOf('盖伦')]).nearest).toBeNull()
@@ -450,28 +450,29 @@ describe('推荐引擎', () => {
     }
   })
 
-  it('战力评级与权威版本 dataj.cc 一致，最强与最热分开', () => {
+  it('战力评级与 jcc 权威榜一致，强度与热度分开算', () => {
     const ranked = [...COMPS].sort((a, b) => compPower(b).score - compPower(a).score)
-    // 19.2d 权威榜首「琴女17」：均名 3.77 / 前四 58.8% / 登顶 42.0%
+    // 19.2d jcc 榜（jcc.datatft.com）S 档三套里「6护卫萨勒芬妮」实战数据最好：均名 4.13 / 前四 58.8%
     const best = ranked[0]
-    expect(best.title).toBe('琴女17')
+    expect(best.title).toBe('6护卫萨勒芬妮')
     expect(compPower(best).tier).toBe('S')
     expect(compPower(best).lowSample).toBe(false)
     // 合奏专精攻略锚点独立保留，不被权威榜覆盖
     expect(ANCHOR_COMP.title).toContain(ANCHOR_TITLE)
-    // 权威 S 档三套
+    // jcc 19.2d 的 S 档三套
     expect(COMPS.filter((c) => compPower(c).tier === 'S').map((c) => c.title)).toEqual(
-      expect.arrayContaining(['琴女17', '6护卫', '国风95']),
+      expect.arrayContaining(['爵士乐凯尔', '4舞者 永恩', '6护卫萨勒芬妮']),
     )
-    // 最热门的是「爵士天使」（B 档），和最强不是同一套：强度与热度必须分开
+    // 最热门的是「爵士乐凯尔」（登场率 1.22%），和强度榜首不是同一套：热度单独算
     const hottest = [...COMPS].sort(
       (a, b) => (b.stats.grandmaster?.play_rate_pct ?? 0) - (a.stats.grandmaster?.play_rate_pct ?? 0),
     )[0]
-    expect(hottest.title).toBe('爵士天使')
-    expect(compPower(hottest).tier).toBe('B')
+    expect(hottest.title).toBe('爵士乐凯尔')
+    expect(compPower(hottest).heat).toBe(100)
+    expect(compPower(hottest).tier).toBe('S')
     expect(hottest.id).not.toBe(best.id)
-    // 样本不足 300 局的仍标样本少
-    const small = COMPS.find((c) => c.title.includes('举高点'))
+    // 样本不足 300 局的仍标样本少（护卫 芸阿娜 138 局）
+    const small = COMPS.find((c) => c.title.includes('护卫 芸阿娜'))
     expect(small).toBeTruthy()
     expect(compPower(small!).lowSample).toBe(true)
   })

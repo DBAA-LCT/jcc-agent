@@ -1,5 +1,5 @@
 /**
- * 阵容战力评级：以 dataj.cc（金铲铲大数据）当前版本的权威 SABC 为准，
+ * 阵容战力评级：以 jcc.datatft.com（金铲铲 DataTFT 阵容评级）当前版本的 S/A/B/C/D 为准，
  * 官方分档直接展示；再用实战结果算 0~100 强度分，用于同档内排序。
  * 热度分单列（登场率归一），不混进强度，避免「最热」被当成「最强」。
  */
@@ -9,7 +9,7 @@ import type { Comp } from '../types.ts'
 export interface Power {
   /** 强度分 0~100，越高越强（同档内细分排序用） */
   score: number
-  /** 权威评级 S/A/B/C/D（dataj.cc 当前版本） */
+  /** 权威评级 S/A/B/C/D（jcc.datatft.com 当前版本） */
   tier: string
   /** 样本极少，波动大 */
   lowSample: boolean

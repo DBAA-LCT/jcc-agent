@@ -1,13 +1,13 @@
 {
   "season": "S19",
   "seasonName": "棱彩音乐盛典",
-  "builtAt": "2026-12-27 22:43:21 +0800",
+  "builtAt": "2026-12-30 13:48:24 +0800",
   "sources": [
     {
-      "name": "金铲铲大数据 dataj.cc（权威阵容榜）",
-      "url": "https://www.dataj.cc/comp",
+      "name": "金铲铲 DataTFT 阵容评级（jcc.datatft.com）",
+      "url": "https://jcc.datatft.com/comps/rank",
       "game_version": "19.2d",
-      "data_time": "2026-12-24T01:00:00.000Z"
+      "data_time": "2026-12-25T05:12:57"
     },
     {
       "name": "腾讯官方数据 game.gtimg.cn",
@@ -15,18 +15,13 @@
       "game_version": "16.24",
       "season_key": "2026.S19",
       "data_time": "2026-12-23 17:48:24"
-    },
-    {
-      "name": "金铲铲大数据 DataTFT（合奏攻略原文）",
-      "url": "https://jcc.datatft.com",
-      "data_time": "2026-12-23 19:21:16 +0800"
     }
   ],
-  "lineupBuiltAt": "2026-12-24T01:00:00.000Z",
+  "lineupBuiltAt": "2026-12-25T05:12:57",
   "lineupScope": {
-    "note": "SABC 与均名/前四/登顶/出场率均取自 dataj.cc 当前版本高分段对局统计；合奏专精攻略原文仍来自 DataTFT。",
+    "note": "SABC 评级与均名/前四/登顶/出场率取自 jcc.datatft.com 当前版本高分段对局统计；站位在成员匹配时继承 dataj.cc 实战站位，缺失棋子按前后排自动补位。",
     "authoritativeVersion": "19.2d",
-    "battleCount": 65689,
-    "lineupSource": "金铲铲大数据 dataj.cc"
+    "battleCount": 690680,
+    "lineupSource": "金铲铲 DataTFT（jcc.datatft.com）"
   }
 }

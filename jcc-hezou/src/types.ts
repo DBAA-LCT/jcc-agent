@@ -78,7 +78,7 @@ export interface Comp {
   core: number[]
   tips: { desc: string; time: string }[]
   updateTime: string | null
-  /** 权威实战站位（dataj.cc 阵容详情，row 0~3 / col 0~6） */
+  /** 实战站位（继承 dataj.cc 阵容详情、缺失棋子自动补位，row 0~3 / col 0~6） */
   positions?: { id: number; row: 0 | 1 | 2 | 3; col: number }[]
   /** 该阵容的实战样本局数 */
   sampleCount?: number
@@ -100,7 +100,7 @@ export interface Meta {
   lineupScope: {
     tier_lists?: Record<string, { games: number; lineups: number }>
     time_window_days?: number
-    /** 权威阵容榜版本（dataj.cc） */
+    /** 权威阵容榜版本（jcc.datatft.com） */
     authoritativeVersion?: string
     /** 权威榜样本局数 */
     battleCount?: number
@@ -180,7 +180,7 @@ export interface Alternative {
   compId: number
   fit: number
   overlap: number[]
-  /** 按实战数据重算的战力分与评级（DataTFT 自带的分档和实战对不上） */
+  /** 战力分与评级（S/A/B/C/D 取 jcc.datatft.com 当前版本评级，同档内按实战数据细分） */
   power: number
   tier: string
   lowSample: boolean

@@ -114,7 +114,7 @@ export default function App() {
   }, [mode, stacked, setSpotted, setGroupId, setCustom])
 
   const official = META.sources.find((s) => s.url.includes('game.gtimg.cn'))
-  const dataj = META.sources.find((s) => s.url.includes('dataj.cc'))
+  const lineup = META.sources.find((s) => s.url.includes('/comps/rank'))
   const ver = META.lineupScope?.authoritativeVersion
   // 数据超过一周没更新时温和提醒：热补后跑一次 scripts/update_data.sh 即可
   const dataAgeDays = useMemo(() => {
@@ -151,9 +151,9 @@ export default function App() {
               官方数据 v{official.game_version} · {official.data_time?.slice(5, 16)}
             </span>
           ) : null}
-          {dataj ? (
-            <span title={`${dataj.url} · 当前高分段权威阵容榜`}>
-              权威阵容 v{ver ?? dataj.game_version} · {META.lineupScope?.battleCount?.toLocaleString() ?? '-'} 局
+          {lineup ? (
+            <span title={`${lineup.url} · 当前版本高分段阵容评级`}>
+              权威阵容 v{ver ?? lineup.game_version} · {META.lineupScope?.battleCount?.toLocaleString() ?? '-'} 局
             </span>
           ) : null}
           <span title={GROUPS.source.note}>
@@ -248,11 +248,11 @@ export default function App() {
       ) : null}
 
       <footer className="app-foot">
-        棋子 / 羁绊 / 装备数据来自腾讯官方接口（v{official?.game_version ?? '-'}），阵容强度、SABC 与站位来自{' '}
-        <a href="https://www.dataj.cc/comp" target="_blank" rel="noreferrer">
-          金铲铲大数据 dataj.cc
+        棋子 / 羁绊 / 装备数据来自腾讯官方接口（v{official?.game_version ?? '-'}），阵容评级、强度与出装攻略来自{' '}
+        <a href="https://jcc.datatft.com/comps/rank" target="_blank" rel="noreferrer">
+          金铲铲 DataTFT（jcc.datatft.com）
         </a>
-        （v{ver ?? '-'}，{META.lineupScope?.battleCount?.toLocaleString() ?? '-'} 局），合奏专精攻略原文来自 DataTFT，合奏组合名单来自{' '}
+        （v{ver ?? '-'}，{META.lineupScope?.battleCount?.toLocaleString() ?? '-'} 局），实战站位参考 dataj.cc 与算法补位，合奏专精攻略原文来自 DataTFT，合奏组合名单来自{' '}
         <a href={GROUPS.source.url} target="_blank" rel="noreferrer">
           TFTClimb
         </a>

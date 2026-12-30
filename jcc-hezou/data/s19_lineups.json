@@ -1,7 +1,7 @@
 {
   "season": "S19",
   "season_name": "棱彩音乐盛典",
-  "built_at": "2026-12-27 20:03:24 +0800",
+  "built_at": "2026-12-30 13:48:24 +0800",
   "sources": [
     {
       "name": "金铲铲大数据 DataTFT 阵容榜",
@@ -11,7 +11,7 @@
   "stats_scope": {
     "tier_lists": {
       "grandmaster": {
-        "games": 470064,
+        "games": 690680,
         "lineups": 31
       },
       "challenger": {
@@ -50,10 +50,10 @@
         "grandmaster": {
           "tier": "S",
           "score": 500.0,
-          "play_rate_pct": 1.23,
-          "top4_rate_pct": 51.4,
-          "win_rate_pct": 11.5,
-          "avg_place": 4.4068
+          "play_rate_pct": 1.22,
+          "top4_rate_pct": 50.4,
+          "win_rate_pct": 11.0,
+          "avg_place": 4.4633
         },
         "challenger": {
           "tier": "S",
@@ -487,10 +487,10 @@
         "grandmaster": {
           "tier": "S",
           "score": 499.0,
-          "play_rate_pct": 1.1,
-          "top4_rate_pct": 52.7,
-          "win_rate_pct": 9.1,
-          "avg_place": 4.4312
+          "play_rate_pct": 1.06,
+          "top4_rate_pct": 52.4,
+          "win_rate_pct": 8.9,
+          "avg_place": 4.445
         },
         "challenger": {
           "tier": "S",
@@ -937,10 +937,10 @@
         "grandmaster": {
           "tier": "S",
           "score": 396.0,
-          "play_rate_pct": 0.85,
-          "top4_rate_pct": 59.4,
-          "win_rate_pct": 12.7,
-          "avg_place": 4.0966
+          "play_rate_pct": 0.93,
+          "top4_rate_pct": 58.8,
+          "win_rate_pct": 12.2,
+          "avg_place": 4.1276
         },
         "challenger": {
           "tier": "S",
@@ -1391,10 +1391,10 @@
         "grandmaster": {
           "tier": "A",
           "score": 498.0,
-          "play_rate_pct": 0.33,
-          "top4_rate_pct": 50.4,
-          "win_rate_pct": 11.8,
-          "avg_place": 4.4527
+          "play_rate_pct": 0.27,
+          "top4_rate_pct": 50.2,
+          "win_rate_pct": 11.7,
+          "avg_place": 4.4543
         },
         "challenger": {
           "tier": "A",
@@ -1836,10 +1836,10 @@
         "grandmaster": {
           "tier": "A",
           "score": 395.0,
-          "play_rate_pct": 0.72,
-          "top4_rate_pct": 56.8,
-          "win_rate_pct": 12.7,
-          "avg_place": 4.1885
+          "play_rate_pct": 0.74,
+          "top4_rate_pct": 56.9,
+          "win_rate_pct": 12.2,
+          "avg_place": 4.1896
         },
         "challenger": {
           "tier": "A",
@@ -2258,10 +2258,10 @@
         "grandmaster": {
           "tier": "A",
           "score": 394.0,
-          "play_rate_pct": 0.36,
-          "top4_rate_pct": 45.4,
-          "win_rate_pct": 9.4,
-          "avg_place": 4.6901
+          "play_rate_pct": 0.39,
+          "top4_rate_pct": 45.8,
+          "win_rate_pct": 9.7,
+          "avg_place": 4.6691
         },
         "challenger": {
           "tier": "A",
@@ -2680,7 +2680,7 @@
         "exclusionDuplicateUnits": false
       },
       "tips": [],
-      "update_time": "2026-12-24T18:42:54"
+      "update_time": "2026-12-29T13:58:45"
     },
     {
       "id": 16435,
@@ -2698,9 +2698,9 @@
           "tier": "A",
           "score": 393.0,
           "play_rate_pct": 0.02,
-          "top4_rate_pct": 56.7,
-          "win_rate_pct": 8.3,
-          "avg_place": 4.2376
+          "top4_rate_pct": 53.8,
+          "win_rate_pct": 7.7,
+          "avg_place": 4.3588
         },
         "challenger": {
           "tier": "A",
@@ -2794,7 +2794,12 @@
             "真实伤害",
             "护卫"
           ],
-          "items": []
+          "items": [
+            {
+              "id": 623,
+              "name": "薄暮法袍"
+            }
+          ]
         },
         {
           "id": 919024,
@@ -3609,10 +3614,10 @@
         "grandmaster": {
           "tier": "A",
           "score": 392.0,
-          "play_rate_pct": 0.44,
-          "top4_rate_pct": 49.2,
-          "win_rate_pct": 13.1,
-          "avg_place": 4.4613
+          "play_rate_pct": 0.42,
+          "top4_rate_pct": 49.5,
+          "win_rate_pct": 13.7,
+          "avg_place": 4.4451
         },
         "challenger": {
           "tier": "A",
@@ -3754,12 +3759,7 @@
             "离子火花",
             "非主流"
           ],
-          "items": [
-            {
-              "id": 561,
-              "name": "莫雷洛秘典"
-            }
-          ]
+          "items": []
         },
         {
           "id": 919021,
@@ -4052,9 +4052,9 @@
           "tier": "A",
           "score": null,
           "play_rate_pct": 0.06,
-          "top4_rate_pct": 76.0,
-          "win_rate_pct": 52.9,
-          "avg_place": 2.7452
+          "top4_rate_pct": 75.9,
+          "win_rate_pct": 51.9,
+          "avg_place": 2.776
         },
         "challenger": {
           "tier": "A",
@@ -4538,10 +4538,10 @@
         "grandmaster": {
           "tier": "B",
           "score": 291.0,
-          "play_rate_pct": 0.18,
-          "top4_rate_pct": 44.0,
-          "win_rate_pct": 10.8,
-          "avg_place": 4.7611
+          "play_rate_pct": 0.15,
+          "top4_rate_pct": 43.0,
+          "win_rate_pct": 9.9,
+          "avg_place": 4.8183
         },
         "challenger": {
           "tier": "B",
@@ -4909,7 +4909,7 @@
       },
       "links": {
         "team_builder": "https://jcc.datatft.com/team-builder/DmS3BwBtCC*3JUyKViXUSYWN*3-1ZWr*3-1aUR3BfBYBobWL3BeBpCD*3-1%7CojoxoEoFpSsrsEpYqls19",
-        "early_team_builder": "https://jcc.datatft.com/team-builder/DmS1BwYWNZWraURbWL%7CojoxoEoFpSsrsEpYqls19",
+        "early_team_builder": "https://jcc.datatft.com/team-builder/DmSYUSZWraWNbWL%7CojoxoEoFpSsrsEpYqls19",
         "datatft_page": "https://jcc.datatft.com/comps/tier/16351"
       },
       "conditions": {
@@ -4961,7 +4961,7 @@
           "time": "2026-12-04T14:54:20"
         }
       ],
-      "update_time": "2026-12-26T12:18:20"
+      "update_time": "2026-12-29T13:56:00"
     },
     {
       "id": 16362,
@@ -4979,9 +4979,9 @@
           "tier": "B",
           "score": 290.0,
           "play_rate_pct": 0.03,
-          "top4_rate_pct": 38.1,
-          "win_rate_pct": 6.6,
-          "avg_place": 5.0849
+          "top4_rate_pct": 37.6,
+          "win_rate_pct": 6.0,
+          "avg_place": 5.1107
         },
         "challenger": {
           "tier": "B",
@@ -5010,8 +5010,8 @@
               "name": "石像鬼石板甲"
             },
             {
-              "id": 597,
-              "name": "狂徒铠甲"
+              "id": 31012,
+              "name": "振奋盔甲"
             },
             {
               "id": 33077,
@@ -5368,10 +5368,10 @@
         "grandmaster": {
           "tier": "B",
           "score": 289.0,
-          "play_rate_pct": 0.26,
-          "top4_rate_pct": 50.8,
-          "win_rate_pct": 11.8,
-          "avg_place": 4.402
+          "play_rate_pct": 0.24,
+          "top4_rate_pct": 50.7,
+          "win_rate_pct": 12.2,
+          "avg_place": 4.413
         },
         "challenger": {
           "tier": "B",
@@ -5754,9 +5754,9 @@
           "tier": "B",
           "score": 287.0,
           "play_rate_pct": 0.03,
-          "top4_rate_pct": 42.2,
-          "win_rate_pct": 5.4,
-          "avg_place": 4.9416
+          "top4_rate_pct": 42.7,
+          "win_rate_pct": 5.5,
+          "avg_place": 4.8887
         },
         "challenger": {
           "tier": "B",
@@ -6143,9 +6143,9 @@
           "tier": "B",
           "score": 286.0,
           "play_rate_pct": 0.02,
-          "top4_rate_pct": 16.4,
+          "top4_rate_pct": 17.2,
           "win_rate_pct": 4.0,
-          "avg_place": 6.4552
+          "avg_place": 6.4334
         },
         "challenger": {
           "tier": "B",
@@ -6582,9 +6582,9 @@
           "tier": "B",
           "score": 285.0,
           "play_rate_pct": 0.0,
-          "top4_rate_pct": 50.0,
-          "win_rate_pct": 14.3,
-          "avg_place": 4.381
+          "top4_rate_pct": 54.5,
+          "win_rate_pct": 16.9,
+          "avg_place": 4.3506
         },
         "challenger": {
           "tier": "B",
@@ -6656,16 +6656,7 @@
             "摇滚恶魔",
             "非主流"
           ],
-          "items": [
-            {
-              "id": 33058,
-              "name": "法师纹章"
-            },
-            {
-              "id": 509,
-              "name": "拳套"
-            }
-          ]
+          "items": []
         },
         {
           "id": 919008,
@@ -6751,16 +6742,16 @@
           ],
           "items": [
             {
+              "id": 529,
+              "name": "汲取剑"
+            },
+            {
               "id": 615,
               "name": "夜之锋刃"
             },
             {
-              "id": 521,
-              "name": "巨人捕手"
-            },
-            {
-              "id": 535,
-              "name": "无尽之刃"
+              "id": 618,
+              "name": "斯特拉克的挑战护手"
             }
           ]
         }
@@ -7030,9 +7021,9 @@
           "tier": "B",
           "score": 182.0,
           "play_rate_pct": 0.61,
-          "top4_rate_pct": 49.3,
-          "win_rate_pct": 17.8,
-          "avg_place": 4.4698
+          "top4_rate_pct": 49.2,
+          "win_rate_pct": 17.7,
+          "avg_place": 4.471
         },
         "challenger": {
           "tier": "B",
@@ -7426,9 +7417,9 @@
           "tier": "C",
           "score": 184.0,
           "play_rate_pct": 0.09,
-          "top4_rate_pct": 67.9,
-          "win_rate_pct": 10.6,
-          "avg_place": 3.7383
+          "top4_rate_pct": 67.1,
+          "win_rate_pct": 10.5,
+          "avg_place": 3.7516
         },
         "challenger": {
           "tier": "C",
@@ -7785,7 +7776,7 @@
       },
       "links": {
         "team_builder": "https://jcc.datatft.com/team-builder/BVX3CCBxBn*3CYlDksEVlGlNHVh3BpBZBu*3-1OUY3BaBYBg*3-1VYb%7CCMoEoIrhrYrOsBsEszs19",
-        "early_team_builder": "https://jcc.datatft.com/team-builder/DksPVhQWGVdyWVv%7CCMoEoIrhrYrOsBsEszs19",
+        "early_team_builder": "https://jcc.datatft.com/team-builder/AVhBVXCUYDks%7CCMoEoIrhrYrOsBsEszs19",
         "datatft_page": "https://jcc.datatft.com/comps/tier/16350"
       },
       "conditions": {
@@ -7833,7 +7824,7 @@
         "exclusionDuplicateUnits": false
       },
       "tips": [],
-      "update_time": "2026-12-24T18:42:54"
+      "update_time": "2026-12-29T13:55:21"
     },
     {
       "id": 16365,
@@ -7850,10 +7841,10 @@
         "grandmaster": {
           "tier": "C",
           "score": 183.0,
-          "play_rate_pct": 0.12,
-          "top4_rate_pct": 41.5,
-          "win_rate_pct": 8.1,
-          "avg_place": 4.9244
+          "play_rate_pct": 0.09,
+          "top4_rate_pct": 39.3,
+          "win_rate_pct": 7.5,
+          "avg_place": 5.0327
         },
         "challenger": {
           "tier": "C",
@@ -7925,12 +7916,7 @@
             "大触打击乐",
             "主宰"
           ],
-          "items": [
-            {
-              "id": 623,
-              "name": "薄暮法袍"
-            }
-          ]
+          "items": []
         },
         {
           "id": 919154,
@@ -8255,9 +8241,9 @@
           "tier": "C",
           "score": 181.0,
           "play_rate_pct": 0.01,
-          "top4_rate_pct": 59.1,
-          "win_rate_pct": 12.0,
-          "avg_place": 3.9694
+          "top4_rate_pct": 61.3,
+          "win_rate_pct": 12.6,
+          "avg_place": 3.9331
         },
         "challenger": {
           "tier": "C",
@@ -8308,7 +8294,20 @@
             "离子火花",
             "主唱"
           ],
-          "items": []
+          "items": [
+            {
+              "id": 620,
+              "name": "冕卫"
+            },
+            {
+              "id": 581,
+              "name": "石像鬼石板甲"
+            },
+            {
+              "id": 31012,
+              "name": "振奋盔甲"
+            }
+          ]
         },
         {
           "id": 919060,
@@ -8689,9 +8688,9 @@
           "tier": "C",
           "score": 180.0,
           "play_rate_pct": 0.01,
-          "top4_rate_pct": 28.1,
-          "win_rate_pct": 5.4,
-          "avg_place": 5.6833
+          "top4_rate_pct": 26.5,
+          "win_rate_pct": 5.0,
+          "avg_place": 5.7783
         },
         "challenger": {
           "tier": "C",
@@ -8812,8 +8811,8 @@
               "name": "珠光护手"
             },
             {
-              "id": 619,
-              "name": "纳什之牙"
+              "id": 553,
+              "name": "班克斯的魔法帽"
             },
             {
               "id": 525,
@@ -9088,10 +9087,10 @@
         "grandmaster": {
           "tier": "C",
           "score": 179.0,
-          "play_rate_pct": 0.01,
-          "top4_rate_pct": 15.0,
-          "win_rate_pct": 0.2,
-          "avg_place": 6.122
+          "play_rate_pct": 0.0,
+          "top4_rate_pct": 16.7,
+          "win_rate_pct": 0.0,
+          "avg_place": 6.0606
         },
         "challenger": {
           "tier": "C",
@@ -9125,8 +9124,8 @@
               "name": "石像鬼石板甲"
             },
             {
-              "id": 31012,
-              "name": "振奋盔甲"
+              "id": 597,
+              "name": "狂徒铠甲"
             }
           ]
         },
@@ -9219,8 +9218,16 @@
           ],
           "items": [
             {
-              "id": 624,
-              "name": "红霸符"
+              "id": 535,
+              "name": "无尽之刃"
+            },
+            {
+              "id": 551,
+              "name": "最后的轻语"
+            },
+            {
+              "id": 525,
+              "name": "朔极之矛"
             }
           ]
         },
@@ -9429,12 +9436,6 @@
                 "id": 519,
                 "name": "锐利之刃"
               }
-            ],
-            [
-              {
-                "id": 607,
-                "name": "秘法手套"
-              }
             ]
           ]
         }
@@ -9503,7 +9504,7 @@
         "exclusionDuplicateUnits": false
       },
       "tips": [],
-      "update_time": "2026-12-24T18:42:54"
+      "update_time": "2026-12-29T14:00:52"
     },
     {
       "id": 16348,
@@ -9521,9 +9522,9 @@
           "tier": "C",
           "score": 178.0,
           "play_rate_pct": 0.0,
-          "top4_rate_pct": 16.2,
-          "win_rate_pct": 1.0,
-          "avg_place": 6.2929
+          "top4_rate_pct": 20.6,
+          "win_rate_pct": 0.7,
+          "avg_place": 6.1985
         },
         "challenger": {
           "tier": "C",
@@ -9549,8 +9550,16 @@
           ],
           "items": [
             {
-              "id": 583,
-              "name": "日炎斗篷"
+              "id": 620,
+              "name": "冕卫"
+            },
+            {
+              "id": 581,
+              "name": "石像鬼石板甲"
+            },
+            {
+              "id": 597,
+              "name": "狂徒铠甲"
             }
           ]
         },
@@ -9568,16 +9577,16 @@
           ],
           "items": [
             {
-              "id": 555,
-              "name": "大天使之杖"
+              "id": 620,
+              "name": "冕卫"
             },
             {
-              "id": 529,
-              "name": "汲取剑"
+              "id": 581,
+              "name": "石像鬼石板甲"
             },
             {
-              "id": 613,
-              "name": "泰坦的坚决"
+              "id": 597,
+              "name": "狂徒铠甲"
             }
           ]
         },
@@ -9594,12 +9603,7 @@
             "主宰",
             "天才"
           ],
-          "items": [
-            {
-              "id": 33056,
-              "name": "K/DA纹章"
-            }
-          ]
+          "items": []
         },
         {
           "id": 919089,
@@ -9662,34 +9666,46 @@
               "name": "珠光护手"
             },
             {
-              "id": 525,
-              "name": "朔极之矛"
+              "id": 619,
+              "name": "纳什之牙"
+            },
+            {
+              "id": 553,
+              "name": "班克斯的魔法帽"
+            }
+          ]
+        },
+        {
+          "id": 919147,
+          "key": "DA_SeraphineIndie19",
+          "name": "萨勒芬妮",
+          "short_name": "萨勒芬妮",
+          "cost": 2,
+          "star": 3,
+          "is_carry": false,
+          "traits": [
+            "独立音乐人"
+          ],
+          "items": [
+            {
+              "id": 33056,
+              "name": "K/DA纹章"
+            },
+            {
+              "id": 561,
+              "name": "莫雷洛秘典"
             },
             {
               "id": 31008,
               "name": "虚空之杖"
             }
           ]
-        },
-        {
-          "id": 919145,
-          "key": "DA_Kaisa19",
-          "name": "卡莎",
-          "short_name": "卡莎",
-          "cost": 3,
-          "star": null,
-          "is_carry": false,
-          "traits": [
-            "K/DA",
-            "花式射手"
-          ],
-          "items": []
         }
       ],
       "trait_counts": [
         {
           "name": "K/DA",
-          "count": 7,
+          "count": 6,
           "type": "race"
         },
         {
@@ -9728,9 +9744,9 @@
           "type": "job"
         },
         {
-          "name": "花式射手",
+          "name": "独立音乐人",
           "count": 1,
-          "type": "job"
+          "type": "race"
         }
       ],
       "item_builds": [
@@ -9876,11 +9892,11 @@
       "codes": {
         "jcc": "【阵容码】##MjIwMDIzMzU0MTU0ODE0MTIxNzk2MzMxNTUwNjA5",
         "jcc_en": null,
-        "tft": "024034133fc4123fe3ec41c40a000000TFTSet19"
+        "tft": "024034133fc4123fe3ec41c427000000TFTSet19"
       },
       "links": {
-        "team_builder": "https://jcc.datatft.com/team-builder/DVb3BwBtCC*3Oks3BlBgBa*3-1PYlQVlRUcSmQVdy3BfBoBY*3-1WWp%7CBXpMoXpcrYrhszsVsws19",
-        "early_team_builder": "https://jcc.datatft.com/team-builder/CksIVhVdyWVvXWG%7CBXpMoXpcrYrhszsVsws19",
+        "team_builder": "https://jcc.datatft.com/team-builder/DVb3BwBtCC*3Oks3BlBgBa*3-1PYlQVlRUcSmQVdy3BYBfBo*3-1WWr%7CpMoXpcrYrhszsVsws19",
+        "early_team_builder": "https://jcc.datatft.com/team-builder/CksIVhVdyWWr%7CpMoXpcrYrhszsVsws19",
         "datatft_page": "https://jcc.datatft.com/comps/tier/16348"
       },
       "conditions": {
@@ -9930,7 +9946,7 @@
         "exclusionDuplicateUnits": false
       },
       "tips": [],
-      "update_time": "2026-12-24T18:42:54"
+      "update_time": "2026-12-29T13:54:03"
     },
     {
       "id": 16377,
@@ -9948,9 +9964,9 @@
           "tier": "C",
           "score": 177.0,
           "play_rate_pct": 0.03,
-          "top4_rate_pct": 48.4,
-          "win_rate_pct": 25.9,
-          "avg_place": 4.3909
+          "top4_rate_pct": 46.6,
+          "win_rate_pct": 23.6,
+          "avg_place": 4.5032
         },
         "challenger": {
           "tier": "C",
@@ -10033,12 +10049,12 @@
           ],
           "items": [
             {
-              "id": 581,
-              "name": "石像鬼石板甲"
+              "id": 620,
+              "name": "冕卫"
             },
             {
-              "id": 31012,
-              "name": "振奋盔甲"
+              "id": 581,
+              "name": "石像鬼石板甲"
             },
             {
               "id": 597,
@@ -10374,9 +10390,9 @@
           "tier": "D",
           "score": 76.0,
           "play_rate_pct": 0.0,
-          "top4_rate_pct": 44.9,
-          "win_rate_pct": 12.2,
-          "avg_place": 4.4898
+          "top4_rate_pct": 33.3,
+          "win_rate_pct": 8.3,
+          "avg_place": 4.9
         },
         "challenger": {
           "tier": "D",
@@ -10429,8 +10445,8 @@
           ],
           "items": [
             {
-              "id": 583,
-              "name": "日炎斗篷"
+              "id": 623,
+              "name": "薄暮法袍"
             }
           ]
         },
@@ -10522,20 +10538,7 @@
             "心之钢",
             "舞者"
           ],
-          "items": [
-            {
-              "id": 615,
-              "name": "夜之锋刃"
-            },
-            {
-              "id": 535,
-              "name": "无尽之刃"
-            },
-            {
-              "id": 551,
-              "name": "最后的轻语"
-            }
-          ]
+          "items": []
         }
       ],
       "trait_counts": [
@@ -10805,9 +10808,9 @@
           "tier": "D",
           "score": 75.0,
           "play_rate_pct": 0.0,
-          "top4_rate_pct": 28.7,
-          "win_rate_pct": 3.8,
-          "avg_place": 5.6752
+          "top4_rate_pct": 27.0,
+          "win_rate_pct": 4.9,
+          "avg_place": 5.7478
         },
         "challenger": {
           "tier": "D",
@@ -10923,14 +10926,6 @@
             {
               "id": 561,
               "name": "莫雷洛秘典"
-            },
-            {
-              "id": 525,
-              "name": "朔极之矛"
-            },
-            {
-              "id": 31008,
-              "name": "虚空之杖"
             }
           ]
         },
@@ -11166,7 +11161,7 @@
           "time": "2026-12-21T08:32:08"
         }
       ],
-      "update_time": "2026-12-24T18:42:54"
+      "update_time": "2026-12-29T13:48:13"
     },
     {
       "id": 16366,
@@ -11184,9 +11179,9 @@
           "tier": "D",
           "score": 74.0,
           "play_rate_pct": 0.0,
-          "top4_rate_pct": 46.2,
-          "win_rate_pct": 7.7,
-          "avg_place": 4.1538
+          "top4_rate_pct": 50.0,
+          "win_rate_pct": 11.5,
+          "avg_place": 4.3462
         },
         "challenger": {
           "tier": "D",
@@ -11211,16 +11206,16 @@
           ],
           "items": [
             {
-              "id": 620,
-              "name": "冕卫"
+              "id": 621,
+              "name": "适应性头盔"
             },
             {
-              "id": 620,
-              "name": "冕卫"
+              "id": 581,
+              "name": "石像鬼石板甲"
             },
             {
-              "id": 583,
-              "name": "日炎斗篷"
+              "id": 31012,
+              "name": "振奋盔甲"
             }
           ]
         },
@@ -11236,7 +11231,12 @@
             "合成器浪潮",
             "编舞师"
           ],
-          "items": []
+          "items": [
+            {
+              "id": 33073,
+              "name": "舞者纹章"
+            }
+          ]
         },
         {
           "id": 919234,
@@ -11253,16 +11253,16 @@
           ],
           "items": [
             {
-              "id": 621,
-              "name": "适应性头盔"
+              "id": 615,
+              "name": "夜之锋刃"
             },
             {
-              "id": 505,
-              "name": "锁子甲"
+              "id": 577,
+              "name": "正义之手"
             },
             {
-              "id": 616,
-              "name": "圣盾使的誓约"
+              "id": 535,
+              "name": "无尽之刃"
             }
           ]
         },
@@ -11280,16 +11280,16 @@
           ],
           "items": [
             {
-              "id": 20004,
-              "name": "三相之力"
+              "id": 577,
+              "name": "正义之手"
             },
             {
-              "id": 519,
-              "name": "锐利之刃"
+              "id": 535,
+              "name": "无尽之刃"
             },
             {
-              "id": 615,
-              "name": "夜之锋刃"
+              "id": 613,
+              "name": "泰坦的坚决"
             }
           ]
         },
@@ -11612,9 +11612,9 @@
           "tier": "D",
           "score": 73.0,
           "play_rate_pct": 0.0,
-          "top4_rate_pct": 32.5,
-          "win_rate_pct": 5.0,
-          "avg_place": 5.25
+          "top4_rate_pct": 28.3,
+          "win_rate_pct": 3.3,
+          "avg_place": 5.4167
         },
         "challenger": {
           "tier": "D",
@@ -11709,7 +11709,12 @@
             "大触打击乐",
             "主宰"
           ],
-          "items": []
+          "items": [
+            {
+              "id": 31012,
+              "name": "振奋盔甲"
+            }
+          ]
         },
         {
           "id": 919002,
@@ -11726,16 +11731,16 @@
           ],
           "items": [
             {
+              "id": 519,
+              "name": "锐利之刃"
+            },
+            {
               "id": 539,
               "name": "鬼索的狂暴之刃"
             },
             {
               "id": 535,
               "name": "无尽之刃"
-            },
-            {
-              "id": 31010,
-              "name": "海妖之怒"
             }
           ]
         },
@@ -11753,8 +11758,8 @@
           ],
           "items": [
             {
-              "id": 561,
-              "name": "莫雷洛秘典"
+              "id": 608,
+              "name": "金铲铲冠冕"
             }
           ]
         }
@@ -12036,7 +12041,7 @@
           "play_rate_pct": 0.0,
           "top4_rate_pct": 0.0,
           "win_rate_pct": 0.0,
-          "avg_place": 7.0
+          "avg_place": 8.0
         },
         "challenger": {
           "tier": "D",
@@ -12130,12 +12135,12 @@
               "name": "夜之锋刃"
             },
             {
-              "id": 565,
-              "name": "珠光护手"
+              "id": 577,
+              "name": "正义之手"
             },
             {
-              "id": 619,
-              "name": "纳什之牙"
+              "id": 565,
+              "name": "珠光护手"
             }
           ]
         },
@@ -12461,9 +12466,9 @@
           "tier": "D",
           "score": 71.0,
           "play_rate_pct": 0.02,
-          "top4_rate_pct": 16.8,
+          "top4_rate_pct": 17.2,
           "win_rate_pct": 1.9,
-          "avg_place": 6.153
+          "avg_place": 6.1506
         },
         "challenger": {
           "tier": "D",
@@ -12842,9 +12847,9 @@
           "tier": "D",
           "score": 70.0,
           "play_rate_pct": 0.0,
-          "top4_rate_pct": 48.6,
-          "win_rate_pct": 6.1,
-          "avg_place": 4.6721
+          "top4_rate_pct": 51.9,
+          "win_rate_pct": 7.0,
+          "avg_place": 4.5101
         },
         "challenger": {
           "tier": "D",
@@ -12912,16 +12917,16 @@
           ],
           "items": [
             {
-              "id": 581,
-              "name": "石像鬼石板甲"
+              "id": 623,
+              "name": "薄暮法袍"
             },
             {
               "id": 616,
               "name": "圣盾使的誓约"
             },
             {
-              "id": 31012,
-              "name": "振奋盔甲"
+              "id": 583,
+              "name": "日炎斗篷"
             }
           ]
         },
@@ -13246,10 +13251,10 @@
         "grandmaster": {
           "tier": "D",
           "score": 69.0,
-          "play_rate_pct": 0.11,
+          "play_rate_pct": 0.09,
           "top4_rate_pct": 41.0,
-          "win_rate_pct": 10.6,
-          "avg_place": 4.8844
+          "win_rate_pct": 10.9,
+          "avg_place": 4.885
         },
         "challenger": {
           "tier": "D",

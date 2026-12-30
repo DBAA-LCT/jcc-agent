@@ -36,13 +36,9 @@ export function CompDetail({ comp, onClose }: { comp: Comp; onClose?: () => void
         </div>
         <div className="panel-actions">
           <CopyCodeButton compId={comp.id} code={comp.codes.jcc} />
-          {comp.links.dataj_page ? (
-            <a className="btn small" href={comp.links.dataj_page} target="_blank" rel="noreferrer">
-              dataj 权威原文
-            </a>
-          ) : comp.links.datatft_page ? (
-            <a className="btn small" href={comp.links.datatft_page} target="_blank" rel="noreferrer">
-              DataTFT 原文
+          {(comp.links.datatft_page ?? comp.links.dataj_page) ? (
+            <a className="btn small" href={(comp.links.datatft_page ?? comp.links.dataj_page)!} target="_blank" rel="noreferrer">
+              {comp.links.datatft_page ? 'jcc 原文' : 'dataj 原文'}
             </a>
           ) : null}
           {onClose ? (

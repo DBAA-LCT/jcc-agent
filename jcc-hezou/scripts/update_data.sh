@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
-# 一键更新阵容/战力数据：抓权威 dataj.cc 当前版本 + 官方棋子/DataTFT 合奏组 → 重建数据 → 构建页面。
-# 金铲铲更新或热补后跑一次即可；脚本会对比权威阵容榜指纹，没变化就跳过重建。
+# 一键更新阵容/战力数据：抓 jcc.datatft.com（金铲铲 DataTFT 阵容评级）当前版本
+# + 官方棋子资料 / 合奏组名单 → 重建数据 → 构建页面。
+# 金铲铲更新或热补后跑一次即可；脚本会对比 jcc 评级榜指纹，没变化就跳过重建。
 #
 # Usage:
 #   bash scripts/update_data.sh              # 抓最新数据，有变化才重建
@@ -24,33 +25,36 @@ for arg in "$@"; do
   esac
 done
 
-authoritative="$root/raw/dataj/rank.json"
-version_file="$root/raw/dataj/version.json"
+rank_file="$root/raw/datatft_rank/list.json"
+list_file="$root/raw/datatft_comps_gm_t5/list.json"
 snapshot="$root/.workbuddy/data-snapshot.json"
 mkdir -p "$root/.workbuddy"
 
-# 用权威阵容榜的指纹判断数据是否变化：版本 + 阵容 id/评级/统计
+# 用 jcc 评级榜的指纹判断数据是否变化：版本 + 阵容 id/评级 + 统计
 fingerprint() {
-  if [ ! -f "$authoritative" ] || [ ! -f "$version_file" ]; then echo "NO_DATA"; return; fi
-  python -I - "$authoritative" "$version_file" <<'PY'
+  if [ ! -f "$rank_file" ] || [ ! -f "$list_file" ]; then echo "NO_DATA"; return; fi
+  python -I - "$rank_file" "$list_file" <<'PY'
 import json, sys, hashlib
 try:
-    ver = json.load(open(sys.argv[2], encoding="utf-8"))["gameVersion"]
-    data = json.load(open(sys.argv[1], encoding="utf-8"))["data"]
+    rank = json.load(open(sys.argv[1], encoding="utf-8"))["data"]
+    lst = json.load(open(sys.argv[2], encoding="utf-8"))["data"]
 except Exception:
     print("NO_DATA"); raise SystemExit
-rows = [
-    (c.get("compId"), c.get("tier"), str(c.get("pickRate")), str(c.get("top4Rate")),
-     str(c.get("topRate")), str(c.get("avgPlacement")), str(c.get("sampleCount")))
-    for c in data
-]
-print(ver + ":" + hashlib.sha256(repr(sorted(rows)).encode()).hexdigest())
+ver = rank.get("version") or "?"
+tiers = sorted((c["id"], c.get("tier")) for c in rank.get("list", []))
+stats = sorted(
+    (c.get("id"), c.get("tier"), str(c.get("playRate")), str(c.get("top4")),
+     str(c.get("won")), str(c.get("place")))
+    for c in lst.get("list", [])
+)
+key = f"{ver}:{lst.get('count')}:{tiers}:{stats}"
+print(ver + ":" + hashlib.sha256(key.encode()).hexdigest())
 PY
 }
 
 before="$(fingerprint)"
 if [ "$check_only" -eq 1 ]; then
-  echo "当前权威阵容数据指纹: $before"
+  echo "当前 jcc 评级榜指纹: $before"
   if [ -f "$snapshot" ]; then
     checked="$(python -I -c "import json,sys;print(json.load(open(sys.argv[1],encoding='utf-8'))['checkedAt'])" "$snapshot" 2>/dev/null || true)"
   else
@@ -63,26 +67,26 @@ fi
 if [ "$rebuild_only" -eq 1 ]; then
   echo "== 跳过抓取，用现有 raw/ 重建 =="
 else
-  echo "== 1/5 抓取权威阵容榜（dataj.cc） =="
-  bash "$root/scripts/fetch_dataj.sh"
-  echo "== 抓取官方棋子与 DataTFT 合奏组 =="
+  echo "== 1/5 抓取 jcc 阵容评级榜（jcc.datatft.com） =="
+  bash "$root/scripts/datatft_fetch.sh" /team/rank '{"season":"19"}' "$rank_file"
+  echo "== 抓取官方棋子资料 / DataTFT 合奏组 / 高分段阵容统计与攻略详情 =="
   bash "$root/scripts/fetch_all.sh" 19 --force
 fi
 
 after="$(fingerprint)"
 if [ "$before" = "$after" ] && [ "$force" -eq 0 ] && [ "$rebuild_only" -eq 0 ]; then
-  echo "权威阵容数据无变化（指纹 $after），跳过重建。"
+  echo "jcc 评级榜数据无变化（指纹 $after），跳过重建。"
   echo "如需强制重建：bash scripts/update_data.sh --force"
 else
   echo "检测到数据变化: $before → $after"
   echo "== 2/5 重建 data/（官方棋子与合奏组） =="
   python -I "$root/scripts/build_dataset.py" "$root/raw" "$root/data" 19
 
-  echo "== 3/5 重建前端 src/data/ =="
+  echo "== 3/5 重建前端 src/data/（棋子/羁绊/装备/meta） =="
   node "$root/tools/build-data.mjs"
 
-  echo "== 4/5 接入权威阵容主源（dataj.cc） =="
-  python -I "$root/scripts/build_comps_dataj.py"
+  echo "== 4/5 生成阵容库（jcc 评级 + 统计，站位继承 dataj.cc） =="
+  python -I "$root/scripts/build_comps_jcc.py"
 
   echo "== 5/5 构建页面 =="
   npm run build

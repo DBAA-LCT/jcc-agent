@@ -196,7 +196,7 @@ export function compPhaseBoard(comp: Comp): PhaseBoard {
       key: 'late',
       level: comp.champions.length,
       title: `${comp.title} · 实战站位`,
-      desc: `站位与装备来自金铲铲大数据 ${ver} 实战统计，主 C ${UNIT_BY_ID.get(carryId ?? -1)?.name ?? comp.carry}，可按对手微调。`,
+      desc: `阵容与装备来自 jcc.datatft.com ${ver} 评级榜（站位继承 dataj.cc 实战统计、缺位自动补位），主 C ${UNIT_BY_ID.get(carryId ?? -1)?.name ?? comp.carry}，可按对手微调。`,
       units,
     }
   }
