@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
-import { COMPS, UNIT_BY_ID } from '../dataset.ts'
-import { allTags, compRows, matchHand } from '../generic.ts'
+import { COMPS, TRAIT_BY_KEY, UNIT_BY_ID } from '../dataset.ts'
+import { allTags, compRows, handTraits, matchHand, suggestNext } from '../generic.ts'
 
 describe('通用阵容库', () => {
   it('默认按实战强度排，榜首是版本答案而不是热度榜首', () => {
@@ -57,5 +57,70 @@ describe('手牌配阵', () => {
     for (let i = 1; i < byPower.length; i++) {
       expect(byPower[i - 1].power.score).toBeGreaterThanOrEqual(byPower[i].power.score)
     }
+  })
+})
+
+describe('实时配阵', () => {
+  it('匹配结果带上重合羁绊与缺口数', () => {
+    const target = COMPS.find((c) => c.title.includes('爵士乐凯尔'))!
+    const hand = target.champions.slice(0, 5).map((c) => c.id)
+    const m = matchHand(hand, { limit: 5 })[0]
+    expect(m.comp.id).toBe(target.id)
+    expect(m.gap).toBe(target.champions.length - hand.length)
+    expect(m.traitHits.length).toBeGreaterThan(0)
+    // 羁绊只来自这套阵容里的棋子，且至少有一条能激活
+    for (const h of m.traitHits) {
+      expect(h.count).toBeGreaterThan(0)
+      expect(h.need).toBeGreaterThanOrEqual(1)
+      expect(h.count).toBeLessThanOrEqual(m.have.length)
+    }
+    expect(m.traitHits.some((h) => h.count >= h.need)).toBe(true)
+    // 空手牌没有重合羁绊
+    expect(matchHand([])[0].traitHits).toEqual([])
+  })
+
+  it('下一张建议来自最贴合阵容的缺口，补上后契合度不降；补齐后不再建议', () => {
+    const target = COMPS.find((c) => c.title.includes('爵士乐凯尔'))!
+    const hand = target.champions.slice(0, 4).map((c) => c.id)
+    const picks = suggestNext(hand, 5)
+    expect(picks.length).toBeGreaterThan(0)
+    expect(picks[0].gain).toBeGreaterThan(0)
+    expect(hand).not.toContain(picks[0].unit.id)
+    expect(target.champions.some((c) => c.id === picks[0].unit.id)).toBe(true)
+    expect(picks[0].compTitle.length).toBeGreaterThan(0)
+    expect(picks[0].gap).toBeGreaterThanOrEqual(0)
+    // 建议按收益从高到低
+    for (let i = 1; i < picks.length; i++) {
+      expect(picks[i - 1].gain).toBeGreaterThanOrEqual(picks[i].gain)
+    }
+    const before = matchHand(hand, { limit: 1 })[0]
+    const after = matchHand([...hand, picks[0].unit.id], { limit: 1 })[0]
+    expect(after.fit).toBeGreaterThanOrEqual(before.fit)
+    // 手牌已齐时不再乱建议；空手牌也不建议
+    expect(suggestNext(target.champions.map((c) => c.id))).toEqual([])
+    expect(suggestNext([])).toEqual([])
+  })
+
+  it('手牌羁绊统计：人数、档位、下一档门槛与数据一致，激活的排前面', () => {
+    const target = COMPS.find((c) => c.title.includes('6护卫萨勒芬妮'))!
+    const hand = target.champions.slice(0, 4).map((c) => c.id)
+    const traits = handTraits(hand)
+    expect(traits.length).toBeGreaterThan(0)
+    for (let i = 1; i < traits.length; i++) {
+      expect(Number(traits[i - 1].tier > 0)).toBeGreaterThanOrEqual(Number(traits[i].tier > 0))
+    }
+    for (const t of traits) {
+      const trait = TRAIT_BY_KEY.get(t.key)!
+      expect(trait.unique).toBe(false)
+      const expected = hand.filter((id) => UNIT_BY_ID.get(id)!.traits.includes(t.key)).length
+      expect(t.count).toBe(expected)
+      const tier = trait.levels.filter((lv) => expected >= lv.count).length
+      expect(t.tier).toBe(tier)
+      expect(t.next).toBe(trait.levels[tier]?.count ?? null)
+      expect(t.name).toBe(trait.name)
+    }
+    expect(new Set(traits.map((t) => t.key)).size).toBe(traits.length)
+    expect(traits[0].tier).toBeGreaterThan(0)
+    expect(handTraits([])).toEqual([])
   })
 })

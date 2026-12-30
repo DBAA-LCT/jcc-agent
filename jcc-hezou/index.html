@@ -10,12 +10,64 @@
     />
     <meta
       name="description"
-      content="金铲铲之战 S19 合奏十七阵容推荐：点一个本局带合奏标记的棋子，自动识别本局合奏组，生成 9/10 级最合适的阵容与站位图"
+      content="金铲铲之战 S19 阵容助手：边点棋子边出推荐，查看 31 套高分阵容的评级、站位、出装与运营节奏，也可用合奏专精按本局合奏组配阵"
     />
-    <title>合奏十七 · 本局合奏组推荐</title>
+    <title>金铲铲 S19 阵容助手 · 实时配阵与阵容库</title>
+    <style>
+      /* 首屏加载态：内联样式，不依赖 JS 打包的 CSS；React 挂载后自动替换 */
+      .boot {
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 14px;
+        background: #0a0f1e;
+        color: #9ca9c6;
+        font: 13px/1.6 system-ui, "Microsoft YaHei", sans-serif;
+      }
+      .boot-mark {
+        display: grid;
+        place-items: center;
+        width: 58px;
+        height: 58px;
+        border: 1px solid #e3b95c;
+        clip-path: polygon(50% 0, 93% 25%, 93% 75%, 50% 100%, 7% 75%, 7% 25%);
+        background: #131b33;
+        color: #f5d98a;
+        font-size: 26px;
+        animation: boot-pulse 1.6s ease-in-out infinite;
+      }
+      .boot-bar {
+        width: 140px;
+        height: 3px;
+        border-radius: 3px;
+        background: #263252;
+        overflow: hidden;
+      }
+      .boot-bar i {
+        display: block;
+        width: 40%;
+        height: 100%;
+        border-radius: 3px;
+        background: #e3b95c;
+        animation: boot-slide 1.2s ease-in-out infinite;
+      }
+      @keyframes boot-pulse { 0%, 100% { opacity: 0.65; } 50% { opacity: 1; } }
+      @keyframes boot-slide { 0% { transform: translateX(-100%); } 100% { transform: translateX(350%); } }
+      @media (prefers-reduced-motion: reduce) {
+        .boot-mark, .boot-bar i { animation: none; }
+      }
+    </style>
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root">
+      <div class="boot" role="status" aria-live="polite">
+        <span class="boot-mark" aria-hidden="true">♫</span>
+        <span>正在载入 S19 棋子与阵容数据…</span>
+        <span class="boot-bar" aria-hidden="true"><i></i></span>
+      </div>
+    </div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

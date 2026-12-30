@@ -1,13 +1,13 @@
 /**
  * 通用模式引擎：不依赖合奏/娑娜/史密奇，面向全部 S19 阵容。
  * - 阵容库：按实战强度（默认）、热度、前四率、登顶率排序，支持筛选
- * - 手牌配阵：点选已有棋子，按重合度 + 强度找最贴近的阵容，并给出缺口清单
+ * - 实时配阵：点选已有棋子，按重合度 + 强度找最贴近的阵容，并给出缺口、羁绊与补牌建议
  */
 import { COMPS, META, TRAIT_BY_KEY, UNIT_BY_ID } from './dataset.ts'
 import { MODEL } from './model.ts'
 import { place, type PhaseBoard } from './phases.ts'
 import { compPower, type Power } from './power.ts'
-import type { BoardRole, Comp, Unit } from '../types.ts'
+import type { BoardRole, Comp, Trait, Unit } from '../types.ts'
 
 export type CompSort = 'power' | 'heat' | 'top4' | 'win' | 'avg'
 
@@ -64,8 +64,11 @@ function statValue(comp: Comp, sort: CompSort): number {
   }
 }
 
-/** 一套阵容的核心羁绊：按棋子数统计，取前 3 个非专属羁绊 */
-function coreTraits(comp: Comp): string[] {
+/** 一套阵容里每条非专属羁绊的总人数（按人数从多到少）；结果按阵容缓存 */
+const traitTotalsCache = new Map<number, { trait: Trait; total: number }[]>()
+function compTraitTotals(comp: Comp): { trait: Trait; total: number }[] {
+  const cached = traitTotalsCache.get(comp.id)
+  if (cached) return cached
   const counts = new Map<string, number>()
   for (const ch of comp.champions) {
     const u = UNIT_BY_ID.get(ch.id)
@@ -76,10 +79,19 @@ function coreTraits(comp: Comp): string[] {
       counts.set(key, (counts.get(key) ?? 0) + 1)
     }
   }
-  return [...counts.entries()]
+  const out = [...counts.entries()]
+    .filter(([, total]) => total >= 2)
     .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))
+    .map(([key, total]) => ({ trait: TRAIT_BY_KEY.get(key)!, total }))
+  traitTotalsCache.set(comp.id, out)
+  return out
+}
+
+/** 一套阵容的核心羁绊：按棋子数统计，取前 3 个非专属羁绊 */
+function coreTraits(comp: Comp): string[] {
+  return compTraitTotals(comp)
     .slice(0, 3)
-    .map(([key]) => TRAIT_BY_KEY.get(key)!.name)
+    .map((x) => x.trait.name)
 }
 
 function toRow(comp: Comp): CompRow {
@@ -119,6 +131,15 @@ export function compRows(filter: CompFilter = {}): CompRow[] {
   return rows
 }
 
+export interface TraitHit {
+  key: string
+  name: string
+  /** 已选棋子中有几个带这条羁绊（且在这套阵容里） */
+  count: number
+  /** 这条羁绊的第一档门槛 */
+  need: number
+}
+
 export interface HandMatch {
   comp: Comp
   power: Power
@@ -130,34 +151,108 @@ export interface HandMatch {
   fit: number
   /** 已持有 / 阵容总人数 */
   ratio: number
+  /** 已选棋子在这套阵容里能凑出的羁绊（只列有重合的，按羁绊规模从大到小） */
+  traitHits: TraitHit[]
+  /** 还差几张补齐 */
+  gap: number
+}
+
+/** 实时配阵：当前手牌的羁绊统计 */
+export interface HandTrait {
+  key: string
+  name: string
+  count: number
+  /** 已达到的档位数（0 = 未激活） */
+  tier: number
+  /** 下一档所需人数，null 表示已满档 */
+  next: number | null
+  /** 当前档位颜色：1 铜 2 银 3 金 4 棱彩，未激活为 0 */
+  color: number
+}
+
+/** 实时配阵：「下一张最值得补的棋子」建议 */
+export interface NextPick {
+  unit: Unit
+  /** 加入后最贴合阵容的契合度提升（百分点） */
+  gain: number
+  /** 加入后最受益的阵容 */
+  comp: Comp
+  compTitle: string
+  /** 加入后这套阵容还差几张 */
+  gap: number
+}
+
+interface HandEval {
+  have: number[]
+  missing: { id: number; name: string; cost: number }[]
+  ratio: number
+  fit: number
+  hits: TraitHit[]
+}
+
+/** 算某个手牌和一套阵容的契合度（高费卡更难获得，持有加权更高；主 C 在手额外加分） */
+function evaluate(comp: Comp, power: Power, held: Set<number>): HandEval {
+  const ids = comp.champions.map((c) => c.id)
+  const have = ids.filter((id) => held.has(id))
+  const missing = ids
+    .filter((id) => !held.has(id))
+    .map((id) => ({ id, name: nameOf(id), cost: UNIT_BY_ID.get(id)?.cost ?? 0 }))
+    .sort((a, b) => b.cost - a.cost || a.id - b.id)
+  const haveWeight = have.reduce((s, id) => s + 1 + (UNIT_BY_ID.get(id)?.cost ?? 1) * 0.35, 0)
+  const totalWeight = ids.reduce((s, id) => s + 1 + (UNIT_BY_ID.get(id)?.cost ?? 1) * 0.35, 0)
+  const ratio = ids.length ? have.length / ids.length : 0
+
+  const hits: TraitHit[] = []
+  if (held.size) {
+    for (const { trait } of compTraitTotals(comp)) {
+      let count = 0
+      for (const ch of comp.champions) {
+        if (!held.has(ch.id)) continue
+        if (UNIT_BY_ID.get(ch.id)?.traits.includes(trait.key)) count++
+      }
+      if (count > 0) hits.push({ key: trait.key, name: trait.name, count, need: trait.levels[0]?.count ?? 2 })
+    }
+  }
+  // 手牌和这套阵容的羁绊越对得上，越可能是同一套路数（最多 +5 分，不盖过棋子重合）
+  let synergy = 0
+  for (const h of hits) synergy += Math.min(1, h.count / Math.max(1, h.need)) * 1.2
+  synergy = Math.min(5, synergy)
+
+  const carryId = UNIT_BY_KEY.get(comp.carry ?? '')?.id
+  const fit = held.size === 0
+    ? power.score
+    : Math.min(
+        100,
+        60 * (haveWeight / totalWeight) +
+          25 * ratio +
+          (carryId !== undefined && held.has(carryId) ? 10 : 0) +
+          synergy +
+          0.15 * power.score,
+      )
+  return { have, missing, ratio, fit, hits }
 }
 
 /**
- * 手牌配阵：按已持有棋子与阵容的重合度推荐。
- * 高费卡更难获得，持有加权更高；主 C 在手额外加分。
+ * 实时配阵：按已持有棋子与阵容的重合度推荐。
  * 手牌为空时不乱猜，返回按强度排的阵容库前几套。
  */
 export function matchHand(hand: number[], opts: { limit?: number; sort?: 'fit' | 'power' } = {}): HandMatch[] {
   const { limit = 8, sort = 'fit' } = opts
   const held = new Set(hand)
-  const out: HandMatch[] = []
-  for (const comp of COMPS) {
-    const ids = comp.champions.map((c) => c.id)
-    const have = ids.filter((id) => held.has(id))
-    const missing = ids
-      .filter((id) => !held.has(id))
-      .map((id) => ({ id, name: nameOf(id), cost: UNIT_BY_ID.get(id)?.cost ?? 0 }))
-      .sort((a, b) => b.cost - a.cost || a.id - b.id)
+  const out: HandMatch[] = COMPS.map((comp) => {
     const power = compPower(comp)
-    const carryId = UNIT_BY_KEY.get(comp.carry ?? '')?.id
-    const haveWeight = have.reduce((s, id) => s + 1 + (UNIT_BY_ID.get(id)?.cost ?? 1) * 0.35, 0)
-    const totalWeight = ids.reduce((s, id) => s + 1 + (UNIT_BY_ID.get(id)?.cost ?? 1) * 0.35, 0)
-    const ratio = ids.length ? have.length / ids.length : 0
-    const fit = held.size === 0
-      ? power.score
-      : Math.min(100, 60 * (haveWeight / totalWeight) + 25 * ratio + (carryId && held.has(carryId) ? 10 : 0) + 0.15 * power.score)
-    out.push({ comp, power, have, missing, fit, ratio })
-  }
+    const e = evaluate(comp, power, held)
+    return {
+      comp,
+      power,
+      have: e.have,
+      missing: e.missing,
+      ratio: e.ratio,
+      fit: e.fit,
+      traitHits: e.hits,
+      gap: e.missing.length,
+    }
+  })
   out.sort(
     (a, b) =>
       Number(a.power.lowSample) - Number(b.power.lowSample) ||
@@ -165,6 +260,57 @@ export function matchHand(hand: number[], opts: { limit?: number; sort?: 'fit' |
       a.comp.id - b.comp.id,
   )
   return out.slice(0, limit)
+}
+
+/**
+ * 实时配阵：下一张最值得补的棋子。
+ * 只从当前最贴合的那套阵容的缺口里挑，按加进来后契合度提升最大的排前面。
+ */
+export function suggestNext(hand: number[], limit = 6): NextPick[] {
+  if (!hand.length) return []
+  const held = new Set(hand)
+  const top = matchHand(hand, { limit: 1 })[0]
+  // 已经凑齐一套了就不用再建议补牌
+  if (!top || top.gap === 0) return []
+
+  const picks: NextPick[] = []
+  for (const x of top.missing) {
+    const unit = UNIT_BY_ID.get(x.id)
+    if (!unit) continue
+    const next = new Set(held)
+    next.add(x.id)
+    const e = evaluate(top.comp, top.power, next)
+    const gain = e.fit - top.fit
+    if (gain > 0.5) {
+      picks.push({ unit, gain, comp: top.comp, compTitle: top.comp.title, gap: e.missing.length })
+    }
+  }
+  picks.sort((a, b) => b.gain - a.gain || a.unit.cost - b.unit.cost || a.unit.id - b.unit.id)
+  return picks.slice(0, limit)
+}
+
+/** 实时配阵：已选棋子凑出来的羁绊（激活的排前面，再按人数降序） */
+export function handTraits(hand: number[]): HandTrait[] {
+  const held = new Set(hand)
+  const counts = new Map<string, number>()
+  for (const id of held) {
+    const u = UNIT_BY_ID.get(id)
+    if (!u) continue
+    for (const key of u.traits) counts.set(key, (counts.get(key) ?? 0) + 1)
+  }
+  const out: HandTrait[] = []
+  for (const [key, count] of counts) {
+    const t = TRAIT_BY_KEY.get(key)
+    if (!t || t.unique) continue
+    let tier = 0
+    for (const lv of t.levels) if (count >= lv.count) tier++
+    const next = t.levels[tier]?.count ?? null
+    const color = tier > 0 ? (t.colors[String(t.levels[tier - 1].count)] ?? 1) : 0
+    out.push({ key, name: t.name, count, tier, next, color })
+  }
+  return out.sort(
+    (a, b) => Number(b.tier > 0) - Number(a.tier > 0) || b.count - a.count || a.name.localeCompare(b.name, 'zh'),
+  )
 }
 
 /** 从所有阵容里汇总可选标签，供筛选下拉 */

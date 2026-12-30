@@ -7,7 +7,6 @@ import { costClass, unitSearchText } from '../lib/ui.ts'
 import { BoardGrid } from './BoardGrid.tsx'
 import { GearList, LineupView } from './LineupView.tsx'
 import { TraitPanel } from './TraitPanel.tsx'
-import { UnlockChecklist } from './UnlockChecklist.tsx'
 import { Timeline } from './Timeline.tsx'
 import { AnchorCard, AlternativeComps, CopyCodeButton } from './AlternativeComps.tsx'
 import { SectionNav, type NavItem } from './SectionNav.tsx'
@@ -32,7 +31,7 @@ interface Props {
   onReset: () => void
   stage: StageKey
   onStage: (stage: StageKey) => void
-  /** 灵光已满 20 次：解锁后不用再硬留 3 合奏 */
+  /** 灵光已满 20 次（娑娜路线，开关在本页）：调整阶段说明与前期板面 */
   lingguangFull: boolean
   onLingguangFull: (v: boolean) => void
   pending: boolean
@@ -323,7 +322,6 @@ export function ResultPanel({
           </div>
         ) : (
           <>
-            <UnlockChecklist />
             {rec.hints.length ? (
               <ul className="hints">
                 {rec.hints.slice(0, MAX_HINTS).map((h) => (
@@ -331,10 +329,11 @@ export function ResultPanel({
                 ))}
               </ul>
             ) : null}
+            <p className="muted small">解锁史密奇的 9 羁绊板面与羁绊明细，请看「史密奇解锁器」；娑娜 / 灵光路线就在本页。</p>
             <label className="toggle-row">
               <input type="checkbox" checked={lingguangFull} onChange={(e) => onLingguangFull(e.target.checked)} />
-              <span>灵光已满 20 次</span>
-              <small className="muted">前期和 9 级解锁后不再硬留 3 合奏；10 级娑娜上场即视为灵光已满，本来就不需要凑</small>
+              <span>灵光已满 {W.lingguang} 次</span>
+              <small className="muted">解锁娑娜后不用再为攒灵光硬留 3 合奏；解锁史密奇的 9 羁绊与灵光无关</small>
             </label>
           </>
         )}

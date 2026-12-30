@@ -43,8 +43,8 @@ export function LineupView({ board }: { board: Board }) {
             <UnitAvatar unit={u} size={60} />
             <span className={`lu-name${u.name.length > 6 ? ' long' : ''}`}>{u.name}</span>
             <span className="lu-items">
-              {itemsOf(bu).map((it) => (
-                <ItemIcon key={it.id} item={it} />
+              {itemsOf(bu).map((it, k) => (
+                <ItemIcon key={`${it.id}-${k}`} item={it} />
               ))}
             </span>
           </div>
@@ -71,8 +71,8 @@ export function GearList({ board }: { board: Board }) {
             <UnitAvatar unit={u} size={28} />
             <b className="gear-unit">{u.name}</b>
             <span className="gear-items">
-              {itemsOf(bu).map((it) => (
-                <span key={it.id} className="gear-item" title={`${it.name}：${it.effect}`}>
+              {itemsOf(bu).map((it, k) => (
+                <span key={`${it.id}-${k}`} className="gear-item" title={`${it.name}：${it.effect}`}>
                   <ItemIcon item={it} size={22} />
                   {shortName(it)}
                 </span>

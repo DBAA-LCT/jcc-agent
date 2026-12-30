@@ -2,11 +2,12 @@ import { useCallback, useDeferredValue, useEffect, useMemo, useRef, useState } f
 import { CompLibrary } from './components/CompLibrary.tsx'
 import { GroupFinder } from './components/GroupFinder.tsx'
 import type { PickerMode } from './components/GroupFinder.tsx'
-import { HandMatcher } from './components/HandMatcher.tsx'
+import { LiveDraft } from './components/LiveDraft.tsx'
 import { ResultPanel } from './components/ResultPanel.tsx'
+import { UnlockTool } from './components/UnlockTool.tsx'
 import { GROUPS, HEZOU_CANDIDATES, META, UNITS } from './engine/dataset.ts'
 import { findGroups, rankGroups, recommend } from './engine/recommend.ts'
-import { STAGES } from './engine/weights.ts'
+import { STAGES, W } from './engine/weights.ts'
 import type { StageKey } from './types.ts'
 import { usePersistedState } from './lib/usePersistedState.ts'
 
@@ -32,8 +33,9 @@ export default function App() {
   const groupIds = useMemo(() => new Set(GROUPS.groups.map((g) => g.id)), [])
   const stageKeys = useMemo(() => new Set<string>(STAGES.map((s) => s.key)), [])
 
-  const [appMode, setAppMode] = usePersistedState<'hezou' | 'library' | 'hand'>('jcc-app-mode:v1', 'hezou', (v) =>
-    v === 'hezou' || v === 'library' || v === 'hand' ? v : null,
+  // 默认落在「实时配阵」；旧版本存的 hand 也归到 live
+  const [appMode, setAppMode] = usePersistedState<'hezou' | 'library' | 'live' | 'unlock'>('jcc-app-mode:v1', 'live', (v) =>
+    v === 'hezou' || v === 'library' || v === 'live' || v === 'unlock' ? v : v === 'hand' ? 'live' : null,
   )
   const [mode, setMode] = usePersistedState<PickerMode>('jcc-hezou:mode:v1', 'group', (v) =>
     v === 'group' || v === 'custom' ? v : null,
@@ -50,7 +52,7 @@ export default function App() {
   const [stage, setStage] = usePersistedState<StageKey>('jcc-hezou:stage:v1', 'lv10', (v) =>
     typeof v === 'string' && stageKeys.has(v) ? (v as StageKey) : null,
   )
-  // 灵光已满 20 次：解锁后不再硬留 3 合奏，按纯战力推荐
+  // 灵光已满 20 次（娑娜路线，开关在「合奏专精」里）：解锁后不再硬留 3 合奏，按纯战力推荐
   const [lingguangFull, setLingguangFull] = usePersistedState<boolean>('jcc-hezou:lingguang:v1', false, (v) =>
     typeof v === 'boolean' ? v : null,
   )
@@ -58,6 +60,14 @@ export default function App() {
   const stacked = useStacked()
   const pickerRef = useRef<HTMLElement>(null)
   const resultsRef = useRef<HTMLDivElement>(null)
+  // 回到顶部按钮只在滚动后露面，首屏少一个视觉噪音
+  const [scrolled, setScrolled] = useState(false)
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 320)
+    onScroll()
+    window.addEventListener('scroll', onScroll, { passive: true })
+    return () => window.removeEventListener('scroll', onScroll)
+  }, [])
 
   const groupMode = mode === 'group'
   // 已点棋子可能属于哪几组（最值得打的在前）；没点棋子时为 null
@@ -124,17 +134,21 @@ export default function App() {
   const scrollToTop = useCallback(() => window.scrollTo({ top: 0, behavior: 'smooth' }), [])
 
   const HEAD_COPY = {
-    hezou: {
-      title: '合奏十七',
-      sub: `本局合奏组推荐 · ${META.season}「${META.seasonName}」 · 10 级 + 7 费双核（娑娜、史密奇）`,
+    live: {
+      title: '实时配阵',
+      sub: `边点棋子边出推荐 · ${META.season}「${META.seasonName}」${ver ? ` · 权威评级 v${ver}` : ''} · 实时算契合度、羁绊与补牌`,
     },
     library: {
       title: '金铲铲阵容库',
       sub: `${META.season}「${META.seasonName}」 · 强度与热度分开看，版本最强和最热门一目了然`,
     },
-    hand: {
-      title: '手牌配阵',
-      sub: `点选已有棋子，自动找最贴近的 ${META.season} 阵容与补牌缺口`,
+    unlock: {
+      title: '史密奇解锁器',
+      sub: `只管解锁史密奇 · 9 级激活 ${W.unlockTraits} 个非专属羁绊，给出解锁板面与羁绊明细（娑娜 / 灵光在「合奏专精」）`,
+    },
+    hezou: {
+      title: '合奏十七',
+      sub: `本局合奏组推荐 · ${META.season}「${META.seasonName}」 · 10 级 + 7 费双核（娑娜、史密奇）`,
     },
   }[appMode]
 
@@ -152,9 +166,15 @@ export default function App() {
             </span>
           ) : null}
           {lineup ? (
-            <span title={`${lineup.url} · 当前版本高分段阵容评级`}>
-              权威阵容 v{ver ?? lineup.game_version} · {META.lineupScope?.battleCount?.toLocaleString() ?? '-'} 局
-            </span>
+            <a
+              className="ver-link"
+              href={lineup.url}
+              target="_blank"
+              rel="noreferrer"
+              title={`${lineup.url} · 当前版本高分段阵容评级`}
+            >
+              权威阵容 v{ver ?? lineup.game_version} · {META.lineupScope?.battleCount?.toLocaleString() ?? '-'} 局 ↗
+            </a>
           ) : null}
           <span title={GROUPS.source.note}>
             合奏组 {GROUPS.groups.length} 组 · TFTClimb {GROUPS.source.patch}
@@ -170,9 +190,10 @@ export default function App() {
       <nav className="app-modes" aria-label="工具模式">
         {(
           [
-            ['hezou', '合奏专精', '琴女 / 史密奇路线'],
-            ['library', '阵容库', '强度榜与热度榜'],
-            ['hand', '手牌配阵', '点棋子找路线'],
+            ['live', '实时配阵', '点棋子出推荐'],
+            ['library', '阵容库', '强度与热度榜'],
+            ['unlock', '史密奇解锁器', '9 级 · 9 羁绊解锁板面'],
+            ['hezou', '合奏专精', '本局合奏组配阵'],
           ] as const
         ).map(([key, label, hint]) => (
           <button
@@ -223,11 +244,19 @@ export default function App() {
         />
       </main>
       ) : (
-        <main className="gen-layout">{appMode === 'library' ? <CompLibrary /> : <HandMatcher />}</main>
+        <main className="gen-layout">
+          {appMode === 'library' ? (
+            <CompLibrary />
+          ) : appMode === 'unlock' ? (
+            <UnlockTool hezouPool={pool} />
+          ) : (
+            <LiveDraft />
+          )}
+        </main>
       )}
 
       {/* 悬浮工具条：随时回到顶部；手机上结果在下方很远处，再加一个改选棋子 */}
-      {appMode === 'hezou' && !empty ? (
+      {appMode === 'hezou' && !empty && scrolled ? (
         <div className={`fab-group ${stacked ? '' : 'desktop'}`}>
           {stacked ? (
             <button type="button" className="fab" onClick={jumpToPicker}>
@@ -239,7 +268,7 @@ export default function App() {
           </button>
         </div>
       ) : null}
-      {appMode !== 'hezou' ? (
+      {appMode !== 'hezou' && scrolled ? (
         <div className="fab-group desktop">
           <button type="button" className="fab top-btn" onClick={scrollToTop} title="回到顶部" aria-label="回到顶部">
             ↑
@@ -256,7 +285,7 @@ export default function App() {
         <a href={GROUPS.source.url} target="_blank" rel="noreferrer">
           TFTClimb
         </a>
-        （{GROUPS.source.patch}${GROUPS.source.note ? `，${GROUPS.source.note}` : ''}）。推荐结果由本地搜索生成，仅供参考。
+        （{GROUPS.source.patch}{GROUPS.source.note ? `，${GROUPS.source.note}` : ''}）。推荐结果由本地搜索生成，仅供参考。
       </footer>
     </div>
   )
