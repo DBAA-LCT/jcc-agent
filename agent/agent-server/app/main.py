@@ -6,7 +6,9 @@ desc: agent-server 主程序
 
 from fastapi import FastAPI
 from app.api.routes.chat import chat_router
+from app.core.logging import setup_logging
 
+setup_logging()
 
 app = FastAPI(title="agent-server")
 

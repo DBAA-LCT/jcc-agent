@@ -9,7 +9,7 @@ agent/
 └── 项目开发教程与交接.md
 ```
 
-目前客户端和后端已有基本通信；后端仍返回“收到问题”，DeepSeek 尚未接入聊天服务。
+目前 CLI 到 FastAPI 后端的单轮问答链路已连接 DeepSeek，并已通过 provider 调用验证。请求格式为 `{"question": "..."}`，响应格式为 `{"message": "..."}`。当前仍需继续完善模型错误处理、日志内容和自动化测试。
 
 ## 启动
 
@@ -32,6 +32,6 @@ npm start
 
 ## 配置
 
-后续接入 DeepSeek 时，在 `agent-server/.env` 本地配置 `API_KEY`、`BASE_URL`、`MODEL_ID`、`AUTH_SECRET`。其中 `AUTH_SECRET` 是当前配置类的必填项，并非 DeepSeek 要求。不要提交或公开密钥。实际服务地址和模型名以 [DeepSeek 文档](https://api-docs.deepseek.com/)为准。运行后端时应在 `agent-server` 目录，以便当前配置找到 `.env`。
+在 `agent-server/.env` 本地配置 `API_KEY`、`BASE_URL`、`MODEL_ID`、`AUTH_SECRET`。其中 `AUTH_SECRET` 是当前配置类的必填项，并非 DeepSeek 要求。不要提交或公开密钥。实际服务地址和模型名以 [DeepSeek 文档](https://api-docs.deepseek.com/)为准。运行后端时应在 `agent-server` 目录，以便当前配置找到 `.env`。
 
 换电脑或继续开发前，请先阅读 [项目开发教程与交接](项目开发教程与交接.md)。
